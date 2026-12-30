@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { decorate } from './decorate.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PORTAL = 'https://ieltsharper.github.io/portal/';
@@ -342,4 +343,5 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
   for (const p of reading.passages) fs.writeFileSync(path.join(rdir, `${p.slug}.html`), passagePage(reading, p));
   fs.writeFileSync(path.join(root, 'index.html'), rootPage(reading));
   console.log(`${reading.groups.length} tests, ${reading.passages.length} passage pages`);
+  decorate(root); // Test/Practice mode and pictures
 }
