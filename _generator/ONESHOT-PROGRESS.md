@@ -6,4 +6,4 @@ Guide mới nằm ở `_generator/strategy/<topic>/<slug>.json`, `study.mjs` đ�
 
 | Topic | Xong | Còn lại |
 |---|---|---|
-| reading | 27/30 | passage-t30-p1-spoken-corpus-comes-to-life, passage-t30-p2-moles-happy-as-homes-go-underground, passage-t30-p3-a-workaholic-economy |
+| reading | 30/30 | xong |

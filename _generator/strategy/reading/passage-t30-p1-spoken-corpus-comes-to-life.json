@@ -1,0 +1,151 @@
+{
+ "step1": "Tiêu đề: kho ngữ liệu tiếng nói trở nên sống động. Nếu chưa biết \"corpus\", đọc câu đầu và lướt câu hỏi sẽ thấy \"dictionary\", \"spoken\". Bài nói về cách làm từ điển mới dựa trên lời nói thật.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "1–6",
+   "Matching Headings",
+   "Không, đọc hết từng đoạn mới chốt",
+   "ý chính đoạn A, B, D–G"
+  ],
+  [
+   "7–11",
+   "Diagram Completion (tối đa ba từ)",
+   "Được, theo thứ tự đoạn B–F",
+   "written corpus; Key words; Most frequently used; Differences; feelings"
+  ],
+  [
+   "12",
+   "Multiple Choice (mục đích bài viết)",
+   "Không, làm cuối cùng",
+   "Why was this article written"
+  ]
+ ],
+ "typesNote": "Đoạn C đã được làm mẫu, nhưng vẫn phải đọc vì Q7 và Q8 nằm ở đó.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Hình ảnh người soạn từ điển ngày trước.",
+   "answers": [
+    {
+     "q": 1,
+     "ans": "vi",
+     "quote": "The compiling of dictionaries has been historically the provenance of studious professorial types",
+     "how": "\"Traditional\" ↔ \"historically\"; \"lexicographical\" nghĩa là thuộc về soạn từ điển, ứng với \"compiling of dictionaries\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Lần đầu thu âm lời nói thật để làm dữ liệu.",
+   "answers": [
+    {
+     "q": 2,
+     "ans": "ii",
+     "quote": "For the first time, dictionary publishers are incorporating real, spoken English into their data",
+     "how": "\"New\" ↔ \"For the first time\"; \"method\" ứng với cách thu: đeo máy ghi âm, chép lại, đưa vào máy tính."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Từ điển Language Activator dựa trên kho nói và kho viết.",
+   "answers": [
+    {
+     "q": 7,
+     "ans": "existing",
+     "quote": "along with an existing written corpus",
+     "how": "\"Data from … written corpus\" ↔ \"existing written corpus\"."
+    },
+    {
+     "q": 8,
+     "ans": "phrases",
+     "quote": "key words such as \"eat\" are followed by related phrases",
+     "how": "\"Key words and\" ↔ \"key words … are followed by related phrases\". Viết \"related phrases\" cũng đúng."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Máy tính cho biết từ được dùng thường xuyên đến mức nào.",
+   "answers": [
+    {
+     "q": 3,
+     "ans": "x",
+     "quote": "the database does allow lexicographers to search for a word and find out how frequently it is used",
+     "how": "\"word frequency\" ↔ \"how frequently it is used\"; \"Accurate\" ứng với việc trước đây chỉ \"guessed at\"."
+    },
+    {
+     "q": 9,
+     "ans": "meanings",
+     "quote": "you may intuitively think that the first and most frequent meaning is the verb",
+     "how": "\"Most frequently used\" ↔ \"most frequent\"; ví dụ \"like\" cho thấy một từ có nhiều nghĩa."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Tiếng Anh nói khác tiếng Anh viết; cụm mới vào từ điển.",
+   "answers": [
+    {
+     "q": 10,
+     "ans": "spoken",
+     "quote": "written English works in a very different way to spoken English",
+     "how": "\"Differences between\" ↔ \"works in a very different way to\"."
+    },
+    {
+     "q": 4,
+     "ans": "viii",
+     "quote": "one of the most frequent English phrases which has never been in a language learner's dictionary before: it is now",
+     "how": "\"New phrases enter dictionary\" ↔ \"never been in … before: it is now\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Khoảng dừng và âm thanh cũng truyền cảm xúc.",
+   "answers": [
+    {
+     "q": 5,
+     "ans": "iv",
+     "quote": "the power of the pauses and noises we use to play for time, convey emotion, doubt and irony",
+     "how": "\"Non-verbal\" nghĩa là không dùng lời, ứng với \"pauses and noises\"."
+    },
+    {
+     "q": 11,
+     "ans": "pauses",
+     "quote": "the pauses and noises we use to play for time, convey emotion, doubt and irony",
+     "how": "\"The portrayal of feelings\" ↔ \"convey emotion, doubt and irony\". \"Noises\" cũng được chấp nhận."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn G",
+   "idea": "Dự án chung của nhiều tổ chức.",
+   "answers": [
+    {
+     "q": 6,
+     "ans": "ix",
+     "quote": "an initiative carried out by several groups involved in the production of language learning materials",
+     "how": "\"cooperative\" ↔ \"carried out by several groups\"; \"project\" ↔ \"initiative\"."
+    },
+    {
+     "q": 12,
+     "ans": "B",
+     "quote": "The latest technology, and simple technology at that, is revolutionising the content of dictionaries and the way they are put together",
+     "how": "Câu này ở cuối đoạn A nêu ý cả bài. \"a new approach\" ↔ \"revolutionising … the way they are put together\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q2: heading v \"The first study of spoken language\" rất gần với \"For the first time\", nhưng đoạn B tập trung vào cách thu dữ liệu cho từ điển, không khẳng định đây là nghiên cứu đầu tiên về lời nói.",
+  "Q12: C dễ chọn vì đoạn A có nhắc chuyện ngày trước, nhưng từ đoạn B trở đi bài chỉ nói về cách làm mới.",
+  "Q4: heading vii \"Written English tells the truth\" ngược với đoạn E. Lời nói mới cho thấy nghĩa thật của cụm từ."
+ ]
+}

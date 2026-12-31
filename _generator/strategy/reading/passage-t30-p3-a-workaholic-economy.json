@@ -1,0 +1,188 @@
+{
+ "step1": "Tiêu đề: một nền kinh tế nghiện việc. Đoán được bài nói về việc người lao động phải làm quá nhiều giờ. Lướt câu hỏi thấy \"US\", \"part-time\", \"leisure time\" thì rõ bối cảnh nước Mỹ.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–32",
+   "YES / NO / NOT GIVEN",
+   "Được, theo thứ tự bài",
+   "reduction in working hours; Social planners; Salaries; recovery; part-time; two-career households"
+  ],
+  [
+   "33–34",
+   "Multiple Choice",
+   "Được, dò tên người",
+   "Bailyn; Schor"
+  ],
+  [
+   "35–38",
+   "Multiple Choice (chọn 4)",
+   "Không, gom dần khi đọc",
+   "factors … longer hours"
+  ],
+  [
+   "39–40",
+   "Sentence Completion (một từ)",
+   "Được",
+   "overburdened; more work to their existing employees"
+  ]
+ ],
+ "typesNote": "Bài có 10 đoạn không đánh chữ, em tự đánh số. Q35–38 hỏi nguyên nhân khiến giờ làm dài ra, nên mỗi khi gặp một lý do thì đánh dấu.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Trước đây năng suất tăng thì giờ làm giảm.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "NOT GIVEN",
+     "quote": "social planners worried about what people would do with all this new-found free time",
+     "how": "Bài chỉ nói họ từng lo về thời gian rảnh, không nói có ai hỏi ý kiến họ về số liệu việc làm."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Nay giờ làm lại tăng, lương thực tế đứng yên.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "NO",
+     "quote": "working hours have increased noticeably since 1970",
+     "how": "\"a reduction\" ngược với \"increased noticeably\"."
+    },
+    {
+     "q": 29,
+     "ans": "YES",
+     "quote": "perhaps because real wages have stagnated since that year",
+     "how": "\"have not risen significantly\" ↔ \"have stagnated\"; \"that year\" là 1970."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Công ty cho làm thêm giờ thay vì tuyển người.",
+   "answers": [
+    {
+     "q": 35,
+     "ans": "B",
+     "quote": "having employees work overtime rather than by hiring extra personnel",
+     "how": "\"Extra work\" ↔ \"overtime\"; \"existing employees\" đối lập với \"extra personnel\"."
+    },
+    {
+     "q": 30,
+     "ans": "NO",
+     "quote": "increased production has been almost entirely decoupled from employment",
+     "how": "\"created more jobs\" ngược với bản chất \"jobless\" của đợt phục hồi này."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Cách trả lương khiến thuê ít người làm nhiều giờ có lợi hơn.",
+   "answers": [],
+   "note": "Đoạn này giải thích cơ chế chung. Chi tiết về phúc lợi nằm ở đoạn 6."
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Người hưởng lương cố định làm 35 hay 70 giờ thì công ty vẫn trả như nhau.",
+   "answers": [
+    {
+     "q": 39,
+     "ans": "efficiency",
+     "quote": "Diminishing returns may eventually set in as overworked employees lose efficiency",
+     "how": "\"overburdened\" ↔ \"overworked\"; \"decreases with time\" ↔ \"Diminishing … eventually\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Phúc lợi không phụ thuộc số giờ làm.",
+   "answers": [
+    {
+     "q": 36,
+     "ans": "D",
+     "quote": "benefits - such as pension contributions and medical insurance - that are not tied to the number of hours they work",
+     "how": "\"not linked\" ↔ \"not tied to\"; \"hours spent on the job\" ↔ \"the number of hours they work\"."
+    },
+    {
+     "q": 40,
+     "ans": "profitable",
+     "quote": "it is more profitable for employers to work their existing employees harder",
+     "how": "\"give more work to\" ↔ \"work … harder\"; \"existing employees\" lặp lại."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Nhân viên cũng ngại làm ít giờ vì sợ bị đánh giá.",
+   "answers": [
+    {
+     "q": 37,
+     "ans": "F",
+     "quote": "It's taken as a negative signal about their commitment to the firm",
+     "how": "Làm ít giờ bị coi là thiếu gắn bó, vậy làm nhiều giờ cho thấy \"greater commitment\"."
+    },
+    {
+     "q": 38,
+     "ans": "G",
+     "quote": "they use the number of hours worked as a proxy for output",
+     "how": "\"estimate staff productivity\" ↔ \"a proxy for output\"; \"in terms of hours worked\" ↔ \"the number of hours worked\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Bailyn: người làm bán thời gian lại năng suất hơn.",
+   "answers": [
+    {
+     "q": 31,
+     "ans": "YES",
+     "quote": "studies that show increased productivity for part-time workers: they make better use of the time they have",
+     "how": "\"work more efficiently\" ↔ \"make better use of the time they have\"."
+    },
+    {
+     "q": 33,
+     "ans": "C",
+     "quote": "The extra people can cover the contingencies that you know are going to happen, such as when crises take people away from the workplace",
+     "how": "\"substitute for absent staff\" ↔ \"cover … when crises take people away\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 9",
+   "idea": "Công ty lớn chịu thử cách làm linh hoạt hơn.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn 10",
+   "idea": "Hàng hóa ở Mỹ chỉ hợp với thu nhập cao và giờ làm dài.",
+   "answers": [
+    {
+     "q": 34,
+     "ans": "A",
+     "quote": "Automobile makers no longer manufacture cheap models, and developers do not build the tiny bungalows",
+     "how": "\"cars or homes\" ↔ \"Automobile\" và \"bungalows\"; \"not be able to afford\" ứng với việc không còn loại rẻ."
+    },
+    {
+     "q": 32,
+     "ans": "NOT GIVEN",
+     "quote": "the U.S. market for goods has become skewed by the assumption of full-time, two-career households",
+     "how": "Bài nhắc nhóm gia đình này khi nói về thị trường, không nói họ có lợi gì nếu có thêm thời gian rảnh."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q33: chữ \"redundancy\" trong bài nghĩa là có người dự phòng, không phải sa thải. Đọc vội sẽ chọn A.",
+  "Q33: B mượn chữ \"crises\", nhưng bài nói khủng hoảng kéo nhân viên đi vắng, không nói thiếu người gây ra khủng hoảng.",
+  "Q35–38: A là hậu quả (có sách dạy đối phó với căng thẳng), C là hiện tượng đi kèm. Cả hai không phải lý do giờ làm dài ra.",
+  "Q35–38: E có vẻ giống đoạn 5, nhưng bài nói người quá tải làm kém hiệu quả hoặc bỏ việc, không nói họ cần nhiều giờ hơn."
+ ]
+}
