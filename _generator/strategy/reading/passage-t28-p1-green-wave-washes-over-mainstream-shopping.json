@@ -1,0 +1,151 @@
+{
+ "step1": "Tiêu đề: làn sóng xanh tràn qua thói quen mua sắm phổ thông. Đoán được bài nói về việc ngày càng nhiều người mua hàng thân thiện với môi trường.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "1–6",
+   "YES / NO / NOT GIVEN",
+   "Được, theo cụm riêng",
+   "commercial; financially better off; majority; Mintel's findings; managerial groups; annual"
+  ],
+  [
+   "7–9",
+   "Multiple Choice",
+   "Được",
+   "misjudged; What is Mintel; without actively supporting"
+  ],
+  [
+   "10–13",
+   "Summary Completion (chọn trong khung)",
+   "Được, ở đoạn 2 và đoạn 5",
+   "in future companies; ethical issues; growth in the number"
+  ]
+ ],
+ "typesNote": "Bài có 6 đoạn không đánh chữ, em tự đánh số. Ghi cạnh lề nghĩa của từng nhóm người mua ở đoạn 5, vì nhiều câu dựa vào đó.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Người tiêu dùng xanh vẫn đông; chính trị gia có thể đã hiểu sai.",
+   "answers": [
+    {
+     "q": 7,
+     "ans": "B",
+     "quote": "politicians who claim environmentalism is yesterday's issue may be seriously misjudging the public mood",
+     "how": "\"more widespread interest … than they anticipated\" ứng với \"continue to flourish\" trong khi họ cho là \"yesterday's issue\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Báo cáo của Mintel; các mối quan tâm đạo đức sẽ tăng tiếp.",
+   "answers": [
+    {
+     "q": 8,
+     "ans": "B",
+     "quote": "A report from Mintel, the market research organisation",
+     "how": "\"a business survey organisation\" ↔ \"the market research organisation\"."
+    },
+    {
+     "q": 1,
+     "ans": "YES",
+     "quote": "a 'green wave' has swept through consumerism",
+     "how": "\"commercial\" ↔ \"consumerism\". Mintel khảo sát việc mua sắm chứ không khảo sát quan điểm chính trị."
+    },
+    {
+     "q": 2,
+     "ans": "NO",
+     "quote": "despite recession and financial pressures, more people than ever want to buy environmentally friendly products",
+     "how": "\"Being financially better off\" ngược với \"despite recession and financial pressures\"."
+    },
+    {
+     "q": 10,
+     "ans": "honesty and openness",
+     "quote": "Companies will have to be more honest and open in response to this mood",
+     "how": "\"will be forced to\" ↔ \"will have to\"; \"honest and open\" đổi sang danh từ."
+    },
+    {
+     "q": 13,
+     "ans": "social record",
+     "quote": "issues such as fair trade with the Third World and the social record of businesses",
+     "how": "\"ethical issues\" ↔ \"'ethical' concerns\"; sau \"think more carefully about their\" là thứ thuộc về công ty."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Khảo sát gần 1.000 người: khoảng 60% chịu trả thêm tiền.",
+   "answers": [
+    {
+     "q": 3,
+     "ans": "YES",
+     "quote": "has climbed from 53 per cent in 1990 to around 60 per cent in 1994",
+     "how": "\"The majority\" ↔ \"around 60 per cent\"; \"pay more\" lặp lại."
+    },
+    {
+     "q": 5,
+     "ans": "NO",
+     "quote": "Mintel's survey, based on nearly 1,000 consumers",
+     "how": "\"professional and managerial groups\" chỉ là nhóm trả thêm nhiều hơn mức trung bình, không phải nhóm duy nhất được hỏi."
+    },
+    {
+     "q": 6,
+     "ans": "NOT GIVEN",
+     "quote": "from 53 per cent in 1990 to around 60 per cent in 1994",
+     "how": "Bài chỉ nhắc hai năm 1990 và 1994, không nói Mintel khảo sát mỗi năm."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Lối mua xanh đã lan ra nhiều vùng, nhiều nhóm tuổi và nghề.",
+   "answers": [
+    {
+     "q": 4,
+     "ans": "NOT GIVEN",
+     "quote": "In fact, it has spread across a much wider range of consumer groups, ages and occupations",
+     "how": "Mintel ghi lại xu hướng này. Bài không nói người mua chịu ảnh hưởng từ báo cáo của Mintel."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Phân loại người mua theo mức độ \"xanh\" và \"đạo đức\".",
+   "answers": [
+    {
+     "q": 9,
+     "ans": "C",
+     "quote": "they said they care about environmental issues but their concern does not affect their spending habits",
+     "how": "\"expressing concern\" ↔ \"said they care\"; \"without actively supporting\" ↔ \"does not affect their spending habits\"."
+    },
+    {
+     "q": 12,
+     "ans": "armchair ethical",
+     "quote": "the number of 'armchair ethicals' has risen from 28 to 35 per cent",
+     "how": "\"the growth in the number of\" ↔ \"has risen\"."
+    },
+    {
+     "q": 11,
+     "ans": "consumers",
+     "quote": "consumers will be encouraged to think more about the entire history of the products and services they buy",
+     "how": "\"increased awareness\" ↔ \"think more about\"; nhóm người ở đây là người mua hàng."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Các vấn đề được lo nhất, đứng đầu là thử nghiệm trên động vật.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  }
+ ],
+ "tips": [
+  "Q12: \"Ethical spenders\" hợp nghĩa nhưng sai. Bài nói tỉ lệ này \"is the same as in 1990\", còn nhóm \"armchair ethicals\" mới tăng.",
+  "Q7: A mượn chữ \"recession\" của đoạn 2. Bài không nói chính trị gia bận tâm về kinh tế.",
+  "Q9: \"pale green\" vẫn mua hàng xanh nếu tình cờ thấy, nên không phải nhóm chỉ nói mà không làm."
+ ]
+}

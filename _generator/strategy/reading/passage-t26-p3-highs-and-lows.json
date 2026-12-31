@@ -1,0 +1,170 @@
+{
+ "step1": "Tiêu đề: lúc lên lúc xuống. Tiêu đề chưa rõ, nên đọc câu đầu: hormone và tâm trạng có thể chịu ảnh hưởng của thời tiết. Đó là chủ đề của bài.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "26–28",
+   "Multiple Choice",
+   "Được",
+   "divers; daylight hours; irritability"
+  ],
+  [
+   "29–34",
+   "TRUE / FALSE / NOT GIVEN",
+   "Được, nhưng không theo thứ tự bài",
+   "Russia; Serotonin; happy associations; depression; Melatonin; Positively charged ions"
+  ],
+  [
+   "35–37",
+   "Multiple Choice (chọn 3)",
+   "Không, gom dần khi đọc",
+   "scientifically proved; psychological effect on humans"
+  ],
+  [
+   "38–40",
+   "Matching Sentence Endings",
+   "Được",
+   "United States; hamster; animals cope"
+  ]
+ ],
+ "typesNote": "Bài có 6 đoạn không đánh chữ, em tự đánh số. Mỗi đoạn nói một kiểu thời tiết, ghi cạnh lề: 1 thiếu nắng, 2 nóng, 3 lạnh, 4 và 5 độ dài ngày, 6 giông và ion.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Thiếu nắng mùa đông gây trầm cảm (SAD).",
+   "answers": [
+    {
+     "q": 32,
+     "ans": "TRUE",
+     "quote": "This condition has been given the name SAD (Seasonal Affective Disorder)",
+     "how": "\"the time of year\" ↔ \"Seasonal\" và \"the dull weather of winter\"; \"depression\" ↔ \"become so depressed\"."
+    },
+    {
+     "q": 29,
+     "ans": "NOT GIVEN",
+     "quote": "Some Russian scientists claim that children learn better after being exposed to ultraviolet light",
+     "how": "Bài chỉ nói trẻ học tốt hơn khi có tia cực tím, không nói SAD làm gián đoạn việc học ở Nga."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Trời nóng và bạo lực, bạo loạn.",
+   "answers": [
+    {
+     "q": 38,
+     "ans": "B",
+     "quote": "The frequency of riots rises dramatically as the weather gets warmer",
+     "how": "\"social tension\" ↔ \"street riots\"; \"increases significantly\" ↔ \"rises dramatically\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Thợ lặn làm bài kém hơn trong nước lạnh.",
+   "answers": [
+    {
+     "q": 26,
+     "ans": "A",
+     "quote": "the feeling of cold distracted the divers from their tasks",
+     "how": "\"less able to concentrate\" ↔ \"distracted\". Từ \"distracted\" là chỗ quyết định."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Nắng làm con người lạc quan hơn; melatonin và việc ăn uống theo mùa của động vật.",
+   "answers": [
+    {
+     "q": 35,
+     "ans": "E",
+     "quote": "people become less sceptical and more optimistic when the weather is sunny",
+     "how": "\"sunny weather\" ↔ \"the weather is sunny\"; \"scientifically proved\" ↔ \"Psychologists have conducted studies showing\"."
+    },
+    {
+     "q": 33,
+     "ans": "TRUE",
+     "quote": "The amount of melatonin falls with greater exposure to daylight",
+     "how": "Ngày dài thì giảm, vậy ngày ngắn thì tăng. Câu cuối đoạn nói rõ có \"varying melatonin levels\" theo mùa."
+    },
+    {
+     "q": 27,
+     "ans": "B",
+     "quote": "food consumption of stags increases during the winter, reaching a peak in February/March",
+     "how": "\"animal feeding habits\" ↔ \"food consumption of stags\"; thay đổi này do melatonin, mà melatonin phụ thuộc vào \"exposure to daylight\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Chuột hamster, tín hiệu thời gian; mưa làm người ta buồn hơn.",
+   "answers": [
+    {
+     "q": 39,
+     "ans": "A",
+     "quote": "hamsters put on more weight when the nights are getting shorter",
+     "how": "\"bodyweight increases\" ↔ \"put on more weight\"; đêm ngắn lại nghĩa là có nhiều \"daylight\" hơn."
+    },
+    {
+     "q": 40,
+     "ans": "F",
+     "quote": "time cues provided by the changing lengths of day and night trigger changes in animals' behaviour",
+     "how": "\"cope with\" lặp lại; \"are influenced by\" ↔ \"trigger changes in\"."
+    },
+    {
+     "q": 31,
+     "ans": "FALSE",
+     "quote": "Sceptics might say that longer exposure to sunshine puts people in a better mood because they associate it with the happy feelings of holidays",
+     "how": "Đây là lời giải thích của người hoài nghi, không phải bằng chứng khoa học. Câu sau mở bằng \"However\" để phản bác lại."
+    },
+    {
+     "q": 36,
+     "ans": "B",
+     "quote": "a telephone counselling service gets more telephone calls from people with suicidal feelings when it rains",
+     "how": "\"rainy weather\" ↔ \"when it rains\"; \"scientifically proved\" ↔ \"borne out by a study in Belgium\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Trước cơn giông, ion dương làm tăng serotonin và người ta dễ cáu.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "B",
+     "quote": "When there is a thunderstorm brewing, some people complain of the air being 'heavy' and of feeling irritable, moody and on edge",
+     "how": "\"irritability\" ↔ \"feeling irritable\"; \"certain weather phenomena\" ↔ \"thunderstorm\" và \"certain winds\"."
+    },
+    {
+     "q": 37,
+     "ans": "D",
+     "quote": "High levels of serotonin in certain areas of the nervous system make people more active and reactive",
+     "how": "\"high serotonin levels\" ↔ \"High levels of serotonin\". Câu này được viết như một sự thật đã rõ."
+    },
+    {
+     "q": 30,
+     "ans": "FALSE",
+     "quote": "make people more active and reactive and, possibly, more aggressive",
+     "how": "\"an essential cause\" mạnh hơn hẳn \"possibly\". Bài chỉ nói serotonin có thể góp phần."
+    },
+    {
+     "q": 34,
+     "ans": "NOT GIVEN",
+     "quote": "The positive charge increases the levels of serotonin",
+     "how": "Ion dương được nối với serotonin và tâm trạng. Ăn uống được nối với melatonin ở đoạn 4. Bài không nối hai thứ này."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q35–37: A \"lack of negative ions\" dễ nhầm, nhưng bài chỉ viết \"Many people claim they feel better\", chưa phải chứng minh.",
+  "Q35–37: C \"food consumption\" là chuyện của hươu, không phải của người.",
+  "Q26: C sai vì bài nói rõ cái lạnh \"did not slow down mental functioning directly\".",
+  "Q39: hamster tăng cân khi melatonin giảm, nên C \"melatonin\" là ngược. Tiêm melatonin thì chúng bỏ ăn."
+ ]
+}

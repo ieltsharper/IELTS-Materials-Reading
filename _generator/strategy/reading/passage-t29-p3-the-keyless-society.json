@@ -1,0 +1,164 @@
+{
+ "step1": "Tiêu đề: xã hội không cần chìa khóa. Đoán được bài nói về cách ra vào bằng thứ khác thay chìa. Lướt danh sách A–F thấy vân tay, bàn tay, giọng nói, khuôn mặt thì biết đó là nhận dạng sinh trắc.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–33",
+   "Matching Headings",
+   "Không, đọc hết từng đoạn mới chốt",
+   "ý chính đoạn B–H"
+  ],
+  [
+   "34–40",
+   "Matching (nhóm người với hệ thống)",
+   "Được, dò tên nhóm người",
+   "sports students; Olympic; airline; welfare; business; home; bank"
+  ]
+ ],
+ "typesNote": "Q34–40 rải khắp bài và không theo thứ tự. Khi đọc, cứ gặp một nhóm người thì ghi ngay loại máy đi kèm.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Ba nơi dùng máy nhận dạng: trường đại học, khu nhà ở, ngân hàng.",
+   "answers": [
+    {
+     "q": 34,
+     "ans": "B",
+     "quote": "their identities must be authenticated by an electronic hand scanner",
+     "how": "\"sports students\" ↔ \"Students who want to enter the University of Montreal's Athletic Complex\"."
+    },
+    {
+     "q": 39,
+     "ans": "D",
+     "quote": "his or her voiceprint must also be verified",
+     "how": "\"home owners\" ứng với \"California housing estates\"."
+    },
+    {
+     "q": 40,
+     "ans": "E",
+     "quote": "customers at some Japanese banks will have to present their faces for scanning",
+     "how": "\"bank customers\" ↔ \"customers at some Japanese banks\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Sinh trắc học là gì và các con số cho thấy nó tăng nhanh.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "iv",
+     "quote": "more than 10,000 facilities, from prisons to day-care centres, monitor people's fingerprints",
+     "how": "\"The figures\" ứng với một loạt con số: 10.000 cơ sở, 60 công ty, 22 triệu và 50 triệu đô la."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Cách hệ thống hoạt động.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "vii",
+     "quote": "Biometric security systems operate by storing a digitised record of some unique human feature",
+     "how": "\"How does it work?\" ↔ \"operate by\"; câu sau tả từng bước quét và đối chiếu."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Máy quét vân tay dùng để kiểm tra người nhận trợ cấp.",
+   "answers": [
+    {
+     "q": 37,
+     "ans": "A",
+     "quote": "Sixteen American states now use biometric fingerprint verification systems to check that people claiming welfare payments are genuine",
+     "how": "\"welfare claimants\" ↔ \"people claiming welfare payments\"."
+    },
+    {
+     "q": 29,
+     "ans": "viii",
+     "quote": "to check that people claiming welfare payments are genuine",
+     "how": "\"Fighting fraud\" ứng với việc kiểm tra người nhận có \"genuine\" hay không, và với \"law-enforcement agencies\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Máy quét bàn tay bán chạy nhất trên thị trường.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "iii",
+     "quote": "the most widely used commercial biometric system is the handkey",
+     "how": "\"This type\" ↔ \"the handkey\"; \"sells best\" ↔ \"the most widely used commercial\"."
+    },
+    {
+     "q": 35,
+     "ans": "B",
+     "quote": "it was used to control access to the Olympic Village in Atlanta by more than 65,000 athletes, trainers and support staff",
+     "how": "\"it\" chỉ \"the handkey\", tức là máy quét bàn tay."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Các nước và công ty đang chuẩn bị dùng gì.",
+   "answers": [
+    {
+     "q": 31,
+     "ans": "ii",
+     "quote": "is preparing to equip all of its airports with biometric face scanners",
+     "how": "\"planning\" ↔ \"is preparing to\" và \"is developing\"; \"Who\" là Malaysia và hãng Nhật."
+    },
+    {
+     "q": 36,
+     "ans": "E",
+     "quote": "biometric face scanners to match passengers with luggage",
+     "how": "\"airline passengers\" ↔ \"passengers\" ở sân bay Malaysia."
+    },
+    {
+     "q": 38,
+     "ans": "B",
+     "quote": "a hand reader used by an American firm to monitor employee attendance",
+     "how": "\"business employees\" ↔ \"employee\" của \"an American firm\"; \"hand scanner\" ↔ \"hand reader\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn G",
+   "idea": "Lo ngại về quyền riêng tư và lạm dụng.",
+   "answers": [
+    {
+     "q": 32,
+     "ans": "i",
+     "quote": "biometrics raise thorny questions about privacy and the potential for abuse",
+     "how": "\"objections\" ↔ \"thorny questions\", \"worry\" và \"critics … complained\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn H",
+   "idea": "Dù vậy, sự ủng hộ vẫn tăng.",
+   "answers": [
+    {
+     "q": 33,
+     "ans": "x",
+     "quote": "biometrics may well be a technology whose time has come",
+     "how": "\"the inevitable\" ↔ \"whose time has come\"; \"Accepting\" ↔ \"support … is growing\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q40: đoạn F có \"cash dispensers\" dùng \"iris scanners\", nhưng danh sách A–F không có iris. Khách ngân hàng nằm ở đoạn A.",
+  "Q30: chữ \"shops\" trong heading iii khiến em ngại chọn vì đoạn E không nói cửa hàng nào. Hãy bám vào \"commercial\".",
+  "Q31: heading v \"Early trials\" dễ nhầm vì có năm 1974, nhưng đó chỉ là một câu. Cả đoạn nói về kế hoạch và thị trường hiện nay.",
+  "Q29 và Q30: đoạn D nói vân tay được dùng rộng nhất, đoạn E nói máy bàn tay được dùng rộng nhất trong thương mại. Đọc kỹ chữ \"commercial\"."
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "step1": "Tiêu đề: xe hơi. Đoán được bài nói về xe cộ và những vấn đề nó gây ra. Lướt câu hỏi thấy \"pollution\", \"city\", \"future solutions\" là đủ hình dung hướng đi.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "14–19",
+   "Matching Information (tìm đoạn A–H)",
+   "Không, đọc hết từng đoạn mới chốt",
+   "past and present; driving habits; relative merits; prediction; increasing use; city development"
+  ],
+  [
+   "20–26",
+   "YES / NO / NOT GIVEN",
+   "Được, theo cụm riêng",
+   "European cities; horse; water; designed; Technology alone; choice of car; Redesigning cities"
+  ]
+ ],
+ "typesNote": "Đề ghi \"concentrate on\", nghĩa là tìm đoạn nói chủ yếu về ý đó, không phải đoạn chỉ nhắc qua.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Số xe và quãng đường đi đều tăng.",
+   "answers": [
+    {
+     "q": 18,
+     "ans": "A",
+     "quote": "There are now over 700 million motor vehicles in the world - and the number is rising by more than 40 million each year",
+     "how": "\"increasing\" ↔ \"rising\"; câu sau thêm quãng đường trung bình tăng từ 8 lên 25 km."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Xe cộ làm không khí thành phố ô nhiễm.",
+   "answers": [
+    {
+     "q": 20,
+     "ans": "NOT GIVEN",
+     "quote": "This concentration of vehicles makes air quality in urban areas unpleasant",
+     "how": "Bài nhắc Moscow và Mexico City làm ví dụ, không so sánh châu Âu với nơi khác."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Xưa đi ngựa, nay đi xe; hàng hóa chuyển sang đường bộ.",
+   "answers": [
+    {
+     "q": 14,
+     "ans": "C",
+     "quote": "Until a hundred years ago, most journeys were in the 20 km range, the distance conveniently accessible by horse",
+     "how": "\"past\" ↔ \"Until a hundred years ago\"; \"present\" ↔ \"Today\"."
+    },
+    {
+     "q": 22,
+     "ans": "NOT GIVEN",
+     "quote": "Today about 90 per cent of inland freight in the United Kingdom is carried by road",
+     "how": "Còn 10% không đi đường bộ, nhưng bài không nói phần đó đi bằng gì."
+    },
+    {
+     "q": 21,
+     "ans": "NO",
+     "quote": "Clearly the world cannot revert to the horse-drawn wagon",
+     "how": "\"useful alternative\" ngược với \"cannot revert to\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Thành phố phải thay đổi để phục vụ xe hơi.",
+   "answers": [
+    {
+     "q": 23,
+     "ans": "YES",
+     "quote": "In Europe most cities are still designed for the old modes of transport",
+     "how": "\"not designed for motor vehicles\" ↔ \"designed for the old modes of transport\"."
+    },
+    {
+     "q": 19,
+     "ans": "D",
+     "quote": "Adaptation to the motor car has involved adding ring roads, one-way systems and parking lots",
+     "how": "\"impact … on city development\" ứng với đường vành đai, bãi đỗ xe và \"Urban sprawl\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "So sánh xe hơi với tàu và xe buýt.",
+   "answers": [
+    {
+     "q": 16,
+     "ans": "E",
+     "quote": "cars easily surpass trains or buses as a flexible and convenient mode of personal transport",
+     "how": "\"relative merits\" là so ưu điểm của hai bên: tàu ít tốn kém cho xã hội hơn, xe hơi tiện hơn. \"Public transport\" ↔ \"trains or buses\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Kỹ thuật có ích nhưng còn tùy người mua và cách lái.",
+   "answers": [
+    {
+     "q": 25,
+     "ans": "YES",
+     "quote": "fuel consumption and exhaust emissions depend on which cars are preferred by customers and how they are driven",
+     "how": "\"choice of car\" ↔ \"which cars are preferred\"; \"attitude to driving\" ↔ \"how they are driven\"."
+    },
+    {
+     "q": 15,
+     "ans": "F",
+     "quote": "buy larger cars than they need for daily purposes or waste fuel by driving aggressively",
+     "how": "\"driving habits\" ↔ \"driving aggressively\"."
+    },
+    {
+     "q": 24,
+     "ans": "YES",
+     "quote": "global car use is increasing at a faster rate than the improvement in emissions and fuel efficiency which technology is now making possible",
+     "how": "\"Technology alone cannot solve\" ứng với việc số xe tăng nhanh hơn mức cải tiến của kỹ thuật."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn G",
+   "idea": "Thiết kế lại thành phố để không cần đi xe.",
+   "answers": [
+    {
+     "q": 26,
+     "ans": "NO",
+     "quote": "One solution that has been put forward is the long-term solution of designing cities and neighbourhoods",
+     "how": "\"short-term\" ngược với \"long-term\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn H",
+   "idea": "Kịch bản mà tác giả cho là dễ xảy ra hơn.",
+   "answers": [
+    {
+     "q": 17,
+     "ans": "H",
+     "quote": "A more likely scenario seems to be a combination of mass transit systems for travel into and around cities, with small 'low emission' cars",
+     "how": "\"the writer's own prediction\" ↔ \"A more likely scenario seems to be\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q17: đoạn G cũng nói về giải pháp tương lai, nhưng đó là đề xuất của người khác (\"has been put forward\") và tác giả thấy khó làm.",
+  "Q15: đoạn D có \"aggressive human behaviour\", nhưng đó là hậu quả xã hội của xe hơi, không phải thói quen lái xe gây ra vấn đề.",
+  "Q22: đừng tự suy luận 10% còn lại đi đường thủy hay đường sắt. Không có câu nào nói thì chọn NOT GIVEN."
+ ]
+}

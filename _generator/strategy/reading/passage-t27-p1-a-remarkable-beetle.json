@@ -1,0 +1,163 @@
+{
+ "step1": "Tiêu đề: một loài bọ cánh cứng đáng chú ý. Câu đầu cho biết đó là bọ hung (dung beetle). Lướt câu hỏi thấy \"Australia\", \"cow pasture\" thì biết bài nói về việc đưa bọ hung vào đồng cỏ ở Úc.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "1–5",
+   "YES / NO / NOT GIVEN",
+   "Được, theo thứ tự bài",
+   "Bush flies; Four thousand; fourteen-year; twenty-six; immediate improvement"
+  ],
+  [
+   "6–8",
+   "Diagram Labelling (chọn tên trong khung)",
+   "Được, nằm trọn trong đoạn 5",
+   "tunnels; cm; depth"
+  ],
+  [
+   "9–13",
+   "Table Completion (tối đa ba từ hoặc một số)",
+   "Được, nằm trọn trong đoạn 6",
+   "1.25 cm; Start of active period; generations; ball roller"
+  ]
+ ],
+ "typesNote": "Bài có 8 đoạn không đánh chữ, em tự đánh số. Câu 6–8 và 9–13 mỗi nhóm chỉ cần một đoạn.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Giới thiệu bọ hung.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Hơn 4.000 loài trên thế giới; loài bản địa Úc tránh phân bò.",
+   "answers": [
+    {
+     "q": 1,
+     "ans": "NOT GIVEN",
+     "quote": "avoiding the soft cattle dung in which bush flies and buffalo flies breed",
+     "how": "Hai loài ruồi được nhắc cùng nhau, bài không so loài nào dễ kiểm soát hơn."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "CSIRO nhập khoảng 50 loài từ 1968 đến 1982.",
+   "answers": [
+    {
+     "q": 2,
+     "ans": "NO",
+     "quote": "the CSIRO imported insects from about 50 different species of dung beetle",
+     "how": "\"Four thousand\" là số loài trên toàn thế giới ở đoạn 2. Số nhập về Úc chỉ khoảng 50."
+    },
+    {
+     "q": 3,
+     "ans": "YES",
+     "quote": "Between 1968 and 1982",
+     "how": "\"a fourteen-year period\": 1982 trừ 1968 là 14 năm."
+    },
+    {
+     "q": 4,
+     "ans": "YES",
+     "quote": "Of the 26 species that are known to have become successfully integrated into the local environment",
+     "how": "\"become established\" ↔ \"become successfully integrated\"; \"At least\" hợp với \"are known to\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Cách thả bọ và thời gian thấy hiệu quả.",
+   "answers": [
+    {
+     "q": 5,
+     "ans": "NO",
+     "quote": "within three or four years the benefits to the pasture are obvious",
+     "how": "\"immediate improvement\" ngược với \"within three or four years\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Các kiểu đường hầm dưới bãi phân.",
+   "answers": [
+    {
+     "q": 7,
+     "ans": "French",
+     "quote": "Some large species originating from France excavate tunnels to a depth of approximately 30 cm below the dung pat",
+     "how": "Đường hầm sâu nhất, có ổ hình xúc xích (\"sausage-shaped brood chambers\")."
+    },
+    {
+     "q": 8,
+     "ans": "Spanish",
+     "quote": "The shallowest tunnels belong to a much smaller Spanish species",
+     "how": "Đường hầm nông nhất, các ổ treo như quả trên cành (\"hang like fruit from the branches of a pear tree\")."
+    },
+    {
+     "q": 6,
+     "ans": "South African",
+     "quote": "South African beetles dig narrow tunnels of approximately 20 cm below the surface of the pat",
+     "how": "Đường hầm hẹp, độ sâu nằm giữa hai loài kia."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Kết hợp nhiều loài để có bọ hoạt động quanh năm.",
+   "answers": [
+    {
+     "q": 9,
+     "ans": "temperate",
+     "quote": "temperate-climate Spanish species",
+     "how": "Cột \"Preferred climate\" ↔ \"temperate-climate\"; kích thước 1.25 cm ứng với \"half this size\" của 2.5 cm."
+    },
+    {
+     "q": 10,
+     "ans": "early spring",
+     "quote": "The latter, which multiply rapidly in early spring",
+     "how": "\"The latter\" là loài Tây Ban Nha; \"Start of active period\" ứng với lúc chúng bắt đầu sinh sôi."
+    },
+    {
+     "q": 11,
+     "ans": "2 to 5",
+     "quote": "produce two to five generations annually",
+     "how": "\"per year\" ↔ \"annually\"."
+    },
+    {
+     "q": 12,
+     "ans": "sub-tropical",
+     "quote": "being a subtropical beetle, prefers the climate of northern and coastal New South Wales",
+     "how": "\"Preferred climate\" ↔ \"prefers the climate\"; loại khí hậu là \"subtropical\"."
+    },
+    {
+     "q": 13,
+     "ans": "South African tunnelling",
+     "quote": "it commonly works with the South African tunnelling species",
+     "how": "\"Complementary species\" ↔ \"works with\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Các lợi ích khác: phân bón, thoáng đất, nước sạch.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Bọ hung trong chăn nuôi bò sữa và việc mua bán chúng.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  }
+ ],
+ "tips": [
+  "Q5: đoạn 4 có chữ \"immediately\", nhưng nó tả lũ bọ chui xuống phân ngay, không tả đồng cỏ tốt lên ngay.",
+  "Q6: \"South African\" xuất hiện hai lần. Loài đào hầm khác với loài lăn phân thành viên (ball roller), loài này sống trên mặt đất.",
+  "Q9 đến Q11: \"The former\" là loài Pháp, \"The latter\" là loài Tây Ban Nha. Đổi chỗ hai từ này là sai cả hàng."
+ ]
+}

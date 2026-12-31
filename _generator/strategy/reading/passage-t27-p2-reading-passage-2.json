@@ -1,0 +1,182 @@
+{
+ "step1": "Bài không có tiêu đề riêng (Q28 bắt em chọn tiêu đề). Đọc câu đầu của Section A: vai trò của chính phủ trong quản lý môi trường. Lướt câu hỏi thấy \"farming\", \"subsidies\", \"soil erosion\" thì biết bài gắn với nông nghiệp.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "14–18",
+   "Matching Headings",
+   "Không, đọc hết từng phần mới chốt",
+   "ý chính Section A–D và F"
+  ],
+  [
+   "19–22",
+   "Table Completion (chọn trong khung)",
+   "Được, nằm trong Section C",
+   "Deforestation; water supply; intensive farming; monoculture"
+  ],
+  [
+   "23–27",
+   "Multiple Choice",
+   "Được, theo thứ tự bài",
+   "1982; Denmark; New Zealand; less enlightened; Uruguay Round"
+  ],
+  [
+   "28",
+   "Multiple Choice (chọn tiêu đề)",
+   "Không, làm cuối cùng",
+   "ý chung cả bài"
+  ]
+ ],
+ "typesNote": "Heading vi \"poor countries\" ứng với Section E, phần này đề không hỏi. Đừng dùng nó cho Section D.",
+ "walk": [
+  {
+   "para": "Section A",
+   "idea": "Chính phủ quản lý môi trường kém, thậm chí trợ cấp cho việc phá hoại.",
+   "answers": [
+    {
+     "q": 14,
+     "ans": "v",
+     "quote": "The role of governments in environmental management is difficult but inescapable",
+     "how": "\"management of the environment\" ↔ \"environmental management\". Câu chủ đề nằm ngay đầu phần."
+    }
+   ]
+  },
+  {
+   "para": "Section B",
+   "idea": "Nông nghiệp chiếm nhiều đất và sản lượng lương thực tăng.",
+   "answers": [
+    {
+     "q": 15,
+     "ans": "vii",
+     "quote": "World food output per head has risen by 4 per cent between the 1970s and 1980s",
+     "how": "\"food output\" lặp lại. Cả phần giải thích vì sao sản lượng tăng, chưa nói đến chính sách."
+    }
+   ]
+  },
+  {
+   "para": "Section C",
+   "idea": "Tác hại của nông nghiệp với rừng, nước, đất và giống cây.",
+   "answers": [
+    {
+     "q": 16,
+     "ans": "ii",
+     "quote": "All these activities may have damaging environmental impacts",
+     "how": "\"The environmental impact\" ↔ \"environmental impacts\"; \"modern farming\" chỉ \"these activities\" vừa kể ở Section B."
+    },
+    {
+     "q": 19,
+     "ans": "G",
+     "quote": "land clearing for agriculture is the largest single cause of deforestation",
+     "how": "\"Clearing land for cultivation\" ↔ \"land clearing for agriculture\"."
+    },
+    {
+     "q": 20,
+     "ans": "C",
+     "quote": "chemical fertilisers and pesticides may contaminate water supplies",
+     "how": "\"chemical inputs\" ↔ \"chemical fertilisers and pesticides\"; \"Degraded water supply\" ↔ \"contaminate water supplies\"."
+    },
+    {
+     "q": 21,
+     "ans": "F",
+     "quote": "more intensive farming and the abandonment of fallow periods tend to exacerbate soil erosion",
+     "how": "\"More intensive farming\" lặp lại; \"exacerbate\" nghĩa là làm nặng thêm."
+    },
+    {
+     "q": 22,
+     "ans": "B",
+     "quote": "the spread of mono-culture and use of high-yielding varieties of crops have been accompanied by the disappearance of old varieties of food plants",
+     "how": "\"Expansion\" ↔ \"spread\"; \"old plant varieties\" ↔ \"old varieties of food plants\"."
+    },
+    {
+     "q": 23,
+     "ans": "C",
+     "quote": "discovered in 1982 that about one-fifth of its farmland was losing topsoil at a rate likely to diminish the soil's productivity",
+     "how": "\"20 per cent\" ↔ \"one-fifth\"; \"significant damage\" ↔ \"likely to diminish the soil's productivity\"."
+    }
+   ]
+  },
+  {
+   "para": "Section D (đoạn 1)",
+   "idea": "Ở nước giàu, trợ cấp khiến nông dân dùng nhiều phân bón và thuốc trừ sâu.",
+   "answers": [
+    {
+     "q": 24,
+     "ans": "B",
+     "quote": "Fertiliser use doubled in Denmark in the period 1960-1985",
+     "how": "\"twice as much\" ↔ \"doubled\"; \"By the mid-1980s\" ↔ \"1985\"."
+    }
+   ]
+  },
+  {
+   "para": "Section D (đoạn 2)",
+   "idea": "New Zealand bỏ trợ cấp và môi trường tốt lên.",
+   "answers": [
+    {
+     "q": 25,
+     "ans": "D",
+     "quote": "Farms began to diversify",
+     "how": "\"farm diversification\" ↔ \"diversify\". Ba thứ còn lại đều giảm hoặc dừng: \"a fall in fertiliser use\", \"cut farm incomes\", \"stopped … over-stocking\"."
+    }
+   ]
+  },
+  {
+   "para": "Section D (đoạn 3)",
+   "idea": "Các nước khác chỉ giảm trợ cấp chứ không bỏ.",
+   "answers": [
+    {
+     "q": 17,
+     "ans": "iv",
+     "quote": "In the rich countries, subsidies for growing crops and price supports for farm output drive up the price of land",
+     "how": "\"government policy\" ↔ \"Government policies\" ở câu đầu phần; các ví dụ Đan Mạch, Hà Lan, New Zealand, EU đều là nước giàu."
+    },
+    {
+     "q": 26,
+     "ans": "C",
+     "quote": "the trend has been to reduce rather than eliminate subsidies",
+     "how": "\"do not recognise … ending subsidies\" ứng với \"rather than eliminate\"; New Zealand được khen vì \"scrapped most farm support\"."
+    }
+   ]
+  },
+  {
+   "para": "Section E",
+   "idea": "Ở nước nghèo, trợ cấp thuốc trừ sâu và phân bón gây thêm tác hại.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Section F",
+   "idea": "Vòng đàm phán Uruguay sẽ cắt trợ cấp và có lợi cho môi trường về lâu dài.",
+   "answers": [
+    {
+     "q": 18,
+     "ans": "i",
+     "quote": "A result of the Uruguay Round of world trade negotiations is likely to be a reduction of 36 per cent in the average levels of farm subsidies",
+     "how": "\"probable\" ↔ \"likely\"; \"the new international trade agreement\" ↔ \"the Uruguay Round of world trade negotiations\"."
+    },
+    {
+     "q": 27,
+     "ans": "A",
+     "quote": "the incentive to manage their land in ways that are sustainable in the long run",
+     "how": "\"sustainable farming practices\" ↔ \"manage their land in ways that are sustainable\"; \"in the long term\" ↔ \"in the long run\"."
+    },
+    {
+     "q": 28,
+     "ans": "A",
+     "quote": "The role of governments in environmental management is difficult but inescapable",
+     "how": "Câu mở bài nêu chủ đề chung. Trợ cấp, xói mòn đất, phân bón đều là ví dụ nằm trong việc quản lý môi trường."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q18: heading ix \"The new prospects for world trade\" cũng có chữ \"trade\", nhưng Section F nói tác động lên nông nghiệp và môi trường, không nói triển vọng thương mại.",
+  "Q24: phương án D lẫn hai số liệu. Tăng 115% trong ba năm là số lần phun, còn lượng thuốc chỉ tăng 69% trong 1975-1984.",
+  "Q23: \"20 per cent\" trong phương án A là mức giảm năng suất. Bài nói 20% diện tích đất bị ảnh hưởng.",
+  "Q28: \"Farm subsidies\" (E) rất dễ chọn vì từ này lặp nhiều, nhưng Section B và C gần như không nói đến trợ cấp."
+ ]
+}

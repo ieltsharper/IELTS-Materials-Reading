@@ -1,0 +1,181 @@
+{
+ "step1": "Tiêu đề: tình trạng nghỉ làm của y tá, một nghiên cứu dài hạn. Bài có đủ các phần Method, Results, Discussion, Conclusion như một báo cáo khoa học, nên em biết trước tìm thông tin ở đâu.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "1–7",
+   "YES / NO / NOT GIVEN",
+   "Được, theo cụm riêng",
+   "for many years; sick leave; 1986 study; Canadian study; 1989 studies; 250 nurses; management practices"
+  ],
+  [
+   "8–13",
+   "Note Completion (một hoặc hai từ)",
+   "Được, theo thứ tự bài",
+   "first strategy; second strategy; third strategy; per cent decrease"
+  ]
+ ],
+ "typesNote": "Em đánh số 12 đoạn văn, bỏ qua các tiêu đề nhỏ. Bài nhắc ba nghiên cứu khác (James, Miller và Norton, Hackett), ghi năm cạnh lề để không lẫn.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Nghỉ làm gây tốn kém; bệnh viện trước đó hầu như chưa làm gì.",
+   "answers": [
+    {
+     "q": 1,
+     "ans": "NO",
+     "quote": "prior to this time, few active steps had been taken to measure, understand or manage the occurrence of absenteeism",
+     "how": "\"for many years\" ngược với \"few active steps had been taken\" trước nghiên cứu này."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Y tá coi nghỉ ốm có lương là quyền lợi nên cứ dùng hết.",
+   "answers": [
+    {
+     "q": 2,
+     "ans": "NO",
+     "quote": "there was no reward or recognition for not utilising the paid sick leave entitlement",
+     "how": "\"benefits in taking as little sick leave as possible\" ngược với \"no reward or recognition for not utilising\"."
+    },
+    {
+     "q": 5,
+     "ans": "NOT GIVEN",
+     "quote": "Similar attitudes have been noted by James (1989)",
+     "how": "Điểm giống nhau ở đây là thái độ của nhân viên với ngày nghỉ ốm. Bài không so sánh thái độ của ban quản lý trong các nghiên cứu."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Khảo sát năm 1986 với 865 nhân viên.",
+   "answers": [
+    {
+     "q": 3,
+     "ans": "NO",
+     "quote": "67 per cent of nurses felt that administration was not sympathetic to the problems shift work causes",
+     "how": "67% thấy ban quản lý không thông cảm, vậy số thấy được hiểu không thể là \"Just over half\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Nghiên cứu ở Canada xếp hạng các lý do nghỉ.",
+   "answers": [
+    {
+     "q": 4,
+     "ans": "YES",
+     "quote": "Other causes, in decreasing order of frequency, were illness in family, family social function, work to do at home and bereavement",
+     "how": "\"a greater cause\" ứng với \"in decreasing order\": \"illness in family\" đứng trước \"work to do at home\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Bệnh viện áp dụng ba chiến lược trong 18 tháng.",
+   "answers": [
+    {
+     "q": 6,
+     "ans": "NO",
+     "quote": "In an attempt to reduce the level of absenteeism amongst the 250 Registered and Enrolled Nurses",
+     "how": "Mục đích là giảm số ngày nghỉ (\"reduce\"), không phải tìm nguyên nhân (\"find out the causes\")."
+    },
+    {
+     "q": 7,
+     "ans": "NOT GIVEN",
+     "quote": "introduced three different, yet potentially complementary, strategies over 18 months",
+     "how": "Bài tả ba chiến lược áp dụng cho y tá. Không có câu nào kết luận cách quản lý của bệnh viện đã thay đổi. Câu này khó phân định, xem thêm phần bẫy."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Chiến lược 1: phần thưởng do doanh nghiệp địa phương tặng.",
+   "answers": [
+    {
+     "q": 8,
+     "ans": "businesses",
+     "quote": "it was possible to secure incentives from local businesses",
+     "how": "\"prizes\" ↔ \"incentives\"; \"donated by\" ứng với \"secure … from\". Viết \"local businesses\" cũng đúng."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Chiến lược 2: nhân viên tự chọn lịch làm.",
+   "answers": [
+    {
+     "q": 9,
+     "ans": "working schedule",
+     "quote": "staff were given the opportunity to determine their working schedule",
+     "how": "\"given more control over\" ↔ \"given the opportunity to determine\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Chiến lược 3: theo dõi và nói chuyện với người nghỉ nhiều.",
+   "answers": [
+    {
+     "q": 10,
+     "ans": "excessive",
+     "quote": "managers would analyse the pattern of absence of staff with excessive sick leave",
+     "how": "\"taking … sick leave\" ↔ \"with excessive sick leave\". Chỗ trống cần tính từ."
+    },
+    {
+     "q": 11,
+     "ans": "voluntary absenteeism",
+     "quote": "Characteristic patterns of potential 'voluntary absenteeism'",
+     "how": "\"appeared to be\" ↔ \"potential\"; \"identified and counselled\" ứng với việc báo cho y tá rồi \"followed up by action\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 9",
+   "idea": "Số liệu: sáu tháng đầu cải thiện 20%, tính cả năm chỉ 5%.",
+   "answers": [
+    {
+     "q": 12,
+     "ans": "20",
+     "quote": "This represents a 20 percent improvement",
+     "how": "\"Initially\" ứng với sáu tháng đầu sau khi có phần thưởng; \"decrease in absenteeism\" ↔ \"improvement\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 10",
+   "idea": "Phần thưởng chỉ có tác dụng ngắn hạn rồi dừng.",
+   "answers": [],
+   "note": "Không chốt câu nào. Đoạn này ứng với câu \"The first strategy was considered ineffective and stopped\" trong phần ghi chú."
+  },
+  {
+   "para": "Đoạn 11",
+   "idea": "Hai chiến lược sau giúp giao tiếp tốt hơn.",
+   "answers": [
+    {
+     "q": 13,
+     "ans": "communication",
+     "quote": "This led to significant improvements in communication between managers and staff",
+     "how": "\"better\" ↔ \"significant improvements in\"; \"A similar effect was found from … the third strategy\" nên cả hai chiến lược cùng kết quả."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 12",
+   "idea": "Số ngày nghỉ giảm không đáng kể, nhưng quan hệ tốt lên.",
+   "answers": [],
+   "note": "Không chốt câu nào. Đoạn này nhắc lại \"improved cooperation and communication\", củng cố Q13."
+  }
+ ],
+ "tips": [
+  "Q3: con số 53% có trong bài và hợp với \"Just over half\", nhưng nó nói về việc xếp lịch công bằng, không nói về ca làm.",
+  "Q12: bài có cả 20 và 5. Chữ \"Initially\" cho biết cần số của giai đoạn đầu.",
+  "Q7: nhiều em chọn YES vì thấy xếp lịch linh hoạt là việc của quản lý. Đó là em tự suy ra. Bài chỉ gọi chúng là \"strategies\" để giảm nghỉ làm."
+ ]
+}

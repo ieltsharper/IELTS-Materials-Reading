@@ -1,0 +1,182 @@
+{
+ "step1": "Bài không có tiêu đề riêng (Q26 bắt em chọn tiêu đề). Câu đầu nói về khả năng đọc viết đi xuống ở trường học. Lướt câu hỏi thấy \"pictures\" lặp nhiều lần, vậy bài bàn về tranh trong sách tập đọc.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "14–17",
+   "Multiple Choice",
+   "Được phần lớn",
+   "bark; pictures; University academics; youngest readers"
+  ],
+  [
+   "18–21",
+   "YES / NO / NOT GIVEN",
+   "Được, theo cụm riêng",
+   "traditionally; word recognition; Older readers; conferences"
+  ],
+  [
+   "22–25",
+   "Matching Information (tìm đoạn A–J)",
+   "Không, đọc hết từng đoạn mới chốt",
+   "differing ages and abilities; against research findings; ignore pictures; misleading information"
+  ],
+  [
+   "26",
+   "Multiple Choice (chọn tiêu đề)",
+   "Không, làm cuối cùng",
+   "ý chung cả bài"
+  ]
+ ],
+ "typesNote": "Mười đoạn đều ngắn. Hai đoạn I và J là hai nghiên cứu, đọc kỹ vì Q24, Q25 dễ nằm ở đó.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Lo ngại về khả năng đọc viết giảm; người ta đang tìm nguyên nhân.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Dùng sách tranh là thói quen lâu đời, không ai đặt câu hỏi.",
+   "answers": [
+    {
+     "q": 18,
+     "ans": "NO",
+     "quote": "When teachers use picture books, they are simply continuing a long-established tradition that is accepted without question",
+     "how": "\"traditionally accepted\" ↔ \"long-established tradition that is accepted\". Truyền thống ở đây là dùng sách tranh, ngược với \"few pictures\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Không có bằng chứng ủng hộ dùng tranh, nhưng sách đầu đời vẫn toàn tranh.",
+   "answers": [
+    {
+     "q": 23,
+     "ans": "C",
+     "quote": "Despite this, from North America to the Antipodes, the first books that many school children receive are totally without text",
+     "how": "\"go against research findings\" ↔ \"Despite this\"; \"this\" chỉ \"a great deal of empirical evidence\" nói tranh có hại."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Giáo viên muốn trẻ vừa nhận ra từ vừa hiểu nghĩa.",
+   "answers": [
+    {
+     "q": 19,
+     "ans": "YES",
+     "quote": "not only the ability to recognise words, but the skills necessary to understand what these words mean",
+     "how": "\"word recognition\" ↔ \"recognise words\"; \"word meaning\" ↔ \"what these words mean\"."
+    },
+    {
+     "q": 14,
+     "ans": "D",
+     "quote": "he or she may not be able to understand much of it: this is called 'barking at text'",
+     "how": "\"difficulty assessing its meaning\" ↔ \"may not be able to understand much of it\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Tranh khiến trẻ không cần tưởng tượng.",
+   "answers": [],
+   "note": "Không chốt câu nào. \"Repetitive phrases\" và \"imagine\" ở đây là chữ của phương án sai B và C trong Q14."
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Trẻ lớn khó bỏ sách tranh; sinh viên Oxford và Cambridge cũng đọc viết kém đi.",
+   "answers": [
+    {
+     "q": 20,
+     "ans": "YES",
+     "quote": "It is hard to wean children off picture books when pictures have played a major part throughout their formative reading experiences",
+     "how": "\"Older readers\" ↔ \"As they grow older\"; \"having difficulty in adjusting\" ↔ \"hard to wean children off\"."
+    },
+    {
+     "q": 22,
+     "ans": "F",
+     "quote": "The least intelligent are most vulnerable, but tests show that even intelligent children are being affected",
+     "how": "\"abilities\" ↔ \"least intelligent\" và \"intelligent children\"; \"differing ages\" ứng với trẻ em, \"senior levels\" và \"undergraduates\"."
+    },
+    {
+     "q": 16,
+     "ans": "D",
+     "quote": "to discuss the noticeably rapid decline in literacy among their undergraduates",
+     "how": "\"significant change\" ↔ \"noticeably rapid decline\"; \"student\" ↔ \"undergraduates\". Chữ \"literature\" trong phương án cần hiểu là khả năng đọc viết (\"literacy\")."
+    },
+    {
+     "q": 21,
+     "ans": "NOT GIVEN",
+     "quote": "recently held joint conferences to discuss",
+     "how": "Hội thảo chỉ để thảo luận. Bài không cho biết kết quả sau đó."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn G",
+   "idea": "Nên tạo hứng thú đọc bằng nghe kể chuyện, không phải bằng tranh.",
+   "answers": [
+    {
+     "q": 17,
+     "ans": "C",
+     "quote": "motivation to read should be provided by listening to stories well read, where children imagine in response to the story",
+     "how": "Tác giả muốn trẻ hiểu từ lời văn. Dùng tranh thay cho việc đó là \"making a great mistake\". Đoạn J củng cố: em nào bỏ qua tranh thì học được nhiều từ hơn."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn H",
+   "idea": "Nhiều tạp chí khoa học cho thấy tranh có hại.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn I",
+   "idea": "Nghiên cứu của Dale Willows: tranh làm đọc chậm và sai.",
+   "answers": [
+    {
+     "q": 15,
+     "ans": "B",
+     "quote": "the closer the pictures were to the words, the slower and more inaccurate the child's reading became",
+     "how": "\"slow down\" ↔ \"slower\"; \"can\" hợp với kết quả nghiên cứu."
+    },
+    {
+     "q": 25,
+     "ans": "I",
+     "quote": "they may well be misled by aspects of the pictures which are not closely related to the meaning of the word",
+     "how": "\"misleading information\" ↔ \"misled\"; \"word meaning\" ↔ \"the meaning of the word\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn J",
+   "idea": "Nghiên cứu của Samuels: không có tranh thì học được nhiều từ nhất.",
+   "answers": [
+    {
+     "q": 24,
+     "ans": "J",
+     "quote": "those who seemed to ignore the pictures and pointed at the words learnt more words than the children who pointed at the pictures",
+     "how": "\"make greater progress\" ↔ \"learnt more words\"; \"ignore\" lặp lại."
+    },
+    {
+     "q": 26,
+     "ans": "C",
+     "quote": "how detrimental pictures are for beginner readers",
+     "how": "Câu này ở đoạn H tóm được cả bài. \"The harm\" ↔ \"detrimental\"; các đoạn B đến J đều nói về tác hại của tranh."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q15: A nghe hợp lý vì đoạn B chê tranh \"increasingly detailed\", nhưng tác giả chống việc dùng tranh nói chung, không đề nghị vẽ đơn giản hơn.",
+  "Q17: D có \"stories\", nhưng bài nói trẻ nghe chuyện, không nói trẻ học cách kể chuyện.",
+  "Q26: A chỉ khớp đoạn A. Tiêu đề phải bao được cả phần nghiên cứu về tranh.",
+  "Q18: đọc kỹ chữ \"few\". Nếu lướt qua chữ này, em sẽ thấy câu rất giống bài và chọn YES."
+ ]
+}

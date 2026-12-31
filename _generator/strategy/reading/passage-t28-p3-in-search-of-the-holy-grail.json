@@ -1,0 +1,170 @@
+{
+ "step1": "Tiêu đề: đi tìm Chén Thánh. Đây là cách nói ví von về một mục tiêu lớn và khó. Lướt câu hỏi thấy \"human genome\", \"DNA\" thì biết bài nói về Dự án bản đồ gen người.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–32",
+   "Sentence Completion (tối đa ba từ hoặc một số)",
+   "Được, theo thứ tự bài",
+   "scale; completion date; on paper; drugs; first success; second success"
+  ],
+  [
+   "33–40",
+   "Matching (phân loại phát biểu A–D)",
+   "Không, phải xem ai nói và nói với thái độ nào",
+   "major diseases; DNA; monsters; mapped; Parents; 'human'; discriminated; past experience"
+  ]
+ ],
+ "typesNote": "Bài có 9 đoạn không đánh chữ, em tự đánh số. Với Q33–40, hỏi hai câu: đây là việc đang làm (C), hy vọng (D) hay nỗi lo? Nếu là nỗi lo thì của tác giả (A) hay của người khác (B)?",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Quy mô của dự án và hy vọng chữa bệnh.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "Apollo programme",
+     "quote": "it is the most ambitious scientific project since the Apollo programme",
+     "how": "\"in scale\" ↔ \"most ambitious\"; \"compares\" ứng với \"since\"."
+    },
+    {
+     "q": 28,
+     "ans": "next century",
+     "quote": "it will not be complete until early next century",
+     "how": "\"completion date\" ↔ \"will not be complete until\"."
+    },
+    {
+     "q": 33,
+     "ans": "D",
+     "quote": "this project should open up new understanding of, and new treatments for, many of the ailments that afflict humanity",
+     "how": "\"major diseases\" ↔ \"ailments\"; \"should\" và \"new hope\" trong câu sau cho biết đây là hy vọng."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Mục tiêu của dự án; có người lo ngại.",
+   "answers": [
+    {
+     "q": 34,
+     "ans": "C",
+     "quote": "to map and analyse every single gene within the double helix of humanity's DNA",
+     "how": "\"recorded and studied\" ↔ \"map and analyse\"; đây là mục tiêu, tức là thông tin thực tế về dự án."
+    },
+    {
+     "q": 35,
+     "ans": "B",
+     "quote": "others see the future through a darker glass, and fear that the project may open the door to a world peopled by Frankenstein's monsters",
+     "how": "\"others … fear\" là nỗi lo của người khác, tác giả chỉ thuật lại."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Bộ gen dài hơn 3 tỉ chữ cái, in ra khoảng 7.000 cuốn.",
+   "answers": [
+    {
+     "q": 29,
+     "ans": "7,000",
+     "quote": "on the printed page it would fill about 7,000 volumes",
+     "how": "\"books\" ↔ \"volumes\"; \"on paper\" ↔ \"on the printed page\"."
+    },
+    {
+     "q": 36,
+     "ans": "C",
+     "quote": "the position of every letter and its relation to its neighbours will have been tracked down, analysed and recorded",
+     "how": "\"correct order\" ↔ \"position\"; \"inter-relation\" ↔ \"its relation to its neighbours\". Đây vẫn là mô tả công việc."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Lỗi ở một gen có thể gây bệnh chết người.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Bệnh do gen không chữa bằng thuốc được; hai phát hiện đầu tiên.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "disease",
+     "quote": "None of the single-gene disorders is a disease in the conventional sense, for which it would be possible to administer a curative drug",
+     "how": "\"strictly speaking\" ↔ \"in the conventional sense\"; \"treated with drugs\" ↔ \"administer a curative drug\"."
+    },
+    {
+     "q": 31,
+     "ans": "muscular dystrophy",
+     "quote": "identified the genetic defect underlying one type of muscular dystrophy",
+     "how": "\"one form of\" ↔ \"one type of\"; năm 1986 là thành công đầu tiên."
+    },
+    {
+     "q": 32,
+     "ans": "cystic fibrosis",
+     "quote": "they had found the site of the gene which, when defective, gives rise to cystic fibrosis",
+     "how": "\"second success\" ứng với năm 1989; \"the cause of\" ↔ \"gives rise to\"."
+    },
+    {
+     "q": 37,
+     "ans": "D",
+     "quote": "the parents will be relieved of worry and stress",
+     "how": "\"no longer worry\" ↔ \"relieved of worry\"; đoạn này mở bằng \"there is hope of progress\", nên là hy vọng."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Từ gen gây bệnh, các nhà khoa học mở rộng ra cả bộ gen.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Có người lo con người bị thu lại chỉ còn là chương trình gen.",
+   "answers": [
+    {
+     "q": 38,
+     "ans": "B",
+     "quote": "many people are concerned that such an emphasis on humanity's genetic constitution may distort our sense of values",
+     "how": "\"many people are concerned\" là nỗi lo của người khác; \"solely in terms of\" ứng với \"more than just the expression of a genetic program\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Nếu dùng không khôn ngoan, tri thức mới có thể gây phân biệt đối xử.",
+   "answers": [
+    {
+     "q": 39,
+     "ans": "A",
+     "quote": "it also holds the threat of creating new forms of discrimination and new methods of oppression",
+     "how": "\"in new ways\" ↔ \"new forms of\". Không có \"others\" hay \"many people\", vậy là lời của chính tác giả."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 9",
+   "idea": "Bài học từ năng lượng nguyên tử.",
+   "answers": [
+    {
+     "q": 40,
+     "ans": "A",
+     "quote": "We need only look at the past to understand the danger",
+     "how": "\"From past experience\" ↔ \"look at the past\"; \"We\" cho biết tác giả nói ý của mình."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q28: chỉ được tối đa ba từ. \"next century\" hoặc \"early next century\" đều vừa.",
+  "Q31 và Q32: hai bệnh nằm cạnh nhau. Dựa vào năm 1986 và 1989 để xếp đúng thứ tự. Cystic fibrosis đã được nhắc từ đoạn 3 nhưng thành công này đến sau.",
+  "Q35 và Q39 đều là nỗi lo. Khác nhau ở chủ ngữ: \"others … fear\" là B, câu khẳng định không gắn với ai là A.",
+  "Q34 và Q36: dù nói về tương lai, hai câu này tả việc dự án sẽ làm, nên là C chứ không phải D."
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "step1": "Tiêu đề: lý thuyết về vai trò. Các tiêu đề nhỏ \"Role set\", \"Role definition\", \"Role ambiguity\" cho biết bài định nghĩa từng thuật ngữ. Vai trò ở đây là vai của một người trong quan hệ với người khác.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "29–35",
+   "YES / NO / NOT GIVEN",
+   "Được, theo thứ tự bài",
+   "soldiers; Accountants; dress; marriage rituals; furniture; role ambiguity; Job descriptions"
+  ],
+  [
+   "36–39",
+   "Sentence Completion (một hoặc hai từ)",
+   "Được, cần nắm định nghĩa từng thuật ngữ",
+   "office; ceremony; wig; parents"
+  ],
+  [
+   "40",
+   "Multiple Choice (nguồn bài đọc)",
+   "Không, làm cuối cùng",
+   "taken from"
+  ]
+ ],
+ "typesNote": "Em đánh số 9 đoạn văn, bỏ qua tiêu đề nhỏ và hình. Ví dụ trong Q36–39 không có trong bài. Em phải hiểu thuật ngữ rồi áp vào tình huống mới.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Role set là nhóm người mà một cá nhân giao tiếp trong một tình huống.",
+   "answers": [
+    {
+     "q": 39,
+     "ans": "role set",
+     "quote": "He has the focal role and can be regarded as sitting in the middle of a group of people, with whom he interacts in some way in that situation",
+     "how": "Hiệu trưởng là \"focal person\"; phụ huynh là \"a group of people, with whom he interacts\". Câu sau gọi nhóm này là \"his role set\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Role set gồm những người có tương tác đáng kể.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Vai trò được xác định bởi kỳ vọng của những người xung quanh.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Vai trò có thể ăn vào tính cách.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "YES",
+     "quote": "there is some likelihood that all accountants will be alike",
+     "how": "\"may be similar\" ↔ \"some likelihood that … will be alike\"; \"because they have the same type of job\" ↔ \"forced that way by the expectations of their role\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Role sign là dấu hiệu cho biết vai trò, đơn giản nhất là đồng phục.",
+   "answers": [
+    {
+     "q": 38,
+     "ans": "role sign",
+     "quote": "The simplest of role signs is a uniform",
+     "how": "Bộ tóc giả của thẩm phán là một phần trang phục, nhìn vào biết ngay vai trò, giống \"uniform\"."
+    },
+    {
+     "q": 29,
+     "ans": "NOT GIVEN",
+     "quote": "The number of stripes on your arm or pips on your shoulder is a very precise role definition",
+     "how": "Bài chỉ tả vai trò trong quân đội đã rất rõ. Không có câu nào bàn có nên làm rõ thêm hay không."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Trang phục là role sign trong đời sống xã hội.",
+   "answers": [
+    {
+     "q": 31,
+     "ans": "YES",
+     "quote": "Without role signs, who is to know who has what role?",
+     "how": "Tác giả nói việc xóa nhòa dấu hiệu này \"makes some people very insecure\", rồi hỏi câu tu từ. Cả hai cho thấy giữ trang phục làm dấu hiệu là có ích."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Địa điểm, nghi lễ và đồ đạc văn phòng cũng là role sign.",
+   "answers": [
+    {
+     "q": 37,
+     "ans": "ritual",
+     "quote": "the change of role has to have a very obvious sign, hence rituals",
+     "how": "Lễ tốt nghiệp đánh dấu bước chuyển từ sinh viên sang cử nhân, giống ví dụ đám cưới. Đề có \"an important\" nên dùng số ít."
+    },
+    {
+     "q": 32,
+     "ans": "NOT GIVEN",
+     "quote": "It is interesting to observe, for instance, some decline in the emphasis given to marriage rituals",
+     "how": "Tác giả chỉ thấy điều này \"interesting\" và giải thích nguyên nhân, không nói nên đảo ngược."
+    },
+    {
+     "q": 36,
+     "ans": "role sign",
+     "quote": "office signs and furniture are often used as role signs",
+     "how": "Phòng rộng và thảm đắt tiền ứng với \"office signs and furniture\"."
+    },
+    {
+     "q": 33,
+     "ans": "YES",
+     "quote": "they may serve a purpose as a kind of uniform in a democratic society",
+     "how": "\"in the same way as dress\" ↔ \"as a kind of uniform\"; \"Today\" ứng với \"in a democratic society\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Role ambiguity là khi vai trò không rõ; không hẳn là xấu.",
+   "answers": [
+    {
+     "q": 34,
+     "ans": "NO",
+     "quote": "Not necessarily, for the ability to shape one's own role is one of the freedoms that many people desire",
+     "how": "\"Is this bad? Not necessarily\" cho thấy tác giả không cho rằng cần xóa bỏ sự mơ hồ này."
+    },
+    {
+     "q": 35,
+     "ans": "NO",
+     "quote": "they are often a list of formal jobs and duties that say little about the more subtle and informal expectations of the role",
+     "how": "\"eliminate\" ngược với kết quả nêu ở cuối đoạn: \"heighten the sense of role ambiguity\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 9",
+   "idea": "Khi vai trò không rõ, những người xung quanh cũng thấy bất an.",
+   "answers": [
+    {
+     "q": 40,
+     "ans": "B",
+     "quote": "Looking at role ambiguity from the other side, from the point of view of the members of the role set",
+     "how": "Bài định nghĩa thuật ngữ, có hình minh họa (\"as in Figure 6\"), có ví dụ về quản lý và tổ chức. Đó là cách viết của sách giáo khoa."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q35: câu \"they lessen this role ambiguity\" dễ làm em chọn YES. \"Lessen\" là giảm bớt, còn \"eliminate\" là xóa hẳn, và riêng với quản lý thì bản mô tả công việc còn làm mơ hồ hơn.",
+  "Q32: thấy \"decline in emphasis on marriage rituals\" gần như y nguyên thì mới là đúng chỗ. Phần \"should be reversed\" không có trong bài.",
+  "Q36 và Q38 cùng một đáp án. Đề không cấm lặp, nên đừng ngại viết \"role sign\" hai lần.",
+  "Q40: C sai vì role signs chỉ là một phần của bài. A sai vì bài phân tích khái niệm chứ không hướng dẫn quản lý mới phải làm gì."
+ ]
+}
