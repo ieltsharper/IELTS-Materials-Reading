@@ -1,0 +1,40 @@
+{
+ "awl": [
+  {"word": "area", "forms": ["areas"], "sublist": 1, "vi": "khu vực", "context": "High levels of serotonin in certain **areas** of the nervous system make people…"},
+  {"word": "evidence", "forms": ["evidence"], "sublist": 1, "vi": "bằng chứng", "context": "…mood is made believable by the **evidence** for a connection between behaviour and…"},
+  {"word": "function", "forms": ["functioning"], "sublist": 1, "vi": "hoạt động, vận hành", "context": "…temperature did not slow down mental **functioning** directly, but the feeling of cold…"},
+  {"word": "involved", "forms": ["involve", "involved"], "sublist": 1, "vi": "bao gồm, đòi hỏi; tham gia, liên quan", "context": "This in turn might **involve** the level of a hormone called melatonin, produced…"},
+  {"word": "research", "forms": ["research", "researchers"], "sublist": 1, "vi": "nghiên cứu; nhà nghiên cứu", "context": "**Research** in the United States has shown a relationship between temperature and street riots."},
+  {"word": "significant", "forms": ["significantly", "significant"], "sublist": 1, "vi": "đáng kể, quan trọng", "context": "But **significantly**, their performance was impaired as soon as they were put into…"},
+  {"word": "variables", "forms": ["varying"], "sublist": 1, "vi": "thay đổi, khác nhau", "context": "These changes seem to be triggered by **varying** melatonin levels."},
+  {"word": "affect", "forms": ["affected", "affects", "affective"], "sublist": 2, "vi": "ảnh hưởng đến; thuộc cảm xúc", "context": "Hormone levels - and hence our moods - may be **affected** by the weather."},
+  {"word": "conduct", "forms": ["conducted"], "sublist": 2, "vi": "tiến hành, thực hiện", "context": "Psychologists have **conducted** studies showing that people become less sceptical and more optimistic…"},
+  {"word": "consumer", "forms": ["consumption"], "sublist": 2, "vi": "lượng ăn vào", "context": "For example, food **consumption** of stags increases during the winter, reaching a peak…"},
+  {"word": "normal", "forms": ["normal"], "sublist": 2, "vi": "bình thường", "context": "…the concentration of positively charged particles is greater than **normal** in these winds."},
+  {"word": "positive", "forms": ["positively", "positive"], "sublist": 2, "vi": "dương (điện tích)", "context": "…that the air can become slightly **positively** charged when large thunderclouds are generating…"},
+  {"word": "link", "forms": ["links", "link"], "sublist": 3, "vi": "mối liên hệ, liên kết", "context": "Scientists are working to discover the **links** between the weather and human beings'…"},
+  {"word": "negative", "forms": ["negative", "negatively"], "sublist": 3, "vi": "âm (điện tích)", "context": "These small machines raise the number of **negative** ions in the air in a room."},
+  {"word": "reaction", "forms": ["react", "reacting", "reactive"], "sublist": 3, "vi": "phản ứng; mang tính phản ứng", "context": "People’s moods too, have been shown to **react** to the length of the daylight hours."},
+  {"word": "task", "forms": ["tasks"], "sublist": 3, "vi": "nhiệm vụ, bài tập", "context": "The colder water made the divers worse at simple arithmetic and other mental **tasks**."},
+  {"word": "apparent", "forms": ["apparently"], "sublist": 4, "vi": "có vẻ như", "context": "However, this **apparently** does not just depend on the temperature."},
+  {"word": "concentration", "forms": ["concentration"], "sublist": 4, "vi": "nồng độ", "context": "It may be significant that the **concentration** of positively charged particles is greater…"},
+  {"word": "cycle", "forms": ["cycle"], "sublist": 4, "vi": "chu kỳ", "context": "…- changes that are needed to cope with the **cycle** of the seasons."},
+  {"word": "hence", "forms": ["hence"], "sublist": 4, "vi": "do đó, vì thế", "context": "Hormone levels - and **hence** our moods - may be affected by the weather."},
+  {"word": "energy", "forms": ["energy"], "sublist": 5, "vi": "năng lượng", "context": "They become so depressed and lacking in **energy** that their work and social life…"},
+  {"word": "exposure", "forms": ["exposed", "exposure"], "sublist": 5, "vi": "được tiếp xúc với; sự tiếp xúc", "context": "Some Russian scientists claim that children learn better after being **exposed** to ultraviolet light."},
+  {"word": "generated", "forms": ["generating"], "sublist": 5, "vi": "tạo ra, sinh ra", "context": "…positively charged when large thunderclouds are **generating** the intense electrical fields that cause…"},
+  {"word": "mental", "forms": ["mental"], "sublist": 5, "vi": "thuộc tinh thần, trí óc", "context": "The colder water made the divers worse at simple arithmetic and other **mental** tasks."},
+  {"word": "psychology", "forms": ["psychologists", "psychologist"], "sublist": 5, "vi": "nhà tâm lý học", "context": "**Psychologists** have also studied how being cold affects performance."},
+  {"word": "minimum", "forms": ["minimum"], "sublist": 6, "vi": "tối thiểu", "context": "…rises to a peak in September, before dropping to another **minimum** in November."},
+  {"word": "chemical", "forms": ["chemical"], "sublist": 7, "vi": "chất hóa học", "context": "…increases the levels of serotonin (a **chemical** involved in sending signals in the…"},
+  {"word": "dramatic", "forms": ["dramatically"], "sublist": 8, "vi": "một cách mạnh mẽ, đáng kể", "context": "The frequency of riots rises **dramatically** as the weather gets warmer, hitting a…"},
+  {"word": "intensity", "forms": ["intense"], "sublist": 8, "vi": "mãnh liệt, dữ dội", "context": "…when large thunderclouds are generating the **intense** electrical fields that cause lightning flashes."},
+  {"word": "trigger", "forms": ["triggered", "trigger"], "sublist": 9, "vi": "kích hoạt, gây ra", "context": "These changes seem to be **triggered** by varying melatonin levels."},
+  {"word": "depression", "forms": ["depression", "depressed"], "sublist": 10, "vi": "trầm cảm, suy thoái; chán nản, trầm cảm", "context": "Gloomy weather can cause **depression**, but sunshine appears to raise the spirits."}
+ ],
+ "collocations": [
+  {"collocation": "conduct (a) study", "forms": ["conducted studies"], "vi": "tiến hành nghiên cứu"},
+  {"collocation": "high level", "forms": ["high levels"], "vi": "mức cao"},
+  {"collocation": "reach (a) peak", "forms": ["reaching a peak"], "vi": "đạt đỉnh"}
+ ]
+}

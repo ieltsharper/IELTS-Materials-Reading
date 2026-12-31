@@ -1,0 +1,39 @@
+{
+ "awl": [
+  {"word": "area", "forms": ["area"], "sublist": 1, "vi": "diện tích, vùng", "context": "…to smother about 110,000 sq km of pasture, half the **area** of Victoria."},
+  {"word": "available", "forms": ["available"], "sublist": 1, "vi": "sẵn có", "context": "A number of species are **available** from the CSIRO or through a small…"},
+  {"word": "benefit", "forms": ["benefits"], "sublist": 1, "vi": "lợi ích", "context": "…and within three or four years the **benefits** to the pasture are obvious."},
+  {"word": "environment", "forms": ["environment", "environments"], "sublist": 1, "vi": "môi trường", "context": "…become successfully integrated into the local **environment**, only one, an African species released…"},
+  {"word": "evidence", "forms": ["evident"], "sublist": 1, "vi": "rõ ràng", "context": "However, other benefits have become **evident**."},
+  {"word": "period", "forms": ["periods"], "sublist": 1, "vi": "thời kỳ, giai đoạn", "context": "…and autumn, farmers require a variety of species with overlapping **periods** of activity."},
+  {"word": "process", "forms": ["process"], "sublist": 1, "vi": "quá trình", "context": "…into a pasture is a simple **process**: approximately 1,500 beetles are released, a…"},
+  {"word": "required", "forms": ["require"], "sublist": 1, "vi": "cần, đòi hỏi", "context": "…in spring, summer and autumn, farmers **require** a variety of species with overlapping…"},
+  {"word": "research", "forms": ["research"], "sublist": 1, "vi": "nghiên cứu", "context": "…scientist at the Australian Government’s premier **research** organisation, the Commonwealth Scientific and Industrial…"},
+  {"word": "source", "forms": ["source"], "sublist": 1, "vi": "nguồn, nguồn gốc", "context": "…beetle larvae have finished pupation, the residue is a first-rate **source** of fertiliser."},
+  {"word": "initial", "forms": ["initially"], "sublist": 3, "vi": "ban đầu", "context": "Dung beetles were **initially** introduced in the late 1960s with a view to…"},
+  {"word": "maximum", "forms": ["maximum"], "sublist": 3, "vi": "tối đa", "context": "For **maximum** dung burial in spring, summer and autumn, farmers require a variety…"},
+  {"word": "removed", "forms": ["removing"], "sublist": 3, "vi": "loại bỏ, lấy đi", "context": "…view to controlling buffalo flies by **removing** the dung within a day or…"},
+  {"word": "annual", "forms": ["annually"], "sublist": 4, "vi": "hằng năm", "context": "The latter, which multiply rapidly in early spring, produce two to five generations **annually**."},
+  {"word": "approximate", "forms": ["approximately"], "sublist": 4, "vi": "khoảng, xấp xỉ", "context": "…a pasture is a simple process: **approximately** 1,500 beetles are released, a handful…"},
+  {"word": "integration", "forms": ["integrated"], "sublist": 4, "vi": "hòa nhập, tích hợp", "context": "…are known to have become successfully **integrated** into the local environment, only one,…"},
+  {"word": "obvious", "forms": ["obvious"], "sublist": 4, "vi": "rõ ràng", "context": "…and within three or four years the benefits to the pasture are **obvious**."},
+  {"word": "evolution", "forms": ["evolved"], "sublist": 5, "vi": "tiến hóa, phát triển dần", "context": "…species of these remarkable creatures have **evolved** and adapted to the world’s different…"},
+  {"word": "generation", "forms": ["generations", "generation"], "sublist": 5, "vi": "thế hệ", "context": "…and produce only one or two **generations** of offspring from late spring until autumn."},
+  {"word": "sustainable", "forms": ["sustaining"], "sublist": 5, "vi": "duy trì, kéo dài", "context": "…their new environment, soon become a permanent, self-**sustaining** part of the local ecology."},
+  {"word": "attached", "forms": ["attached"], "sublist": 6, "vi": "gắn vào, gắn bó", "context": "…the pat, which are rolled away and **attached** to the bases of plants."},
+  {"word": "recovery", "forms": ["recover"], "sublist": 6, "vi": "phục hồi, lấy lại", "context": "The former are slow to **recover** from the winter cold and produce only…"},
+  {"word": "adaptation", "forms": ["adapted", "adapt"], "sublist": 7, "vi": "thích nghi, điều chỉnh", "context": "…these remarkable creatures have evolved and **adapted** to the world’s different climates and…"},
+  {"word": "channel", "forms": ["channels"], "sublist": 7, "vi": "kênh, dòng dẫn nước", "context": "…abandoned by the beetles provide excellent aeration and water **channels** for root systems."},
+  {"word": "chemical", "forms": ["chemical"], "sublist": 7, "vi": "hóa học, hóa chất", "context": "…were not for the dung beetle, **chemical** fertiliser and dung would be washed…"},
+  {"word": "decades", "forms": ["decades"], "sublist": 7, "vi": "thập kỷ", "context": "…the successful management of dairy farms in Australia over the past few **decades**."},
+  {"word": "disposal", "forms": ["dispose"], "sublist": 7, "vi": "vứt bỏ, xử lý", "context": "Without the beetles to **dispose** of the dung, cow pats would litter pastures…"},
+  {"word": "release", "forms": ["released"], "sublist": 7, "vi": "được thả ra", "context": "…environment, only one, an African species **released** in northern Australia, has reached its…"},
+  {"word": "abandon", "forms": ["abandoned"], "sublist": 8, "vi": "từ bỏ, bỏ hoang", "context": "The tunnels **abandoned** by the beetles provide excellent aeration and water channels for…"},
+  {"word": "integral", "forms": ["integral"], "sublist": 9, "vi": "không thể thiếu", "context": "Dung beetles have become an **integral** part of the successful management of dairy…"},
+  {"word": "overlap", "forms": ["overlapping"], "sublist": 9, "vi": "chồng chéo, trùng nhau", "context": "…and autumn, farmers require a variety of species with **overlapping** periods of activity."}
+ ],
+ "collocations": [
+  {"collocation": "become evident", "forms": ["become evident"], "vi": "trở nên rõ ràng"},
+  {"collocation": "integral part", "forms": ["integral part"], "vi": "phần không thể thiếu"}
+ ]
+}
