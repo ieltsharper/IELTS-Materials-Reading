@@ -1,0 +1,31 @@
+{
+ "awl": [
+  {"word": "benefit", "forms": ["benefiting"], "sublist": 1, "vi": "được hưởng lợi", "context": "For the moment, those **benefiting** most from the Spoken Corpus are foreign learners."},
+  {"word": "data", "forms": ["data"], "sublist": 1, "vi": "dữ liệu", "context": "For the first time, dictionary publishers are incorporating real, spoken English into their **data**."},
+  {"word": "evidence", "forms": ["evidence"], "sublist": 1, "vi": "bằng chứng", "context": "…but in reality it is used, **evidence** shows, by someone to prevent the…"},
+  {"word": "involved", "forms": ["involved"], "sublist": 1, "vi": "tham gia, liên quan", "context": "…initiative carried out by several groups **involved** in the production of language learning…"},
+  {"word": "process", "forms": ["process"], "sublist": 1, "vi": "quá trình", "context": "The sifting out **process** is as vital as ever."},
+  {"word": "research", "forms": ["research", "researchers"], "sublist": 1, "vi": "nghiên cứu; nhà nghiên cứu", "context": "“This kind of **research** would be impossible without computers,” said Delia Summers, a…"},
+  {"word": "appropriate", "forms": ["appropriate"], "sublist": 2, "vi": "phù hợp", "context": "…or “be a picky eater”, allowing the student to choose the **appropriate** phrase."},
+  {"word": "computer", "forms": ["computerised", "computers", "computer"], "sublist": 2, "vi": "được vi tính hóa; máy tính", "context": "…typists transcribed the tapes to produce a **computerised** database of ten million words."},
+  {"word": "published", "forms": ["publishers"], "sublist": 3, "vi": "nhà xuất bản", "context": "For the first time, dictionary **publishers** are incorporating real, spoken English into their data."},
+  {"word": "technology", "forms": ["technology"], "sublist": 3, "vi": "công nghệ", "context": "The latest **technology**, and simple technology at that, is revolutionising the content of…"},
+  {"word": "access", "forms": ["access"], "sublist": 4, "vi": "sự tiếp cận, truy cập", "context": "It gives lexicographers (people who write dictionaries) **access** to a more vibrant, up-to-date vernacular…"},
+  {"word": "project", "forms": ["project"], "sublist": 4, "vi": "dự án", "context": "In one **project**, 150 volunteers each agreed to discreetly tie a Walkman recorder…"},
+  {"word": "image", "forms": ["image"], "sublist": 5, "vi": "hình ảnh", "context": "…a lot of words, but the **image** was always rather dry and dusty."},
+  {"word": "accurate", "forms": ["accurate"], "sublist": 6, "vi": "chính xác", "context": "“They allow dictionaries to be more **accurate** and give a feel for how…"},
+  {"word": "incorporated", "forms": ["incorporating"], "sublist": 6, "vi": "kết hợp, đưa vào", "context": "For the first time, dictionary publishers are **incorporating** real, spoken English into their data."},
+  {"word": "initiatives", "forms": ["initiative"], "sublist": 6, "vi": "sáng kiến", "context": "…the larger British National Corpus, an **initiative** carried out by several groups involved…"},
+  {"word": "revealed", "forms": ["reveals"], "sublist": 6, "vi": "tiết lộ, cho thấy", "context": "It also **reveals** the power of the pauses and noises we use to…"},
+  {"word": "tapes", "forms": ["tapes"], "sublist": 6, "vi": "băng ghi", "context": "…data was collected, the length of **tapes** was 35 times the depth of…"},
+  {"word": "transformation", "forms": ["transformed"], "sublist": 6, "vi": "biến đổi, chuyển hóa", "context": "“It has **transformed** the way lexicographers work."},
+  {"word": "definite", "forms": ["definitely"], "sublist": 7, "vi": "chắc chắn, rõ ràng", "context": "They were probably good at crosswords and **definitely** knew a lot of words, but…"},
+  {"word": "voluntary", "forms": ["volunteers"], "sublist": 7, "vi": "tình nguyện viên", "context": "In one project, 150 **volunteers** each agreed to discreetly tie a Walkman recorder…"},
+  {"word": "revolution", "forms": ["revolutionising"], "sublist": 9, "vi": "cách mạng hóa", "context": "…and simple technology at that, is **revolutionising** the content of dictionaries and the…"},
+  {"word": "team", "forms": ["teams"], "sublist": 9, "vi": "đội, nhóm", "context": "**Teams** of audio typists transcribed the tapes to produce a computerised database of…"},
+  {"word": "compiled", "forms": ["compiling"], "sublist": 10, "vi": "biên soạn, tổng hợp", "context": "The **compiling** of dictionaries has been historically the provenance of studious professorial types…"}
+ ],
+ "collocations": [
+  {"collocation": "collect data", "forms": ["data was collected"], "vi": "thu thập dữ liệu"}
+ ]
+}
