@@ -1,0 +1,29 @@
+{
+ "awl": [
+  {"word": "available", "forms": ["available", "availability"], "sublist": 1, "vi": "sẵn có; sự sẵn có", "context": "That day she was lucky- a doctor was **available** to see her."},
+  {"word": "major", "forms": ["major"], "sublist": 1, "vi": "lớn, quan trọng", "context": "…Kim Schaefer, sales representative of a **major** global pharmaceutical company, walked into a…"},
+  {"word": "research", "forms": ["research"], "sublist": 1, "vi": "nghiên cứu", "context": "…a whole invest more in marketing than they do in **research** and development."},
+  {"word": "source", "forms": ["sources"], "sublist": 1, "vi": "nguồn, nguồn gốc", "context": "…and prescriptions they deliver are primary **sources** of drug education for healthcare givers."},
+  {"word": "affect", "forms": ["affected"], "sublist": 2, "vi": "ảnh hưởng đến", "context": "…the University of Washington investigated how drug sample availability **affected** what physicians prescribe."},
+  {"word": "conclusion", "forms": ["conclusion"], "sublist": 2, "vi": "kết luận", "context": "…131 doctors self-reported their prescribing patterns-the **conclusion** was that the availability of samples…"},
+  {"word": "conduct", "forms": ["conducted"], "sublist": 2, "vi": "tiến hành, thực hiện", "context": "Though few comprehensive studies have been **conducted**, one by the University of Washington…"},
+  {"word": "investment", "forms": ["investment", "invest"], "sublist": 2, "vi": "sự đầu tư; đầu tư", "context": "With the huge **investment** the industry has placed in face-to-face selling, sales people…"},
+  {"word": "primary", "forms": ["primary"], "sublist": 2, "vi": "chính, chủ yếu", "context": "…reprints and prescriptions they deliver are **primary** sources of drug education for healthcare givers."},
+  {"word": "strategies", "forms": ["strategies"], "sublist": 2, "vi": "chiến lược", "context": "…chicken-or-egg question - businesses won’t use **strategies** that don’t work, so are doctors…"},
+  {"word": "funds", "forms": ["funding"], "sublist": 3, "vi": "nguồn tài trợ", "context": "…the field- and the amount of **funding** used to promote their causes- forces…"},
+  {"word": "investigation", "forms": ["investigated"], "sublist": 4, "vi": "điều tra, nghiên cứu", "context": "…one by the University of Washington **investigated** how drug sample availability affected what…"},
+  {"word": "promote", "forms": ["promotional", "promote"], "sublist": 4, "vi": "thuộc quảng bá; thúc đẩy, quảng bá", "context": "…rep -a car trunk full of **promotional** gifts and gadgets, a budget that…"},
+  {"word": "medical", "forms": ["medical"], "sublist": 5, "vi": "thuộc y tế, y khoa", "context": "…global pharmaceutical company, walked into a **medical** center in New York to bring…"},
+  {"word": "lecture", "forms": ["lecture"], "sublist": 6, "vi": "bài giảng", "context": "…to offer in exchange for doctors' attendance at her company’s next educational **lecture**."},
+  {"word": "comprehensive", "forms": ["comprehensive"], "sublist": 7, "vi": "đầy đủ, bao quát", "context": "Though few **comprehensive** studies have been conducted, one by the University of Washington…"},
+  {"word": "global", "forms": ["global"], "sublist": 7, "vi": "toàn cầu", "context": "…Schaefer, sales representative of a major **global** pharmaceutical company, walked into a medical…"},
+  {"word": "prospect", "forms": ["prospect"], "sublist": 8, "vi": "khách hàng tiềm năng", "context": "…the common practice of buying a **prospect**’s time with a free meal, and…"},
+  {"word": "ethical", "forms": ["ethical"], "sublist": 9, "vi": "thuộc đạo đức", "context": "Selling Pharmaceuticals is a daily exercise in **ethical** judgment."}
+ ],
+ "collocations": [
+  {"collocation": "conduct (a) study", "forms": ["studies have been conducted"], "vi": "tiến hành nghiên cứu"},
+  {"collocation": "primary source", "forms": ["primary sources"], "vi": "nguồn chính"},
+  {"collocation": "provide information", "forms": ["provide much-needed information"], "vi": "cung cấp thông tin"},
+  {"collocation": "use (a) strategy", "forms": ["use strategies"], "vi": "dùng chiến lược, cách làm"}
+ ]
+}

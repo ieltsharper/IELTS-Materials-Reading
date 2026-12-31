@@ -1,0 +1,42 @@
+{
+ "awl": [
+  {"word": "economic", "forms": ["economy"], "sublist": 1, "vi": "nền kinh tế", "context": "But the daytime **economy** is already heavily exploited by other creatures such as birds."},
+  {"word": "occur", "forms": ["occur"], "sublist": 1, "vi": "nảy ra (trong đầu)", "context": "The first one that might **occur** to him is to manufacture light, to…"},
+  {"word": "principle", "forms": ["principle"], "sublist": 1, "vi": "nguyên tắc, nguyên lý", "context": "…already built instruments to exploit the **principle**, for example to measure the depth…"},
+  {"word": "process", "forms": ["process"], "sublist": 1, "vi": "quá trình", "context": "…manufacture their own light, but the **process** seems to consume a large amount…"},
+  {"word": "required", "forms": ["require", "requires"], "sublist": 1, "vi": "cần, đòi hỏi", "context": "This doesn’t **require** a prohibitive amount of energy: a male’s tiny pinprick of…"},
+  {"word": "similar", "forms": ["similar"], "sublist": 1, "vi": "tương tự", "context": "…of radar and sonar are very **similar** and much of our scientific understanding…"},
+  {"word": "source", "forms": ["source"], "sublist": 1, "vi": "nguồn, nguồn gốc", "context": "…dark night, since her eyes are exposed directly to the light **source** itself."},
+  {"word": "theory", "forms": ["theories", "theory"], "sublist": 1, "vi": "học thuyết, lý thuyết", "context": "It is sonar but the underlying mathematical **theories** of radar and sonar are very…"},
+  {"word": "achieve", "forms": ["achieves"], "sublist": 2, "vi": "đạt được", "context": "…of years earlier, and their radar **achieves** feats of detection and navigation that…"},
+  {"word": "consumer", "forms": ["consume"], "sublist": 2, "vi": "tiêu thụ", "context": "…own light, but the process seems to **consume** a large amount of energy."},
+  {"word": "design", "forms": ["designers"], "sublist": 2, "vi": "nhà thiết kế", "context": "…a matter of time before weapons **designers** adapted it for the detection of submarines."},
+  {"word": "select", "forms": ["selection"], "sublist": 2, "vi": "sự lựa chọn, chọn lọc", "context": "…daytime trades are thoroughly occupied, natural **selection** has favoured bats that make a…"},
+  {"word": "alternative", "forms": ["alternative"], "sublist": 3, "vi": "khác, thay thế", "context": "…made at night, and given that **alternative** daytime trades are thoroughly occupied, natural…"},
+  {"word": "dominant", "forms": ["dominated"], "sublist": 3, "vi": "chi phối, thống trị", "context": "In the time when the dinosaurs **dominated** the daytime economy, our mammalian ancestors…"},
+  {"word": "reliance", "forms": ["relied"], "sublist": 3, "vi": "dựa vào", "context": "Both sides in the Second World War **relied** heavily on these devices, under such…"},
+  {"word": "technical", "forms": ["technically"], "sublist": 3, "vi": "về mặt kỹ thuật", "context": "It is **technically** incorrect to talk about bat 'radar', since they do not…"},
+  {"word": "techniques", "forms": ["technique"], "sublist": 3, "vi": "kỹ thuật", "context": "After this **technique** had been invented, it was only a matter of time…"},
+  {"word": "emerged", "forms": ["emerge"], "sublist": 4, "vi": "chui ra, đi ra", "context": "…ago were our ancestors able to **emerge** into the daylight in any substantial numbers."},
+  {"word": "obvious", "forms": ["obviously"], "sublist": 4, "vi": "rõ ràng là", "context": "**Obviously** the night-flying insects that they prey on must find their way about somehow."},
+  {"word": "occupational", "forms": ["occupied"], "sublist": 4, "vi": "chiếm, sinh sống ở", "context": "…that alternative daytime trades are thoroughly **occupied**, natural selection has favoured bats that…"},
+  {"word": "aware", "forms": ["aware"], "sublist": 5, "vi": "nhận biết, ý thức được", "context": "Blind people, without even being **aware** of the fact, are actually using echoes…"},
+  {"word": "energy", "forms": ["energy"], "sublist": 5, "vi": "năng lượng", "context": "…own light, but the process seems to consume a large amount of **energy**."},
+  {"word": "exposure", "forms": ["exposed"], "sublist": 5, "vi": "tiếp xúc, để lộ ra", "context": "…dark night, since her eyes are **exposed** directly to the light source itself."},
+  {"word": "underlying", "forms": ["underlying"], "sublist": 6, "vi": "nằm bên dưới, cơ bản", "context": "It is sonar but the **underlying** mathematical theories of radar and sonar are…"},
+  {"word": "adaptation", "forms": ["adapted"], "sublist": 7, "vi": "được điều chỉnh, cải biến", "context": "…matter of time before weapons designers **adapted** it for the detection of submarines."},
+  {"word": "prohibited", "forms": ["prohibitive"], "sublist": 7, "vi": "quá đắt đỏ", "context": "This doesn’t require a **prohibitive** amount of energy: a male’s tiny pinprick of…"},
+  {"word": "survive", "forms": ["survive"], "sublist": 7, "vi": "sống sót, tồn tại", "context": "…mammalian ancestors probably only managed to **survive** at all because they found ways…"},
+  {"word": "detected", "forms": ["detect", "detection"], "sublist": 8, "vi": "phát hiện; sự phát hiện", "context": "…energy, since the eyes have to **detect** the tiny fraction of the light…"},
+  {"word": "exploitation", "forms": ["exploited", "exploit"], "sublist": 8, "vi": "khai thác, lợi dụng", "context": "But the daytime economy is already heavily **exploited** by other creatures such as birds."},
+  {"word": "device", "forms": ["devices"], "sublist": 9, "vi": "thiết bị", "context": "…World War relied heavily on these **devices**, under such codenames as Asdic (British)…"},
+  {"word": "vision", "forms": ["vision"], "sublist": 9, "vi": "thị giác", "context": "It has been given the name ‘facial **vision**', because blind people have reported that…"}
+ ],
+ "collocations": [
+  {"collocation": "apply (the) theory", "forms": ["applying radar theory"], "vi": "áp dụng lý thuyết"},
+  {"collocation": "largely responsible", "forms": ["largely responsible"], "vi": "có công, trách nhiệm chính"},
+  {"collocation": "make (a) living", "forms": ["living to be made", "make their living"], "vi": "kiếm sống"},
+  {"collocation": "rely heavily", "forms": ["relied heavily"], "vi": "phụ thuộc nhiều vào"},
+  {"collocation": "substantial number", "forms": ["substantial numbers"], "vi": "số lượng đáng kể"}
+ ]
+}

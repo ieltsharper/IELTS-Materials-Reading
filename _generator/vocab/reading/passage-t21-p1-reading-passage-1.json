@@ -1,0 +1,32 @@
+{
+ "awl": [
+  {"word": "approach", "forms": ["approached"], "sublist": 1, "vi": "tiếp cận, đến gần", "context": "'As the train **approached**,' wrote Tarkovsky, panic started in the theatre: people jumped…"},
+  {"word": "create", "forms": ["created"], "sublist": 1, "vi": "tạo ra", "context": "…was the way in which cinema **created** a dynamic image of the real…"},
+  {"word": "period", "forms": ["period"], "sublist": 1, "vi": "thời kỳ, giai đoạn", "context": "…future generations will know the 20th century more intimately than any other **period**."},
+  {"word": "section", "forms": ["section"], "sublist": 1, "vi": "đoạn", "context": "…a 30-second piece which showed a **section** of a railway platform flooded with sunshine."},
+  {"word": "consequences", "forms": ["consequence"], "sublist": 2, "vi": "hậu quả, hệ quả", "context": "The 'star' was another natural **consequence** of cinema."},
+  {"word": "impact", "forms": ["impact"], "sublist": 2, "vi": "tác động", "context": "…leap of the imagination to grasp the **impact** of those first moving images."},
+  {"word": "primary", "forms": ["primary", "primarily"], "sublist": 2, "vi": "chính, chủ yếu", "context": "…the cars, the cities, the cowboys - became the **primary** imagery of film."},
+  {"word": "transfer", "forms": ["transfer"], "sublist": 2, "vi": "sự chuyển giao, chuyển đổi", "context": "…developed like television as a strange noisy **transfer** of music, information and narrative."},
+  {"word": "convention", "forms": ["convention"], "sublist": 3, "vi": "quy ước, tập quán", "context": "…settled upon the novel-length narrative that remains the dominant cinematic **convention** of today."},
+  {"word": "dominant", "forms": ["dominated", "dominant"], "sublist": 3, "vi": "chi phối, thống trị; nổi trội, thống trị", "context": "From the earliest days of the industry, Hollywood has **dominated** the world film market."},
+  {"word": "implies", "forms": ["imply"], "sublist": 3, "vi": "ngụ ý, hàm ý", "context": "A still picture could only **imply** the existence of time, while time in…"},
+  {"word": "initial", "forms": ["initial"], "sublist": 3, "vi": "ban đầu", "context": "…worth trying, for to understand the **initial** shock of those images is to…"},
+  {"word": "concentration", "forms": ["concentrate"], "sublist": 4, "vi": "tập trung", "context": "…doubted the ability of audiences to **concentrate** for more than the length of…"},
+  {"word": "obvious", "forms": ["obvious"], "sublist": 4, "vi": "rõ ràng", "context": "…new invention, it was by no means **obvious** how it would be used."},
+  {"word": "aware", "forms": ["aware"], "sublist": 5, "vi": "nhận biết, ý thức được", "context": "…what they saw, and, perhaps, suddenly **aware** that the world could never be…"},
+  {"word": "generation", "forms": ["generations"], "sublist": 5, "vi": "thế hệ", "context": "And, thanks to film, future **generations** will know the 20th century more intimately…"},
+  {"word": "image", "forms": ["images", "image", "imagery"], "sublist": 5, "vi": "hình ảnh", "context": "…leap of the imagination to grasp the impact of those first moving **images**."},
+  {"word": "objective", "forms": ["objective"], "sublist": 5, "vi": "khách quan", "context": "…the reader but in cinema, the real, **objective** flow of time was captured."},
+  {"word": "preceding", "forms": ["preceding"], "sublist": 6, "vi": "trước đó, đi trước", "context": "We shall be known better than any **preceding** generations."},
+  {"word": "transport", "forms": ["transport"], "sublist": 6, "vi": "đưa (khán giả) tới", "context": "…unique power to embrace its audiences and **transport** them to a different world."},
+  {"word": "classical", "forms": ["classical"], "sublist": 7, "vi": "cổ điển", "context": "…imagine what life was like in the 14th century or in **classical** Greece."},
+  {"word": "dynamic", "forms": ["dynamic"], "sublist": 7, "vi": "năng động, biến đổi", "context": "…that has made film the most **dynamic**, effective art form of the 20th century."},
+  {"word": "unique", "forms": ["unique"], "sublist": 7, "vi": "độc nhất, riêng có", "context": "…power and magic of cinema, the **unique**, hypnotic quality that has made film…"},
+  {"word": "inevitably", "forms": ["inevitably"], "sublist": 8, "vi": "không thể tránh khỏi", "context": "Film personalities have such an immediate presence that, **inevitably**, they become super-real."},
+  {"word": "medium", "forms": ["medium"], "sublist": 9, "vi": "phương tiện", "context": "But what happened was that it became, overwhelmingly, a **medium** for telling stories."},
+  {"word": "conceived", "forms": ["conceived"], "sublist": 10, "vi": "nghĩ ra, hình dung", "context": "Originally these were **conceived** as short stories - early producers doubted the ability…"},
+  {"word": "convinced", "forms": ["convinced"], "sublist": 10, "vi": "tin chắc", "context": "…and the audience screamed and fled, **convinced** by the dangerous reality of what…"}
+ ],
+ "collocations": []
+}
