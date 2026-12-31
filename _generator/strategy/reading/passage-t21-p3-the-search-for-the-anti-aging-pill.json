@@ -1,0 +1,163 @@
+{
+ "step1": "Tiêu đề: cuộc tìm kiếm viên thuốc chống lão hóa. Chữ \"search\" cho biết thuốc chưa có, bài sẽ kể nghiên cứu đang tới đâu.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "28–32",
+   "YES / NO / NOT GIVEN",
+   "Được, theo cụm riêng",
+   "drugs available today; human life; diet; Diet-related diseases; rats"
+  ],
+  [
+   "33–37",
+   "Phân loại (nối mô tả với nhóm khỉ)",
+   "Được, nằm gọn ở hai đoạn về khỉ",
+   "diabetic; chronic disease; life span; heart disease; insulin"
+  ],
+  [
+   "38–40",
+   "Flow-chart Completion (tối đa hai từ)",
+   "Được, đoạn cuối",
+   "processed; ATP; free; Cells focus on"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 8, không tính hai dòng tiêu đề phụ.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Chưa có thuốc nào làm chậm lão hóa ở người; ăn ít calo mà đủ chất có tác dụng ở động vật.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "NO",
+     "quote": "no treatment on the market today has been proved to slow human aging",
+     "how": "\"drugs available today\" ↔ \"treatment on the market today\"; \"delay the process of growing old\" ↔ \"slow human aging\". Bài phủ định ý này."
+    },
+    {
+     "q": 29,
+     "ans": "YES",
+     "quote": "Those findings suggest that caloric restriction could delay aging and increase longevity in humans, too",
+     "how": "\"may extend\" ↔ \"could … increase\"; \"eating fewer calories\" ↔ \"caloric restriction\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Ăn ít như vậy rất khó theo; ý tưởng làm thuốc bắt chước tác dụng của ăn ít.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "YES",
+     "quote": "Few mortals could stick to that harsh a regimen, especially for years on end",
+     "how": "\"Not many people\" ↔ \"Few mortals\"; \"diet\" ↔ \"regimen\"; chữ \"harsh\" cho thấy chế độ này không hấp dẫn."
+    },
+    {
+     "q": 31,
+     "ans": "NOT GIVEN",
+     "quote": "postponing age-related disorders (such as diabetes, arteriosclerosis, heart disease and cancer)",
+     "how": "Bài nói bệnh do tuổi tác, không nói bệnh do ăn uống có phổ biến ở người già hay không."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Hơn 60 năm trước: chuột ăn ít calo sống lâu hơn, ít bệnh hơn.",
+   "answers": [
+    {
+     "q": 32,
+     "ans": "YES",
+     "quote": "rats fed a low-calorie diet lived longer on average than free-feeding rats",
+     "how": "\"ate what they wanted\" ↔ \"free-feeding\"; câu hỏi đảo vế so sánh, \"shorter\" thay cho \"longer\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Kết quả lặp lại ở nhiều loài; đang thử trên hai loài khỉ.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Khỉ ăn ít có thân nhiệt và insulin thấp hơn, hormone trẻ hơn.",
+   "answers": [
+    {
+     "q": 37,
+     "ans": "B",
+     "quote": "compared with control animals that eat normally, caloric-restricted monkeys have lower body temperatures and levels of the pancreatic hormone insulin",
+     "how": "Nhóm ăn ít có insulin thấp hơn, nên nhóm có nhiều insulin hơn là \"control animals\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Khỉ ăn ít có nguy cơ bệnh thấp hơn; chưa biết có sống lâu hơn không.",
+   "answers": [
+    {
+     "q": 36,
+     "ans": "A",
+     "quote": "lower blood pressure and triglyceride levels (signifying a decreased likelihood of heart disease)",
+     "how": "\"a reduced chance\" ↔ \"a decreased likelihood\"."
+    },
+    {
+     "q": 33,
+     "ans": "A",
+     "quote": "more normal blood glucose levels (pointing to a reduced risk for diabetes",
+     "how": "\"less likely to become diabetic\" ↔ \"a reduced risk for diabetes\"."
+    },
+    {
+     "q": 34,
+     "ans": "B",
+     "quote": "rhesus monkeys kept on caloric-restricted diets for an extended time (nearly 15 years) have less chronic disease",
+     "how": "Nhóm ăn ít có \"less\", vậy nhóm có \"more\" là nhóm đối chứng."
+    },
+    {
+     "q": 35,
+     "ans": "C",
+     "quote": "must be followed still longer, however, to know whether low-calorie intake can increase both average and maximum lifespans in monkeys",
+     "how": "\"have been shown\" là đã chứng minh, còn bài nói phải theo dõi tiếp mới biết. Vậy không nhóm nào."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Chất 2DG thử nghiệm tốt nhất nhưng độc, chưa dùng cho người được.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Cơ chế: ít glucose được xử lý, ít ATP; hai giả thuyết vì sao việc này làm chậm lão hóa.",
+   "answers": [
+    {
+     "q": 38,
+     "ans": "glucose",
+     "quote": "glucose reaches cells in abundance but the drug prevents most of it from being processed",
+     "how": "\"Less … is processed\" ↔ \"prevents most of it from being processed\"; \"it\" là glucose."
+    },
+    {
+     "q": 39,
+     "ans": "free radicals",
+     "quote": "the ATP-making machinery's emission of free radicals",
+     "how": "\"emitted\" ↔ \"emission\"; \"Cells less damaged\" ↔ \"constrain the damage\"."
+    },
+    {
+     "q": 40,
+     "ans": "preservation",
+     "quote": "shift into an anti-aging mode that emphasizes preservation of the organism",
+     "how": "\"focus on\" ↔ \"emphasizes\"; \"food is in short supply\" ↔ \"food is scarce\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q34 và Q37: bài chỉ tả nhóm ăn ít, đề hỏi bằng chiều ngược lại. Thấy \"more\" hay \"greater\" thì đổi vế so sánh.",
+  "Q35: chuột thì đã được chứng minh sống lâu hơn, khỉ thì chưa. Đừng lấy kết quả của chuột gán cho khỉ.",
+  "Q29: bằng chứng lấy từ động vật, nhưng câu hỏi chỉ nói \"may extend\", nên vẫn là YES."
+ ]
+}

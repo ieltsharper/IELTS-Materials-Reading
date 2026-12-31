@@ -1,0 +1,170 @@
+{
+ "step1": "Tiêu đề là câu hỏi: phụ nữ biết chữ làm mẹ tốt hơn không? Đoán được bài kể một nghiên cứu nối việc biết đọc của mẹ với sức khỏe của con.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "14–18",
+   "Summary Completion (chọn từ A–J)",
+   "Được, bốn đoạn đầu",
+   "illiterate; child health; investigated; attitudes to children"
+  ],
+  [
+   "19–24",
+   "YES / NO / NOT GIVEN",
+   "Được, theo con số và mốc 1985",
+   "thousand; primary school; 110; greatest change; lowest; malnourished"
+  ],
+  [
+   "25–26",
+   "Multiple Choice (chọn hai)",
+   "Được, hai đoạn cuối",
+   "implications"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 9. Khi tới đoạn 5 và 6, kẻ bảng ba nhóm mẹ và hai mốc thời gian rồi điền số, Q20–23 sẽ rõ ngay.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Mẹ biết đọc thì con khỏe hơn; điều này được biết từ lâu nhưng chưa ai chứng minh trực tiếp.",
+   "answers": [
+    {
+     "q": 15,
+     "ans": "F",
+     "quote": "Children in developing countries are healthier and more likely to survive past the age of five when their mothers can read and write",
+     "how": "\"maternal literacy\" ↔ \"their mothers can read and write\"; \"for many years\" ↔ \"decades ago\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Nghiên cứu ở Nicaragua loại được các yếu tố khác như gia đình giàu, coi trọng con.",
+   "answers": [
+    {
+     "q": 17,
+     "ans": "J",
+     "quote": "may simply indicate her family's wealth or that it values its children more highly",
+     "how": "\"attitudes to children\" ↔ \"values its children more highly\". Yếu tố còn lại là \"family's wealth\", và trang nhận đáp án J (family health); xem phần bẫy."
+    },
+    {
+     "q": 18,
+     "ans": "F",
+     "quote": "teaching reading to poor adult women, who would otherwise have remained illiterate, has a direct effect on their children's health and survival",
+     "how": "\"can in itself improve\" ↔ \"has a direct effect\"; \"maternal literacy\" ứng với việc dạy phụ nữ đọc."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Chiến dịch xóa mù chữ: 300.000 người lớn biết đọc.",
+   "answers": [
+    {
+     "q": 14,
+     "ans": "B",
+     "quote": "about 300,000 illiterate adults from all over the country",
+     "how": "\"men and women\" ↔ \"adults\"; \"large numbers\" ↔ \"about 300,000\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Bốn tổ chức ở nhiều nước phỏng vấn gần 3.000 phụ nữ, chia ba nhóm.",
+   "answers": [
+    {
+     "q": 16,
+     "ans": "C",
+     "quote": "researchers from the Liverpool School of Tropical Medicine, the Central American Institute of Health in Nicaragua",
+     "how": "\"an international research team\" ứng với các viện ở Anh, Nicaragua và Costa Rica."
+    },
+    {
+     "q": 19,
+     "ans": "NOT GIVEN",
+     "quote": "interviewed nearly 3,000 women, some of whom had learnt to read as children",
+     "how": "Bài chỉ nói \"some\". Không được chia đều 3.000 cho ba nhóm."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Số liệu cuối thập niên 1970: mẹ mù chữ 110, mẹ sau này học đọc 105, mẹ học tiểu học 80.",
+   "answers": [
+    {
+     "q": 20,
+     "ans": "NO",
+     "quote": "For women educated in primary school, however, the infant mortality rate was significantly lower, at 80 per thousand",
+     "how": "\"approximately the same\" trái với \"significantly lower\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Số liệu 1985: hai nhóm kia gần như không đổi, nhóm mới biết đọc giảm còn 84.",
+   "answers": [
+    {
+     "q": 21,
+     "ans": "YES",
+     "quote": "the infant mortality figures for those who remained illiterate and for those educated in primary school remained more or less unchanged",
+     "how": "\"stayed at about 110\" ghép từ \"around 110 deaths per thousand\" ở đoạn 5 và \"more or less unchanged\" ở đoạn này."
+    },
+    {
+     "q": 22,
+     "ans": "YES",
+     "quote": "For those women who learnt to read through the campaign, the infant mortality rate was 84 per thousand",
+     "how": "Từ 105 xuống 84, trong khi hai nhóm còn lại không đổi, nên đây là thay đổi lớn nhất."
+    },
+    {
+     "q": 23,
+     "ans": "NO",
+     "quote": "For those women who learnt to read through the campaign, the infant mortality rate was 84 per thousand",
+     "how": "\"the lowest\" sai: nhóm học tiểu học giữ mức khoảng 80, thấp hơn 84."
+    },
+    {
+     "q": 24,
+     "ans": "NOT GIVEN",
+     "quote": "The children of the newly-literate mothers were also better nourished than those of women who could not read",
+     "how": "So sánh \"better\" không có nghĩa nhóm kia bị suy dinh dưỡng nặng. Mức độ thì bài không nói."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Chưa ai biết chắc vì sao; đang tìm các yếu tố khác.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Ý nghĩa của nghiên cứu: nên tăng ngân sách giáo dục; hiệu quả tới sớm, không phải đợi một thế hệ.",
+   "answers": [
+    {
+     "q": 25,
+     "ans": "C",
+     "quote": "we'd have to wait a generation for the pay-off. The Nicaraguan study suggests we may be able to bypass that",
+     "how": "\"seen very quickly\" ứng với việc không còn phải \"wait a generation\"; \"effects\" ↔ \"pay-off\"."
+    },
+    {
+     "q": 26,
+     "ans": "E",
+     "quote": "education budgets in developing countries should be increased, not just to help their economies, but also to improve child health",
+     "how": "\"Money spent on female education\" ↔ \"education budgets\"; \"improve child health\" lặp lại. Hai đáp án C và E viết theo thứ tự nào cũng được."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 9",
+   "idea": "Cleland cảnh báo: chiến dịch này đặc biệt, nơi khác có thể không thành công bằng.",
+   "answers": [],
+   "note": "Đoạn này loại phương án B của Q25–26: \"similar campaigns elsewhere might not work as well\"."
+  }
+ ],
+ "tips": [
+  "Q17: bài viết \"family's wealth\", còn bảng từ ghi J là \"family health\". Đây là chỗ đề in lệch chữ. Trong bảng, J là lựa chọn gần nhất.",
+  "Q14: chọn \"men and women\", không chọn \"adults and children\", vì chiến dịch dạy \"adults\".",
+  "Q22 và Q23: \"thay đổi nhiều nhất\" khác với \"thấp nhất\". Nhóm này giảm mạnh nhất nhưng vẫn đứng sau nhóm học tiểu học.",
+  "Q25–26: phương án D bẫy vì bài có nhắc cả \"economies\" lẫn \"child health\", nhưng không nói cái này kéo theo cái kia."
+ ]
+}

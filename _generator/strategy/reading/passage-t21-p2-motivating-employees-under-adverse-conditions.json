@@ -1,0 +1,170 @@
+{
+ "step1": "Tiêu đề: tạo động lực cho nhân viên trong hoàn cảnh khó khăn. Đoán được bài nêu vấn đề của công ty đang thu hẹp rồi đưa ra lời khuyên cho quản lý.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "14–18",
+   "Matching Headings",
+   "Không, đọc hết từng Key Point mới chốt",
+   "ý chính của Key Point Two tới Six"
+  ],
+  [
+   "19–24",
+   "YES / NO / NOT GIVEN",
+   "Được, theo thứ tự bài",
+   "shrinking; small business; High achievers; manipulated; appraisal; earnings"
+  ],
+  [
+   "25–27",
+   "Matching Features (nối nhóm người với mô tả)",
+   "Được, dò tên nhóm",
+   "high achievers; clerical workers; production workers"
+  ]
+ ],
+ "typesNote": "Các đoạn dưới đây gọi theo tên mục trong bài: The challenge, rồi Key Point One tới Six. Q14 bắt đầu từ Key Point Two.",
+ "walk": [
+  {
+   "para": "The challenge (đoạn 1)",
+   "idea": "Công ty phát triển dễ tạo động lực; công ty thu hẹp thì người giỏi bỏ đi trước.",
+   "answers": [
+    {
+     "q": 19,
+     "ans": "NO",
+     "quote": "the best and most mobile workers are prone to leave voluntarily",
+     "how": "\"less skilled employees\" trái với \"those with the highest skills and experience\": nhóm giỏi mới là nhóm rời đi."
+    }
+   ]
+  },
+  {
+   "para": "The challenge (đoạn 2)",
+   "idea": "Tinh thần và năng suất giảm, có thể bị cắt lương; giới thiệu sáu Key Points.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Key Point One",
+   "idea": "Xếp đúng người vào đúng việc.",
+   "answers": [
+    {
+     "q": 20,
+     "ans": "NOT GIVEN",
+     "quote": "if the job is running a small business or an autonomous unit within a larger business, high achievers should be sought",
+     "how": "Bài nói nên chọn ai cho công ty nhỏ, không so công ty nhỏ hay lớn dễ quản lý hơn."
+    },
+    {
+     "q": 21,
+     "ans": "NO",
+     "quote": "High achievers will do best when the job provides moderately challenging goals and where there is independence and feedback",
+     "how": "\"team work\" trái với \"independence\": nhóm này hợp việc tự chủ."
+    }
+   ]
+  },
+  {
+   "para": "Key Point Two",
+   "idea": "Đặt mục tiêu cụ thể và nhận xét về kết quả; mục tiêu do ai đặt tùy vào văn hóa công ty.",
+   "answers": [
+    {
+     "q": 14,
+     "ans": "vii",
+     "quote": "managers should ensure that all employees have specific goals and receive comments on how well they are doing in those goals",
+     "how": "\"Establish targets\" ↔ \"have specific goals\"; \"give feedback\" ↔ \"receive comments\"."
+    },
+    {
+     "q": 25,
+     "ans": "B",
+     "quote": "the existence of external goals is less important because high achievers are already internally motivated",
+     "how": "\"less need of\" ↔ \"less important\"; \"external goals\" lặp lại."
+    },
+    {
+     "q": 22,
+     "ans": "YES",
+     "quote": "employees are likely to perceive the participation process as manipulative",
+     "how": "\"feel manipulated\" ↔ \"perceive … as manipulative\"; \"asked to participate\" ↔ \"the participation process\"."
+    }
+   ]
+  },
+  {
+   "para": "Key Point Three",
+   "idea": "Nhân viên phải thấy mục tiêu là đạt được.",
+   "answers": [
+    {
+     "q": 15,
+     "ans": "iii",
+     "quote": "if employees see them as unachievable they will reduce their effort",
+     "how": "\"realistic\" trái nghĩa với \"unachievable\"; \"targets\" ↔ \"goals\"."
+    },
+    {
+     "q": 23,
+     "ans": "NOT GIVEN",
+     "quote": "must regard the appraisal process as valid",
+     "how": "Bài chỉ cần nhân viên tin quy trình đánh giá là đúng đắn. Ai thiết kế quy trình thì không nói."
+    }
+   ]
+  },
+  {
+   "para": "Key Point Four",
+   "idea": "Mỗi người cần phần thưởng khác nhau.",
+   "answers": [
+    {
+     "q": 16,
+     "ans": "ii",
+     "quote": "Managers could use their knowledge of each employee to personalise the rewards",
+     "how": "\"Match rewards to individuals\" ↔ \"personalise the rewards\"; \"individuals\" ↔ \"each employee\"."
+    }
+   ]
+  },
+  {
+   "para": "Key Point Five",
+   "idea": "Phần thưởng phải gắn với kết quả và nên công khai.",
+   "answers": [
+    {
+     "q": 17,
+     "ans": "iv",
+     "quote": "Managers need to make rewards contingent on performance",
+     "how": "\"Link\" ↔ \"contingent on\"; \"achievement\" ↔ \"performance\"."
+    },
+    {
+     "q": 24,
+     "ans": "YES",
+     "quote": "Eliminating the secrecy surrounding pay by openly communicating everyone's remuneration",
+     "how": "\"earnings\" ↔ \"remuneration\"; \"disclosed to everyone\" ↔ \"openly communicating\"."
+    }
+   ]
+  },
+  {
+   "para": "Key Point Six",
+   "idea": "Chia thưởng minh bạch, công bằng; mỗi nhóm nhân viên coi trọng yếu tố khác nhau.",
+   "answers": [
+    {
+     "q": 18,
+     "ans": "i",
+     "quote": "The way rewards are distributed should be transparent so that employees perceive that rewards or outcomes are equitable",
+     "how": "\"fair\" ↔ \"equitable\"; \"the reward system\" ↔ \"The way rewards are distributed\"."
+    },
+    {
+     "q": 26,
+     "ans": "C",
+     "quote": "The clerical workers considered factors such as quality of work performed and job knowledge near the top of their list",
+     "how": "\"important\" ↔ \"near the top of their list\"; \"the quality of their work\" ↔ \"quality of work performed\"."
+    },
+    {
+     "q": 27,
+     "ans": "A",
+     "quote": "production workers rated advancement very highly",
+     "how": "\"promotion\" ↔ \"advancement\"; \"judge … to be important\" ↔ \"rated … very highly\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q14–18: ba mục đều có chữ \"rewards\". Key Point Four nói hợp từng người, Five nói gắn với kết quả, Six nói công bằng.",
+  "Q18: tiêu đề viii (đúng người đúng việc) là của Key Point One, mục đề không hỏi.",
+  "Q26 và Q27: hai nhóm xếp hạng ngược nhau, nên gạch chân tên nhóm trước khi đọc phần đánh giá.",
+  "Q24: đây là lời khuyên của người viết (\"managers should look for ways to increase their visibility\"), nên chọn YES."
+ ]
+}

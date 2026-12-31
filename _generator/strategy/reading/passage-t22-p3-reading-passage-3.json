@@ -1,0 +1,182 @@
+{
+ "step1": "Bài không có tiêu đề riêng. Lướt câu hỏi thấy \"bullying\" ở khắp nơi, nên đoán được bài nói về nạn bắt nạt ở trường và cách giảm.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–30",
+   "Matching Headings",
+   "Không, đọc hết từng phần mới chốt",
+   "ý chính Section A–D"
+  ],
+  [
+   "31–34",
+   "Multiple Choice",
+   "Được, theo thứ tự bài",
+   "British secondary schools; bullied; There is no bullying; Norway"
+  ],
+  [
+   "35–39",
+   "Summary Completion (tối đa hai từ)",
+   "Được, nằm trong Section E",
+   "step; detailed; early; potential; mere"
+  ],
+  [
+   "40",
+   "Multiple Choice (chọn tiêu đề)",
+   "Để cuối cùng",
+   "suitable title"
+  ]
+ ],
+ "typesNote": "Section E gồm bốn đoạn, chỉ đoạn đầu có chữ E. Tóm tắt Q35–39 đi lần lượt qua bốn đoạn này.",
+ "walk": [
+  {
+   "para": "Section A",
+   "idea": "Các kiểu bắt nạt và khảo sát ở trường Anh.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "iv",
+     "quote": "A survey I conducted with Irene Whitney found that in British primary schools up to a quarter of pupils reported experience of bullying",
+     "how": "\"Research\" ↔ \"A survey\"; \"how common\" ứng với các tỉ lệ một phần tư, một phần mười."
+    },
+    {
+     "q": 31,
+     "ans": "B",
+     "quote": "There was less bullying in secondary schools",
+     "how": "\"than in primary schools\" được hiểu từ câu liền trước nói về \"British primary schools\"."
+    }
+   ]
+  },
+  {
+   "para": "Section B",
+   "idea": "Tác hại với người bị bắt nạt và cả người đi bắt nạt.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "vi",
+     "quote": "can make the child experiencing it feel unworthy and depressed",
+     "how": "\"The effect … on the children involved\" bao cả \"Victimised pupils\" và \"children who persistently bully\"."
+    },
+    {
+     "q": 32,
+     "ans": "D",
+     "quote": "Victimised pupils are more likely to experience difficulties with interpersonal relationships as adults",
+     "how": "\"in later life\" ↔ \"as adults\"; \"forming relationships\" ↔ \"interpersonal relationships\"."
+    }
+   ]
+  },
+  {
+   "para": "Section C",
+   "idea": "Trường học trả lời thế nào khi bị hỏi: trước chối, nay thừa nhận và có chính sách.",
+   "answers": [
+    {
+     "q": 29,
+     "ans": "v",
+     "quote": "schools would often deny the problem",
+     "how": "\"The reaction from schools\" ↔ \"deny the problem\"; hai câu trong ngoặc kép là hai kiểu trả lời của trường."
+    },
+    {
+     "q": 33,
+     "ans": "D",
+     "quote": "not much was known about the topic, and little help was available to teachers to deal with bullying",
+     "how": "\"a lack of knowledge\" ↔ \"not much was known\"; \"resources\" ↔ \"help\"; \"Perhaps as a consequence\" nối nguyên nhân với câu nói của trường."
+    }
+   ]
+  },
+  {
+   "para": "Section D",
+   "idea": "Ba yếu tố tạo ra thay đổi, có nghiên cứu ở Na Uy và Sheffield.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "vii",
+     "quote": "Three factors are involved in this change",
+     "how": "\"Developments\" ↔ \"factors\"; \"a new approach\" ↔ \"this change\"."
+    },
+    {
+     "q": 34,
+     "ans": "A",
+     "quote": "over a two-year period, bullying was halved",
+     "how": "\"declined by 50%\" ↔ \"was halved\"; \"campaign\" lặp lại."
+    }
+   ]
+  },
+  {
+   "para": "Section E (đoạn 1)",
+   "idea": "Bước chính là lập một chính sách rõ ràng, có mọi người cùng tham gia.",
+   "answers": [
+    {
+     "q": 35,
+     "ans": "policy",
+     "quote": "a key step is to develop a policy on bullying",
+     "how": "\"The most important step\" ↔ \"a key step\"; \"produce\" ↔ \"develop\"."
+    },
+    {
+     "q": 36,
+     "ans": "explicit guidelines",
+     "quote": "giving explicit guidelines on what will be done if it occurs",
+     "how": "\"detailed\" ↔ \"explicit\"; \"how the school … will react\" ↔ \"what will be done\". Chỉ ghi \"guidelines\" cũng đúng."
+    }
+   ]
+  },
+  {
+   "para": "Section E (đoạn 2)",
+   "idea": "Đưa chủ đề vào chương trình học.",
+   "answers": [
+    {
+     "q": 37,
+     "ans": "school curriculum",
+     "quote": "ways of dealing with the topic through the curriculum",
+     "how": "\"through the\" lặp lại; \"in the early part of the process\" ↔ \"early phases of development\". Chỉ ghi \"curriculum\" là đủ."
+    }
+   ]
+  },
+  {
+   "para": "Section E (đoạn 3)",
+   "idea": "Làm việc với từng em hoặc nhóm nhỏ.",
+   "answers": [
+    {
+     "q": 38,
+     "ans": "victims",
+     "quote": "Assertiveness training for pupils who are liable to be victims is worthwhile",
+     "how": "\"potential\" ↔ \"liable to be\"; \"self-confident\" ↔ \"Assertiveness\"."
+    }
+   ]
+  },
+  {
+   "para": "Section E (đoạn 4)",
+   "idea": "Giám sát sân chơi.",
+   "answers": [
+    {
+     "q": 39,
+     "ans": "playful fighting",
+     "quote": "train lunchtime supervisors to distinguish bullying from playful fighting",
+     "how": "\"recognise the difference between\" ↔ \"distinguish\"; \"members of staff\" ↔ \"lunchtime supervisors\"."
+    }
+   ]
+  },
+  {
+   "para": "Section F",
+   "idea": "Kết quả mong đợi: ngăn được phần lớn các vụ nặng.",
+   "answers": [
+    {
+     "q": 40,
+     "ans": "D",
+     "quote": "at least the most serious kinds of bullying can largely be prevented",
+     "how": "\"prevention\" ↔ \"prevented\". Bài đi từ chỗ trường chối bỏ, đối phó, tới chỗ có chính sách phòng ngừa."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q34: phương án B lấy 42 trường chia đôi thành 21. Bài nói số vụ bắt nạt giảm một nửa, không phải một nửa số trường.",
+  "Q32: phương án B nói về việc giao tiếp với người lớn. Bài nói khó khăn khi các em đã thành người lớn.",
+  "Q30: tiêu đề iii nói tỉ lệ bắt nạt tăng, còn bài kể vì sao trường đổi cách làm và số vụ giảm.",
+  "Q36: câu có sẵn chữ \"detailed\". Ghi \"explicit guidelines\" hơi thừa nghĩa nhưng trang chấp nhận cả hai cách."
+ ]
+}

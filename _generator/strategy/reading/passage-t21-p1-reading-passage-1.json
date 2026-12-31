@@ -1,0 +1,176 @@
+{
+ "step1": "Bài không có tiêu đề riêng, nên đọc câu đầu đoạn A và lướt câu hỏi. Thấy \"cinema\", \"film\", \"actors\" thì đoán được bài nói về điện ảnh từ buổi đầu.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "1–5",
+   "Matching Information (tìm đoạn A–J)",
+   "Không, đọc hết từng đoạn mới chốt",
+   "location; focus on stories; speed; other cultures; actors"
+  ],
+  [
+   "6–9",
+   "YES / NO / NOT GIVEN",
+   "Được, theo cụm riêng",
+   "first audiences; train; biased; storylines"
+  ],
+  [
+   "10–13",
+   "Multiple Choice",
+   "Q10–12 được, Q13 để cuối",
+   "film of the train; Tarkovsky; began; best title"
+  ]
+ ],
+ "typesNote": "Tên \"Tarkovsky\" có ở cả đoạn C và D. Q7, Q10 dựa vào đoạn C, Q11 dựa vào đoạn D.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Anh em Lumiere chiếu phim lần đầu ở Paris.",
+   "answers": [
+    {
+     "q": 1,
+     "ans": "A",
+     "quote": "opened their Cinematographe, at 14 Boulevard des Capucines in Paris",
+     "how": "\"the location\" ↔ \"at 14 Boulevard des Capucines in Paris\"; \"the first cinema\" ↔ \"Cinematographe\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Muốn hiểu sức mạnh điện ảnh thì phải hiểu cú sốc ban đầu.",
+   "answers": [
+    {
+     "q": 6,
+     "ans": "YES",
+     "quote": "it is worth trying, for to understand the initial shock of those images is to understand the extraordinary power and magic of cinema",
+     "how": "\"important\" ↔ \"worth trying\"; \"how the first audiences reacted\" ↔ \"the initial shock\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Phim đoàn tàu dài 30 giây làm khán giả hoảng sợ bỏ chạy.",
+   "answers": [
+    {
+     "q": 7,
+     "ans": "NOT GIVEN",
+     "quote": "described the film as a 'work of genius'",
+     "how": "Đây là lời khen của Tarkovsky. Người viết không nói phim này thuộc hàng hay nhất."
+    },
+    {
+     "q": 10,
+     "ans": "B",
+     "quote": "panic started in the theatre: people jumped and ran away",
+     "how": "\"the impact\" ứng với phản ứng hoảng loạn của khán giả."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Phép màu của phim: ghi lại dòng chảy thật của thời gian.",
+   "answers": [
+    {
+     "q": 11,
+     "ans": "C",
+     "quote": "in cinema, the real, objective flow of time was captured",
+     "how": "\"the attraction\" ↔ \"the key to that magic\"; \"illustrates the passing of time\" ↔ \"flow of time was captured\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Phim làm thế giới nhỏ lại, nhất là đưa đời sống Mỹ đi khắp nơi.",
+   "answers": [
+    {
+     "q": 4,
+     "ans": "E",
+     "quote": "they knew what other places looked like; they knew how other people worked and lived",
+     "how": "\"teaches us\" ↔ \"educate the world\"; \"other cultures\" ↔ \"how other people worked and lived\"."
+    },
+    {
+     "q": 8,
+     "ans": "NOT GIVEN",
+     "quote": "Overwhelmingly, the lives recorded - at least in film fiction - have been American",
+     "how": "Bài nói phim chủ yếu cho thấy đời sống Mỹ. Cách phim tả nước khác có thiên lệch hay không thì không nhắc."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Đời sau sẽ hiểu thế kỷ 20 rõ hơn mọi thời kỳ khác nhờ phim.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn G",
+   "idea": "Ngôi sao điện ảnh ra đời, trông thật hơn cả đời thật.",
+   "answers": [
+    {
+     "q": 5,
+     "ans": "G",
+     "quote": "Film personalities have such an immediate presence that, inevitably, they become super-real",
+     "how": "\"actors in films\" ↔ \"Film personalities\"; \"attraction\" ứng với việc khán giả \"watch them so closely\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn H",
+   "idea": "Lúc đầu không ai biết phim sẽ dùng làm gì; có người nói nó sẽ sớm hết thời.",
+   "answers": [
+    {
+     "q": 9,
+     "ans": "NO",
+     "quote": "All that mattered at first was the wonder of movement",
+     "how": "\"Storylines were important\" trái với \"All that mattered at first\": ban đầu chỉ hình ảnh chuyển động là đáng kể."
+    },
+    {
+     "q": 12,
+     "ans": "D",
+     "quote": "once this novelty had worn off, cinema would fade away",
+     "how": "\"its future was uncertain\" ↔ \"by no means obvious how it would be used\" và \"fade away\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn I",
+   "idea": "Vì sao phim trở thành phương tiện kể chuyện, từ phim ngắn tới phim dài.",
+   "answers": [
+    {
+     "q": 2,
+     "ans": "I",
+     "quote": "what happened was that it became, overwhelmingly, a medium for telling stories",
+     "how": "\"came to focus on stories\" ↔ \"became, overwhelmingly, a medium for telling stories\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn J",
+   "idea": "Tất cả diễn ra chỉ trong 100 năm.",
+   "answers": [
+    {
+     "q": 3,
+     "ans": "J",
+     "quote": "And it has all happened so quickly",
+     "how": "\"the speed\" ↔ \"so quickly\"; \"has changed\" ↔ \"has all happened\"."
+    },
+    {
+     "q": 13,
+     "ans": "D",
+     "quote": "perhaps, suddenly aware that the world could never be the same again",
+     "how": "\"The power of the big screen\" bao được cả bài, từ \"the extraordinary power and magic of cinema\" ở đoạn B tới câu kết này."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q2: đoạn H mở đầu bằng \"the idea of the story\" nhưng chỉ nói lúc đầu chưa rõ hướng đi. Quá trình trở thành phim kể chuyện nằm ở đoạn I.",
+  "Q7: đừng lấy lời khen của Tarkovsky làm ý của người viết. Dạng YES/NO hỏi quan điểm người viết.",
+  "Q12: \"a fairground attraction\" chỉ là cách ví phim với trò vui chóng chán, không ai đề nghị chiếu phim ở hội chợ.",
+  "Q13: phương án A, B, C đều có trong bài nhưng mỗi ý chỉ chiếm một đoạn."
+ ]
+}

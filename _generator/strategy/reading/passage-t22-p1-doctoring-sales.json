@@ -1,0 +1,151 @@
+{
+ "step1": "Tiêu đề: \"Doctoring Sales\". Câu hỏi nhắc \"drug companies\" và \"doctors\", nên đoán được bài nói về cách hãng thuốc tiếp thị cho bác sĩ.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "1–7",
+   "Matching Headings",
+   "Không, đọc hết từng đoạn mới chốt",
+   "ý chính mỗi đoạn A–G"
+  ],
+  [
+   "8–13",
+   "YES / NO / NOT GIVEN",
+   "Được, theo thứ tự bài",
+   "budget; moral; information; visible; free samples; make money"
+  ]
+ ],
+ "typesNote": "Có 10 tiêu đề cho 7 đoạn, thừa ii, iv và viii. Đọc xong đoạn nào thì vừa chọn tiêu đề vừa chốt câu Q8–13 của đoạn đó.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Bác sĩ hỏi nhân viên bán thuốc: người trước mời đi Florida, chị có gì?",
+   "answers": [
+    {
+     "q": 1,
+     "ans": "v",
+     "quote": "'The last rep offered me a trip to Florida. What do you have?' the physician asked",
+     "how": "\"An example\" là câu chuyện cụ thể này; \"what doctors expect\" thể hiện ở câu hỏi \"What do you have?\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Danh sách quà: vé, bữa ăn, thuốc mẫu và cả tiền mặt.",
+   "answers": [
+    {
+     "q": 2,
+     "ans": "vi",
+     "quote": "the freedom to give a physician $200 to prescribe her new product",
+     "how": "\"financial incentives\" ↔ \"$200\" và \"$ 1,000 honoraria\"."
+    },
+    {
+     "q": 8,
+     "ans": "NO",
+     "quote": "a car trunk full of promotional gifts and gadgets, a budget that could buy lunches and dinners for a small county",
+     "how": "\"a very limited budget\" trái với ngân sách đủ mời ăn cả một hạt."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Ranh giới đạo đức; ai có lỗi khi quảng bá ngày càng quá đà?",
+   "answers": [
+    {
+     "q": 3,
+     "ans": "iii",
+     "quote": "are doctors to blame for the escalating extravagance of pharmaceutical marketing? Or is it the industry's responsibility to decide the boundaries?",
+     "how": "\"Who is responsible\" ↔ \"to blame\" và \"responsibility\"; \"increase\" ↔ \"escalating\"."
+    },
+    {
+     "q": 9,
+     "ans": "YES",
+     "quote": "Salespeople like Schaefer walk the line between the common practice of buying a prospect's time with a free meal, and bribing doctors",
+     "how": "\"on moral grounds\" ↔ \"ethical judgment\"; \"open to criticism\" ↔ \"highly criticized\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Mặt tốt: nhân viên bán thuốc cung cấp thông tin cần thiết cho bác sĩ.",
+   "answers": [
+    {
+     "q": 4,
+     "ans": "ix",
+     "quote": "Salespeople provide much-needed information and education to physicians",
+     "how": "\"The positive side\" ứng với \"much-needed\" và \"a tremendous advantage\"."
+    },
+    {
+     "q": 10,
+     "ans": "NO",
+     "quote": "Salespeople provide much-needed information and education to physicians",
+     "how": "\"of little use\" trái với \"much-needed\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Quà quảng cáo có ở khắp nơi, nhưng có bác sĩ nói mình không bị ảnh hưởng.",
+   "answers": [
+    {
+     "q": 11,
+     "ans": "YES",
+     "quote": "Rarely do patients watch a doctor write with a pen that isn't emblazoned with a drug's name",
+     "how": "\"clearly visible\" ứng với bút, bảng, cốc đều in tên thuốc. Câu có \"Rarely … isn't\" nên nghĩa là gần như lúc nào cũng có."
+    },
+    {
+     "q": 5,
+     "ans": "i",
+     "quote": "it doesn't make me prescribe their medicine",
+     "how": "\"Not all doctors are persuaded\": người này nhận quà mà vẫn không kê thuốc của hãng."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Thuốc mẫu là cách hiệu quả nhất; có nghiên cứu trên 131 bác sĩ.",
+   "answers": [
+    {
+     "q": 6,
+     "ans": "vii",
+     "quote": "the availability of samples led them to dispense and prescribe drugs that differed from their preferred drug choice",
+     "how": "\"Research\" ↔ \"one by the University of Washington\"; \"promotion works\" ứng với việc bác sĩ đổi thuốc."
+    },
+    {
+     "q": 12,
+     "ans": "NOT GIVEN",
+     "quote": "Salespeople hand out hundreds of dollars' worth of samples each week",
+     "how": "Bài không nói thuốc mẫu có được đưa thẳng cho bệnh nhân khi không có đơn hay không."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn G",
+   "idea": "Bệnh nhân trả tiền cho mọi món quà; hãng có quyền kiếm lời nhưng phải bị giám sát.",
+   "answers": [
+    {
+     "q": 7,
+     "ans": "x",
+     "quote": "And patients are the ones who pay-in the form of sky-rocketing prescription prices",
+     "how": "\"Who really pays\" ↔ \"the ones who pay\"; \"free gifts\" ứng với bút, vé, bữa tối."
+    },
+    {
+     "q": 13,
+     "ans": "YES",
+     "quote": "pharmaceutical companies have every right to make a profit",
+     "how": "\"legitimate\" ↔ \"have every right\"; \"make money\" ↔ \"make a profit\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q1 và Q2: cả hai đoạn đều nói về quà. Đoạn A xoay quanh điều bác sĩ đòi, đoạn B liệt kê quà và có tiền.",
+  "Q7: đoạn G nhắc \"research and development\" nhưng chỉ để so chi phí, không phải tiêu đề viii.",
+  "Q12: đoạn F có \"doctors and patients\" đứng cạnh nhau, dễ làm em tưởng thuốc mẫu đưa cho bệnh nhân."
+ ]
+}
