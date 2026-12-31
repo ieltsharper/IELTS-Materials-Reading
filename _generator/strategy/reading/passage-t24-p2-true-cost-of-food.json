@@ -1,0 +1,79 @@
+{
+  "step1": "Tiêu đề True Cost of Food có chữ \"True\", nghĩa là giá thật của thực phẩm khác với giá mình trả ở quầy. Đoán mạch bài: thực phẩm trông rẻ → cái giá ẩn (môi trường, sức khỏe) → có người tính ra con số → giải pháp. Khi đọc, để ý tên Professor Pretty và các con số £.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa"],
+    ["14–17", "Matching Information (đoạn A–G, có thể lặp lại)", "Không, phải đọc xong đoạn mới chốt", "purifying domestic water, stages in the development, term … hidden costs, effect of chemicals on water"],
+    ["18–21", "Yes / No / Not Given", "Được, dò theo từ khóa", "wildlife declining, taste, financial costs … widely recognised, illness caused by food"],
+    ["22–26", "Summary Completion (tối đa 3 từ lấy trong bài)", "Được, theo thứ tự và nằm ở nửa sau bài", "Professor Pretty concludes, three different types of payment, Britain, unable to adapt, attitudes of both"]
+  ],
+  "typesNote": "Q22 bắt đầu bằng \"Professor Pretty concludes\", nên phần tóm tắt chỉ bắt đầu từ chỗ giáo sư rút ra kết luận (cuối đoạn E). Từ đó đi tiếp tới hết bài.",
+  "walk": [
+    {
+      "para": "Đoạn A",
+      "idea": "Hơn 40 năm qua giá của thực phẩm tăng, nhưng không phải tính bằng tiền mặt. Cái giá đó là thiệt hại do cách sản xuất gây ra: nước ô nhiễm, đất bạc màu, động vật hoang dã mất đi.",
+      "answers": [],
+      "note": "Đoạn A có \"the pollution of water\" và \"the destruction of wildlife\" nhưng mới chỉ liệt kê. Q17 cần một tác động cụ thể của hóa chất lên nguồn nước, nên chưa chốt."
+    },
+    {
+      "para": "Đoạn B",
+      "idea": "Nông nghiệp thâm canh phát triển qua từng bước, sản lượng tăng vọt nhưng gây hại lớn cho chim, hoa dại, sông hồ và đất.",
+      "answers": [
+        { "q": 15, "ans": "B", "quote": "First mechanisation, then mass use of chemical fertilisers and pesticides, then monocultures, then battery rearing of livestock, and now genetic engineering", "how": "\"the stages in the development\" ↔ chuỗi \"First … then … then … then … and now\"; \"the farming industry\" ↔ \"intensive farming\". Câu này kể đủ thứ tự các giai đoạn." },
+        { "q": 17, "ans": "B", "quote": "the growth of algae is increasing in lakes because of the fertiliser run-off", "how": "\"chemicals\" ↔ \"fertiliser\"; \"water sources\" ↔ \"lakes\"; \"one effect\" ↔ \"the growth of algae is increasing\" (tảo mọc nhiều hơn). \"because of\" cho biết đây là quan hệ nguyên nhân và kết quả." },
+        { "q": 18, "ans": "YES", "quote": "many of our best-loved farmland birds, such as the skylark, the grey partridge, the lapwing and the corn bunting, have vanished from huge stretches of countryside, as have even more wild flowers and insects", "how": "\"Several species of wildlife\" ↔ bốn loài chim được gọi tên, thêm hoa dại và côn trùng; \"the British countryside\" ↔ \"In Britain … countryside\"; \"are declining\" ↔ \"have vanished from huge stretches\"." }
+      ]
+    },
+    {
+      "para": "Đoạn C",
+      "idea": "Người tiêu dùng ít khi thấy mối liên hệ giữa bữa ăn và thiệt hại, vì các chi phí này nằm ngoài giao dịch mua bán.",
+      "answers": [
+        { "q": 16, "ans": "C", "quote": "the costs of all this damage are what economists refer to as externalities: they are outside the main transaction", "how": "\"the term used to describe\" ↔ \"what economists refer to as\"; \"hidden costs\" ↔ \"outside the main transaction\" (chi phí không nằm trong giá mua bán). Thuật ngữ đó là \"externalities\"." },
+        { "q": 20, "ans": "NO", "quote": "To many, the costs may not even appear to be financial at all, but merely aesthetic", "how": "\"widely recognised\" trái với \"To many, the costs may not even appear to be financial at all\" và \"consumers rarely make the connection\". Tác giả nói nhiều người không nhận ra đây là chi phí bằng tiền, ngược hẳn với câu hỏi, nên là NO." }
+      ]
+    },
+    {
+      "para": "Đoạn D",
+      "idea": "Giáo sư Jules Pretty và đồng nghiệp tính được tổng chi phí ẩn của nông nghiệp Anh trong một năm là £2,343m.",
+      "answers": [],
+      "note": "Đoạn D nhắc lại chữ \"externalities\", nhưng chỉ dùng lại từ đã giải thích ở đoạn C. Q16 hỏi nơi giới thiệu thuật ngữ, nên vẫn là C."
+    },
+    {
+      "para": "Đoạn E",
+      "idea": "Danh sách từng khoản chi phí, rồi kết luận của giáo sư: người dân trả tiền ăn ba lần.",
+      "answers": [
+        { "q": 14, "ans": "E", "quote": "£23m for the removal of the bug Cryptosporidium from drinking water by water companies", "how": "\"a cost\" ↔ \"£23m\"; \"purifying\" ↔ \"the removal of the bug\"; \"domestic water\" ↔ \"drinking water by water companies\"." },
+        { "q": 21, "ans": "YES", "quote": "£169m from food poisoning", "how": "\"illness caused by food\" ↔ \"food poisoning\" (ngộ độc thực phẩm). Khoản này nằm trong danh sách mở đầu bằng \"The costs included\", tức là đúng danh sách giáo sư đã tính." },
+        { "q": 22, "ans": "food bills", "quote": "our food bills are actually threefold. We are paying for our supposedly cheaper food in three separate ways", "how": "\"concludes\" ↔ \"draws a simple but memorable conclusion\"; \"three different types of payment\" ↔ \"in three separate ways\"; \"higher than most people realise\" ↔ \"actually threefold\". Danh từ đứng sau \"our\" trong bài là \"food bills\"." }
+      ]
+    },
+    {
+      "para": "Đoạn F",
+      "idea": "Từ bỏ nông nghiệp công nghiệp thì khó với một số nước, nhưng khả thi hơn ở Anh.",
+      "answers": [
+        { "q": 23, "ans": "intensive farming", "quote": "in Britain, where the immediate need to supply food is less urgent, and the costs and the damage of intensive farming have been clearly seen, it may be more feasible", "how": "\"realistic\" ↔ \"feasible\"; \"reduce its reliance on\" ↔ \"Breaking away from\" ở đầu câu; thứ nước Anh cần giảm là kiểu làm nông gây ra \"the costs and the damage\", tức \"intensive farming\"." }
+      ]
+    },
+    {
+      "para": "Đoạn G",
+      "idea": "Canh tác hữu cơ là bước nhảy quá lớn, nên giáo sư đề xuất một bộ tiêu chuẩn ở mức vừa phải để kéo cả nông dân lẫn người mua thay đổi dần.",
+      "answers": [
+        { "q": 24, "ans": "organic farming", "quote": "organic farming would be too big a jump in thinking and in practices for many farmers", "how": "\"most farmers would be unable to adapt to\" ↔ \"too big a jump … for many farmers\". Thứ quá sức với họ là \"organic farming\"." },
+        { "q": 25, "ans": "Greener Food Standard", "quote": "He is recommending the immediate introduction of a ‘Greener Food Standard’", "how": "\"establishing\" ↔ \"the immediate introduction of\"; \"what he refers to as a …\" ↔ cụm đặt trong dấu nháy, tức là tên do giáo sư đặt." },
+        { "q": 26, "ans": "farmers and consumers", "quote": "shifting consumers as well as farmers towards a more sustainable system of agriculture", "how": "\"change the attitudes of\" ↔ \"shifting … towards\"; \"both\" ↔ \"as well as\". Viết \"farmers and consumers\" hay \"consumers and farmers\" đều được." }
+      ]
+    },
+    {
+      "para": "Cả bài",
+      "idea": "Đọc hết bài mới chốt được câu còn lại.",
+      "answers": [
+        { "q": 19, "ans": "NOT GIVEN", "quote": "", "how": "Bài bàn về giá, thiệt hại môi trường, sức khỏe và an toàn thực phẩm. Không đoạn nào nói món ăn ngon hơn hay dở đi, nên không đủ dữ kiện cho \"taste\"." }
+      ]
+    }
+  ],
+  "tips": [
+    "Q17: đoạn A cũng có \"the pollution of water\", nhưng ở đó không nói do hóa chất nào và gây ra điều gì. Đoạn B mới nêu cụ thể phân bón làm tảo mọc nhiều trong hồ.",
+    "Q14 và Q17 đều nói về nước. Q14 cần một khoản tiền để làm sạch nước (đoạn E), Q17 cần một tác động của hóa chất (đoạn B).",
+    "Q19: ai cũng có thể nghĩ đồ ăn công nghiệp kém ngon, nhưng đó là hiểu biết ngoài bài. Bài không nhắc tới vị thì chọn NOT GIVEN.",
+    "Q26: điền \"both farmers and consumers\" là sai vì chữ \"both\" đã có sẵn trong đề và làm quá 3 từ."
+  ]
+}
