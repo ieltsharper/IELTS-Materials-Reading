@@ -1,0 +1,194 @@
+{
+ "step1": "Tiêu đề: đo hiệu quả của một tổ chức. Đoán được bài nói về một nghiên cứu về năng suất và cách quản lý nhân viên.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "28–30",
+   "Multiple Choice",
+   "Được, theo thứ tự bài",
+   "designed to; four divisions; Before the experiment"
+  ],
+  [
+   "31–36",
+   "Summary Completion (một từ)",
+   "Được, theo thứ tự bài",
+   "one year; weekly; training; 30%; 25%"
+  ],
+  [
+   "37–40",
+   "Matching (chọn tên cho từng hình)",
+   "Được, dò \"Figure 1\" đến \"Figure 4\"",
+   "Figure 1; Figure 2; Figure 3; Figure 4"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ. Em đánh số 13 đoạn văn, bỏ qua các tiêu đề nhỏ. Hai chương trình có tên riêng, nên ghi tắt P (participative) và H (hierarchically controlled) khi đọc.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Ép năng suất có hiệu quả ngắn hạn nhưng tổ chức phải trả giá.",
+   "answers": [],
+   "note": "Chưa chốt câu nào, nhưng đoạn này cho sẵn ý của Q28: có nên tăng năng suất bằng mọi giá không."
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Hai câu hỏi mà nghiên cứu muốn trả lời.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "A",
+     "quote": "To what extent will the quality of his organisation suffer if he does so?",
+     "how": "\"at any cost\" ↔ \"quality of his organisation suffer\"; \"was designed to\" ↔ \"designed to answer these questions\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "500 nhân viên, bốn bộ phận giống hệt nhau về tổ chức.",
+   "answers": [
+    {
+     "q": 29,
+     "ans": "C",
+     "quote": "Each division was organised in exactly the same way",
+     "how": "\"identical\" ↔ \"exactly the same\"; \"patterns of organization\" ↔ \"organised\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Muốn tăng năng suất chỉ có cách đổi số người.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Chia bốn bộ phận vào hai chương trình một cách ngẫu nhiên.",
+   "answers": [],
+   "note": "Đoạn này loại A của Q30: \"No attempt was made to place a division in the programme that would best fit\"."
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Thí nghiệm một năm, có thời gian chuẩn bị trước.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "C",
+     "quote": "several months were devoted to planning, and there was also a training period of approximately six months",
+     "how": "\"Before the experiment\" ↔ \"Beforehand\"; \"a number of months preparing\" ↔ \"several months were devoted to planning\"."
+    },
+    {
+     "q": 32,
+     "ans": "productivity",
+     "quote": "Productivity was measured continuously and computed weekly throughout the year",
+     "how": "\"calculated on a weekly basis\" ↔ \"computed weekly\"; \"Throughout this time\" ↔ \"throughout the year\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Chương trình P: bớt giám sát, tập huấn kỹ năng lãnh đạo nhóm.",
+   "answers": [
+    {
+     "q": 31,
+     "ans": "supervision",
+     "quote": "in two divisions an attempt was made to change the supervision",
+     "how": "Hai chương trình khác nhau ở cách giám sát: P nới ra, H siết lại. \"a different method of\" ứng với \"change the supervision\"."
+    },
+    {
+     "q": 33,
+     "ans": "reduced",
+     "quote": "the decision levels were pushed down and detailed supervision of the workers reduced",
+     "how": "\"supervision of all workers\" ↔ \"detailed supervision of the workers\"."
+    },
+    {
+     "q": 34,
+     "ans": "leadership",
+     "quote": "were trained in group methods of leadership",
+     "how": "\"were given training in\" ↔ \"were trained in\"; \"supervisory staff\" ↔ \"supervisors and assistant supervisors\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Chương trình H: siết giám sát, cắt 25% nhân sự.",
+   "answers": [
+    {
+     "q": 35,
+     "ans": "overstaffed",
+     "quote": "these divisions were overstaffed by about 30%",
+     "how": "\"were found to be\" ↔ \"This showed that\"; con số 30% dẫn thẳng tới đáp án."
+    },
+    {
+     "q": 36,
+     "ans": "reduced",
+     "quote": "ordered the managers of these two divisions to cut staff by 25%",
+     "how": "\"the work force\" ↔ \"staff\"; \"reduced\" ↔ \"cut\". Viết \"cut\" cũng được."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 9",
+   "idea": "Figure 1: năng suất ở nhóm H tăng khoảng 25%.",
+   "answers": [
+    {
+     "q": 37,
+     "ans": "C",
+     "quote": "which reflect the change in productivity that occurred in the divisions",
+     "how": "\"Changes in productivity\" ↔ \"the change in productivity\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 10",
+   "idea": "Nhóm P cũng tăng 20%, do chính nhân viên quyết định giảm người.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn 11",
+   "idea": "Thái độ làm việc ở nhóm H xấu đi, nhóm P tốt lên.",
+   "answers": [],
+   "note": "Không chốt câu nào. Đoạn này mở phần thái độ, ba hình còn lại đều thuộc phần này."
+  },
+  {
+   "para": "Đoạn 12",
+   "idea": "Figure 2: ý thức trách nhiệm hoàn thành công việc.",
+   "answers": [
+    {
+     "q": 38,
+     "ans": "D",
+     "quote": "the employees' feeling of responsibility to see that the work got done increased",
+     "how": "\"completion of work\" ↔ \"the work got done\"; \"feelings of responsibility\" ↔ \"feeling of responsibility\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 13",
+   "idea": "Figure 3: thấy gần quản lý hơn. Figure 4: thấy cấp trên bênh vực mình.",
+   "answers": [
+    {
+     "q": 39,
+     "ans": "G",
+     "quote": "felt that their manager and assistant manager were 'closer to them' than at the beginning of the year",
+     "how": "\"feel closer to\" ↔ \"felt that … were 'closer to them'\"; \"supervisors\" trong phương án chỉ chung cấp trên."
+    },
+    {
+     "q": 40,
+     "ans": "F",
+     "quote": "felt that their supervisors were more likely to 'pull' for them",
+     "how": "\"personal support\" ↔ \"'pull' for them\"; \"opinion\" ↔ \"felt that\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q29: 500 là tổng số nhân viên của cả bốn bộ phận, nên A sai ở chữ \"each\".",
+  "Q29: chữ \"random\" trong bài nói về việc xếp bộ phận vào chương trình, không phải chọn bộ phận để làm thí nghiệm, nên D sai.",
+  "Q38: phương án E có \"when supervisor was absent\" rất giống đoạn 12, nhưng Figure 2 đo tinh thần trách nhiệm chứ không đo năng suất.",
+  "Q39 và Q40: hai hình nằm chung một đoạn. Đọc đúng câu có \"Figure 3\" rồi mới sang câu có \"Figure 4\"."
+ ]
+}

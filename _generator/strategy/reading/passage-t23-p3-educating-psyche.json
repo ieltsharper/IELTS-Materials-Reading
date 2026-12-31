@@ -1,0 +1,170 @@
+{
+ "step1": "Tiêu đề là tên một cuốn sách. Câu đầu cho biết sách nói về cách học mới, dùng cảm xúc, trí tưởng tượng và vô thức.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–30",
+   "Multiple Choice",
+   "Được, theo thứ tự bài",
+   "Educating Psyche; remember; book and lecture; train students"
+  ],
+  [
+   "31–36",
+   "TRUE / FALSE / NOT GIVEN",
+   "Được, theo cụm riêng",
+   "fourth paragraph; Prior; follow-up class; memory; prefer; vocabulary"
+  ],
+  [
+   "37–40",
+   "Summary Completion (chọn từ A–K)",
+   "Được, hai đoạn cuối",
+   "hypnosis; admits; set procedure; other teachers"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 8. Q31 nói rõ \"the fourth paragraph\", nên việc đánh số có ích ngay.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Giới thiệu cuốn sách và lý thuyết của Lozanov.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "D",
+     "quote": "a book which looks at radical new approaches to learning",
+     "how": "\"not traditional\" ↔ \"radical new\"; \"ways of learning\" ↔ \"approaches to learning\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Ta nhớ chi tiết phụ lâu hơn nội dung chính; ví dụ cuốn sách và bài giảng.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "A",
+     "quote": "we will find it easier to recall peripheral details",
+     "how": "\"unimportant\" ↔ \"peripheral\"; \"the easiest to recall\" ↔ \"easier to recall\"."
+    },
+    {
+     "q": 29,
+     "ans": "B",
+     "quote": "Besides the laboratory evidence for this, we know from our experience that we often remember what we have perceived peripherally",
+     "how": "Hai ví dụ là phần \"our experience\", đưa ra để chứng minh lý thuyết của Lozanov đúng."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Lozanov dạy gián tiếp: hướng chú ý ra khỏi nội dung bài.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "C",
+     "quote": "consciousness is shifted away from the curriculum to focus on something peripheral",
+     "how": "\"think about something other than\" ↔ \"shifted away from\"; \"the curriculum content\" ↔ \"the curriculum\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Một buổi học ngoại ngữ gồm hai phần, có nhạc.",
+   "answers": [
+    {
+     "q": 31,
+     "ans": "FALSE",
+     "quote": "In the second part, they listen to baroque music (Bach, Corelli, Handel) while the teacher reads the text in a normal speaking voice",
+     "how": "\"the only variable\" sai: ngoài nhạc, giọng đọc của giáo viên và việc mở hay đóng sách cũng đổi."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Trước buổi học, học viên được chuẩn bị tâm lý rằng việc học sẽ dễ.",
+   "answers": [
+    {
+     "q": 32,
+     "ans": "FALSE",
+     "quote": "they develop the expectation that learning will be easy and pleasant",
+     "how": "\"demanding\" trái với \"easy and pleasant\"; \"Prior to\" ↔ \"Beforehand\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Buổi học sau đó: dùng trò chơi, kịch để nhớ lại; học được 1.000 từ một buổi.",
+   "answers": [
+    {
+     "q": 33,
+     "ans": "TRUE",
+     "quote": "Such methods are not unusual in language teaching",
+     "how": "\"similar to those used in conventional classes\" ↔ \"not unusual\". Điểm khác là mục đích, không phải hoạt động."
+    },
+    {
+     "q": 34,
+     "ans": "NOT GIVEN",
+     "quote": "in doing so to make it easily accessible to consciousness",
+     "how": "Bài nói học viên nhớ lại được bài học. Họ có thấy trí nhớ nói chung tốt lên không thì không nhắc."
+    },
+    {
+     "q": 36,
+     "ans": "TRUE",
+     "quote": "Another difference from conventional teaching is the evidence that students can regularly learn 1000 new words",
+     "how": "\"ordinary classes\" ↔ \"conventional teaching\"; \"more\" suy từ chữ \"difference\" và con số 1.000 từ."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Nghi thức quanh phương pháp chỉ là giả dược, nhưng cần có; phải làm đúng quy trình.",
+   "answers": [
+    {
+     "q": 37,
+     "ans": "F",
+     "quote": "Lozanov acknowledges that the ritual surrounding suggestion in his own system is also a placebo",
+     "how": "\"admits\" ↔ \"acknowledges\"; \"necessary\" ứng với \"without such a placebo people are unable or afraid\"."
+    },
+    {
+     "q": 38,
+     "ans": "H",
+     "quote": "Lozanov acknowledges that the ritual surrounding suggestion in his own system is also a placebo",
+     "how": "\"even if this is just a\" ↔ \"is also a\": nghi thức chỉ là giả dược."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Phương pháp nổi tiếng, nhưng ít giáo viên đạt kết quả như Lozanov.",
+   "answers": [
+    {
+     "q": 35,
+     "ans": "NOT GIVEN",
+     "quote": "few teachers are able to emulate the spectacular results of Lozanov and his associates",
+     "how": "Bài nói về kết quả của giáo viên, không nói họ thích phương pháp nào hơn."
+    },
+    {
+     "q": 39,
+     "ans": "K",
+     "quote": "While suggestopedia has gained some notoriety through success in the teaching of modern languages",
+     "how": "\"well known\" ↔ \"has gained some notoriety\"."
+    },
+    {
+     "q": 40,
+     "ans": "G",
+     "quote": "We can, perhaps, attribute mediocre results to an inadequate placebo effect",
+     "how": "\"unspectacular\" ↔ \"mediocre\"; \"most other teachers\" ứng với \"few teachers are able to emulate the spectacular results\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q27: phương án A chỉ là lý thuyết của Lozanov, \"One theory discussed in the book\". Cả cuốn sách rộng hơn.",
+  "Q40: chữ \"spectacular\" có nguyên trong bài, nhưng đó là kết quả của Lozanov, không phải của giáo viên khác.",
+  "Q29: phương án D nhắc thôi miên. Bài có câu này nhưng chỉ là ý phụ của ví dụ.",
+  "Q39: \"notoriety\" thường mang nghĩa tai tiếng. Ở đây đi với \"through success\" nên hiểu là nổi tiếng, đừng chọn \"unpopular\"."
+ ]
+}

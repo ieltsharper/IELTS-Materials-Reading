@@ -1,0 +1,176 @@
+{
+ "step1": "Bài không có tiêu đề riêng. Lướt câu hỏi thấy \"cleaner cars\", \"exhaust emissions\", \"pollution\", nên đoán được bài nói về ô nhiễm không khí do xe ở các thành phố lớn.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "1–5",
+   "Matching (giải pháp với thành phố)",
+   "Được, dò tên thành phố",
+   "cleaner cars; enforce; charged; Moving vehicles; share"
+  ],
+  [
+   "6–10",
+   "YES / NO / NOT GIVEN",
+   "Được, theo thứ tự bài",
+   "twelve per cent; moving; Los Angeles; Car-pooling; Cambridge"
+  ],
+  [
+   "11–13",
+   "Multiple Choice",
+   "Được, nằm ở Part Two",
+   "WHO guidelines; urgent research; most severely affected"
+  ]
+ ],
+ "typesNote": "Khoanh tên thành phố ngay khi gặp. Một thành phố có thể dùng cho nhiều câu, và có tên không dùng tới.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Ô nhiễm không khí thành mối lo khắp thế giới.",
+   "answers": [],
+   "note": "Không chốt câu nào. Mexico City, New York và Tokyo chỉ được nhắc tên ở đây."
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Ba hướng xử lý: luật mới ở Los Angeles, quyền thực thi ở London, thu phí đường ở Singapore.",
+   "answers": [
+    {
+     "q": 1,
+     "ans": "Los Angeles",
+     "quote": "In Los Angeles, state regulations are forcing manufacturers to try to sell ever cleaner cars",
+     "how": "\"must\" ↔ \"are forcing\"; \"sell cleaner cars\" ↔ \"sell ever cleaner cars\"."
+    },
+    {
+     "q": 2,
+     "ans": "London",
+     "quote": "Local authorities in London are campaigning to be allowed to enforce anti-pollution laws themselves",
+     "how": "\"want to have power\" ↔ \"are campaigning to be allowed\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Khảo sát của Anh: 12% xe gây hơn nửa ô nhiễm; California mua lại xe cũ.",
+   "answers": [
+    {
+     "q": 6,
+     "ans": "YES",
+     "quote": "12 per cent of them produced more than half the total pollution",
+     "how": "\"over fifty per cent\" ↔ \"more than half\"; \"British research\" ↔ \"Britain's Royal Automobile Club\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "London thử máy đo khí thải khi xe chạy qua.",
+   "answers": [
+    {
+     "q": 4,
+     "ans": "London",
+     "quote": "a London council is testing an infra-red spectrometer",
+     "how": "\"Moving vehicles\" ↔ \"a passing vehicle\"; \"monitored\" ↔ \"gauges the pollution\"."
+    },
+    {
+     "q": 7,
+     "ans": "YES",
+     "quote": "It gauges the pollution from a passing vehicle",
+     "how": "\"measure\" ↔ \"gauges\"; \"whilst they are moving\" ↔ \"passing\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Xe sạch hơn nhưng dân Los Angeles lái nhiều hơn và thích đi một mình.",
+   "answers": [
+    {
+     "q": 8,
+     "ans": "NO",
+     "quote": "the total number of miles those cars drive continues to grow",
+     "how": "\"reduce\" trái với \"continues to grow\"."
+    },
+    {
+     "q": 5,
+     "ans": "Los Angeles",
+     "quote": "One solution is car-pooling, an arrangement in which a number of people who share the same destination share the use of one car",
+     "how": "\"share their vehicles with others\" ↔ \"share the use of one car\"; cả đoạn nói về Los Angeles."
+    },
+    {
+     "q": 9,
+     "ans": "NO",
+     "quote": "the average number of people in a car on the freeway in Los Angeles, which is 1.0, has been falling steadily",
+     "how": "\"more popular\" trái với \"falling steadily\": càng ít người đi chung."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Singapore thu phí theo khu vực; Cambridge định làm theo nhưng bị phản đối.",
+   "answers": [
+    {
+     "q": 3,
+     "ans": "Singapore",
+     "quote": "a city-wide network of transmitters to collect information and charge drivers as they pass certain points",
+     "how": "\"charged according to the roads they use\" ↔ \"charge drivers as they pass certain points\"."
+    },
+    {
+     "q": 10,
+     "ans": "NO",
+     "quote": "it faced vocal and ultimately successful opposition",
+     "how": "\"successfully\" trong bài đi với \"opposition\": người phản đối thắng, nên kế hoạch không thực hiện được."
+    }
+   ]
+  },
+  {
+   "para": "Part Two (đoạn 1)",
+   "idea": "Cả hai mươi siêu đô thị đều vượt mức an toàn ở ít nhất một chất.",
+   "answers": [
+    {
+     "q": 11,
+     "ans": "A",
+     "quote": "already exceeded the level the WHO deems healthy in at least one major pollutant",
+     "how": "\"all megacities studied\" ↔ \"all of a sample of twenty megacities\"; tất cả đều vượt ở \"at least one\"."
+    }
+   ]
+  },
+  {
+   "para": "Part Two (đoạn 2)",
+   "idea": "Sáu chất ô nhiễm; hạt bụi mịn được nghiên cứu nhiều nhất.",
+   "answers": [
+    {
+     "q": 12,
+     "ans": "D",
+     "quote": "it is this last category that is attracting the most attention from health researchers",
+     "how": "\"this last category\" là chất đứng cuối danh sách: \"particulate matter\"."
+    }
+   ]
+  },
+  {
+   "para": "Part Two (đoạn 3)",
+   "idea": "Hen suyễn, trẻ em, người già và người bệnh.",
+   "answers": [
+    {
+     "q": 13,
+     "ans": "C",
+     "quote": "The old and ill, however, are the most vulnerable to the acute effects of heavily polluted stagnant air",
+     "how": "\"the most severely affected\" ↔ \"the most vulnerable\"; \"intense\" ↔ \"heavily polluted\"."
+    }
+   ]
+  },
+  {
+   "para": "Part Two (đoạn 4)",
+   "idea": "Thành phố còn lớn thêm; liệu thay đổi có kịp?",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  }
+ ],
+ "tips": [
+  "Q10: chữ \"successful\" có thật trong bài, nhưng nó tả sự phản đối. Đọc cả cụm rồi mới chọn.",
+  "Q11: \"Two-thirds\" vượt hai chất và \"seven\" thành phố vượt ba chất trở lên. Đề hỏi \"all\", nên chỉ một chất.",
+  "Q5: Singapore cũng giảm xe trên đường, nhưng bằng cách thu phí. Đi chung xe là giải pháp nêu cho Los Angeles.",
+  "Q13: trẻ em và người bị hen đều có mặt trong đoạn, nhưng \"the most vulnerable\" chỉ gắn với \"The old and ill\"."
+ ]
+}

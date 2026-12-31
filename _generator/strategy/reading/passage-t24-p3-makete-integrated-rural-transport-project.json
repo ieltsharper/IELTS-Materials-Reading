@@ -1,0 +1,164 @@
+{
+ "step1": "Tiêu đề: dự án giao thông nông thôn Makete. Đoán được bài báo cáo dự án: vấn đề, cách làm, kết quả.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–30",
+   "Matching Headings",
+   "Không, đọc hết từng phần mới chốt",
+   "ý chính Section B, C, E, F"
+  ],
+  [
+   "31–35",
+   "YES / NO / NOT GIVEN",
+   "Được, theo số và mốc phase",
+   "five phases; rainy season; Phase I; 20%; capital"
+  ],
+  [
+   "36–39",
+   "Matching Sentence Endings",
+   "Được, theo tên hạng mục",
+   "footbridges; breakdown; secondary roads; isolation"
+  ],
+  [
+   "40",
+   "Multiple Choice (mục đích bài)",
+   "Để cuối cùng",
+   "main aim"
+  ]
+ ],
+ "typesNote": "Section A và D đã được làm mẫu (vi và ix). Section D dài nhất và chốt ba câu, nên đọc chậm ở đó.",
+ "walk": [
+  {
+   "para": "Section A",
+   "idea": "Vì sao có dự án: cách cũ gây thất vọng, Makete xin giúp đỡ.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Section B",
+   "idea": "Makete bị cô lập mùa mưa; khảo sát hơn 400 hộ để hiểu nhu cầu đi lại.",
+   "answers": [
+    {
+     "q": 32,
+     "ans": "YES",
+     "quote": "When the project began, Makete District was virtually totally isolated during the rainy season",
+     "how": "\"almost inaccessible\" ↔ \"virtually totally isolated\"."
+    },
+    {
+     "q": 27,
+     "ans": "ii",
+     "quote": "Before solutions could be proposed, the problems had to be understood",
+     "how": "\"Identifying\" ↔ \"understood\"; \"the main transport problems\" ↔ \"the problems\"."
+    },
+    {
+     "q": 33,
+     "ans": "NO",
+     "quote": "a household in Makete spent, on average, seven hours a day on transporting themselves and their goods",
+     "how": "\"expenditure\" là tiền chi ra, còn khảo sát này đo thời gian và nhu cầu đi lại."
+    },
+    {
+     "q": 34,
+     "ans": "YES",
+     "quote": "80% was within the locality",
+     "how": "Còn lại 20% là ngoài khu vực; \"the local area\" ↔ \"the locality\"."
+    }
+   ]
+  },
+  {
+   "para": "Section C",
+   "idea": "Phase II: sửa đường, làm bậc thang và cầu nhỏ, chọn lừa và xe cút kít.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "v",
+     "quote": "a number of approaches were implemented in an effort to improve mobility and access to transport",
+     "how": "\"Initial improvements\" ứng với các biện pháp đầu tiên; \"mobility\" lặp lại; \"transport modes\" ứng với lừa và xe cút kít."
+    },
+    {
+     "q": 36,
+     "ans": "D",
+     "quote": "the paths that provide short-cuts up and down the hillsides",
+     "how": "\"improved paths\" ↔ \"improve the paths by building steps, handrails and footbridges\"; \"up and down hillsides\" lặp lại."
+    },
+    {
+     "q": 35,
+     "ans": "NOT GIVEN",
+     "quote": "necessary to ensure the import and export of goods to the district",
+     "how": "Bài nói hàng ra vào huyện, không nhắc tới thủ đô."
+    }
+   ]
+  },
+  {
+   "para": "Section D",
+   "idea": "Phase III: việc nào thành công, việc nào không; xe hỏng, xe cút kít và lừa vẫn đắt với dân nghèo.",
+   "answers": [
+    {
+     "q": 31,
+     "ans": "NO",
+     "quote": "Phase III, from March 1991 to March 1993, focused on the refinement and institutionalisation of these activities",
+     "how": "\"five\" sai: bài kể Phase I, II và III, rồi chuyển sang đánh giá."
+    },
+    {
+     "q": 39,
+     "ans": "E",
+     "quote": "had helped make the district centre accessible throughout the year",
+     "how": "\"The isolation … for part of the year\" được giải quyết khi trung tâm huyện đi lại được quanh năm; \"roads had been improved\" ↔ \"The road improvements\"."
+    },
+    {
+     "q": 38,
+     "ans": "G",
+     "quote": "Paths and secondary roads were improved only at the request of communities who were willing to participate in construction and maintenance",
+     "how": "\"lend a hand\" ↔ \"participate\"; \"only at the request\" lặp lại."
+    },
+    {
+     "q": 37,
+     "ans": "I",
+     "quote": "were not very successful because most of the motorised vehicles in the district broke down",
+     "how": "\"hindered attempts\" ↔ \"not very successful\"; \"breakdown of buses and trucks\" ↔ \"the motorised vehicles … broke down\"."
+    }
+   ]
+  },
+  {
+   "para": "Section E",
+   "idea": "Phải làm từ cấp chính quyền trước thì mới đáp ứng được dân.",
+   "answers": [
+    {
+     "q": 29,
+     "ans": "x",
+     "quote": "without the support and understanding of district authorities",
+     "how": "\"Co-operation\" ↔ \"support and understanding\"; \"district officials\" ↔ \"district authorities\"."
+    }
+   ]
+  },
+  {
+   "para": "Section F",
+   "idea": "Mô hình đã được công nhận và sẽ dùng cho chương trình lớn hơn.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "i",
+     "quote": "Makete District will act as a reference for future work",
+     "how": "\"future model\" ↔ \"a reference for future work\"."
+    },
+    {
+     "q": 40,
+     "ans": "B",
+     "quote": "The experiences from Makete will help in this initiative",
+     "how": "Cả bài đi từ lý do, ba giai đoạn tới kết quả, nên mục đích là kể cách làm và mức thành công."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q29: tiêu đề iv nói chính quyền ra lệnh. Section E nói cần sự ủng hộ của họ, nên là x.",
+  "Q33: chữ \"spent\" đi với \"seven hours a day\", là tiêu tốn thời gian chứ không phải tiền.",
+  "Q36 và Q38: cả hai đều nói về đường mòn. Q36 hỏi xây gì, Q38 hỏi xây với điều kiện nào.",
+  "Q40: phương án A bẫy vì cuối bài nhắc tương lai, nhưng chương trình mới là ở Tanzania, không phải nước khác."
+ ]
+}

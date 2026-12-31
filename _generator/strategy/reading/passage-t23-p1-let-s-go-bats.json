@@ -1,0 +1,145 @@
+{
+ "step1": "Tiêu đề: \"Let's Go Bats\". Đoán được bài nói về loài dơi. Lướt câu hỏi thấy \"navigate\", \"echolocation\" thì biết trọng tâm là cách dơi tìm đường trong bóng tối.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "1–5",
+   "Matching Information (tìm đoạn A–E)",
+   "Không, đọc hết từng đoạn mới chốt",
+   "wildlife other than bats; early mammals; hunt in the dark; discovery; military uses"
+  ],
+  [
+   "6–9",
+   "Summary Completion (một từ)",
+   "Được, nằm trọn trong đoạn D",
+   "Facial Vision; arm or leg; ears; seabed; wartime"
+  ],
+  [
+   "10–13",
+   "Sentence Completion (tối đa hai từ)",
+   "Được, nằm trọn trong đoạn E",
+   "radar-like system; inaccurate; similar; echolocation"
+  ]
+ ],
+ "typesNote": "Đoạn D chốt năm câu, đoạn E chốt năm câu. Đọc ba đoạn đầu nhanh, dành thời gian cho hai đoạn cuối.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Vì sao dơi săn đêm; động vật có vú thời khủng long cũng sống nhờ kiếm ăn ban đêm.",
+   "answers": [
+    {
+     "q": 3,
+     "ans": "A",
+     "quote": "natural selection has favoured bats that make a go of the night-hunting trade",
+     "how": "\"Why\" ứng với lý do ban ngày đã bị loài khác như chim chiếm: \"the daytime economy is already heavily exploited\"."
+    },
+    {
+     "q": 2,
+     "ans": "A",
+     "quote": "only managed to survive at all because they found ways of scraping a living at night",
+     "how": "\"avoided dying out\" ↔ \"managed to survive at all\"; \"early mammals\" ↔ \"our mammalian ancestors\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Nhiều loài khác cũng phải xoay xở khi không nhìn thấy.",
+   "answers": [
+    {
+     "q": 1,
+     "ans": "B",
+     "quote": "Bats are not the only creatures to face this difficulty today",
+     "how": "\"Examples\" ứng với côn trùng bay đêm, cá biển sâu, cá voi, cá heo; \"do not rely on vision\" ↔ \"seeing is difficult or impossible\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Tự phát sáng để tìm đường thì quá tốn năng lượng.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "\"Facial vision\" của người mù thật ra là nghe tiếng vọng; nguyên lý này dùng đo độ sâu và tìm tàu ngầm.",
+   "answers": [
+    {
+     "q": 6,
+     "ans": "phantom",
+     "quote": "like the referred pain in a phantom limb",
+     "how": "\"similar to\" ↔ \"like\"; \"arm or leg\" ↔ \"limb\"."
+    },
+    {
+     "q": 7,
+     "ans": "echoes",
+     "quote": "are actually using echoes of their own footsteps and of other sounds",
+     "how": "\"perceiving … through the ears\" ↔ \"really goes in through the ears\"; thứ nghe được là \"echoes\"."
+    },
+    {
+     "q": 8,
+     "ans": "depth",
+     "quote": "to measure the depth of the sea under a ship",
+     "how": "\"calculated\" ↔ \"measure\"; \"seabed\" ↔ \"the sea under a ship\"."
+    },
+    {
+     "q": 9,
+     "ans": "submarines",
+     "quote": "weapons designers adapted it for the detection of submarines",
+     "how": "\"finding\" ↔ \"detection\"; \"wartime application\" ↔ \"weapons designers adapted it\"."
+    },
+    {
+     "q": 5,
+     "ans": "D",
+     "quote": "Both sides in the Second World War relied heavily on these devices",
+     "how": "\"military uses\" ↔ \"weapons designers\" và \"Second World War\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Dơi đã có hệ thống này từ hàng chục triệu năm trước; Griffin đặt ra từ \"echolocation\".",
+   "answers": [
+    {
+     "q": 10,
+     "ans": "natural selection",
+     "quote": "natural selection working on bats, had perfected the system tens of millions of years earlier",
+     "how": "\"sophisticated\" ↔ \"perfected\"; \"Long before\" ↔ \"tens of millions of years earlier\"."
+    },
+    {
+     "q": 11,
+     "ans": "radio waves",
+     "quote": "It is technically incorrect to talk about bat 'radar', since they do not use radio waves",
+     "how": "\"inaccurate\" ↔ \"technically incorrect\"; \"are not used\" ↔ \"do not use\"."
+    },
+    {
+     "q": 12,
+     "ans": "mathematical theories",
+     "quote": "the underlying mathematical theories of radar and sonar are very similar",
+     "how": "\"based on\" ↔ \"underlying\"; \"similar\" lặp lại."
+    },
+    {
+     "q": 4,
+     "ans": "E",
+     "quote": "much of our scientific understanding of the details of what bats are doing has come from applying radar theory to them",
+     "how": "\"helped our understanding of bats\" ↔ \"scientific understanding of the details of what bats are doing\"; \"discovery\" ứng với radar."
+    },
+    {
+     "q": 13,
+     "ans": "zoologist",
+     "quote": "The American zoologist Donald Griffin, who was largely responsible for the discovery of sonar in bats, coined the term 'echolocation'",
+     "how": "\"was first used\" ↔ \"coined\"; \"working as a\" cần một nghề."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q5: đoạn E nhắc \"Sonar and Radar pioneers\" nhưng không nói dùng trong quân sự. Chiến tranh nằm ở đoạn D.",
+  "Q12: đề cho tối đa hai từ. Ghi \"underlying mathematical theories\" là ba từ, sẽ mất điểm.",
+  "Q7: từ \"sounds\" cũng nghe qua tai, nhưng điều giúp người mù nhận ra vật cản là \"echoes\"."
+ ]
+}

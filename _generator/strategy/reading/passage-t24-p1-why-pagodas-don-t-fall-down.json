@@ -1,0 +1,170 @@
+{
+ "step1": "Tiêu đề: vì sao các ngôi chùa tháp không đổ. Đoán được bài giải thích kết cấu giúp tháp chịu động đất và bão.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "1–4",
+   "YES / NO / NOT GIVEN",
+   "Được, ba đoạn đầu",
+   "1400 years; Hanshin; other buildings; absorb"
+  ],
+  [
+   "5–10",
+   "Phân loại (Trung Quốc, Nhật Bản hay cả hai)",
+   "Được, theo từng đặc điểm",
+   "access to top; tiles; observation post; half the width; religious; floors"
+  ],
+  [
+   "11–13",
+   "Multiple Choice",
+   "Được, theo tên riêng",
+   "shinbashira; Shuzo Ishida; storeys"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 9. Từ đoạn 4, kẻ hai cột Trung Quốc và Nhật Bản để làm Q5–10.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Khoảng 500 tháp gỗ đứng vững nhiều thế kỷ; trận Hanshin không làm hỏng tháp Toji.",
+   "answers": [
+    {
+     "q": 1,
+     "ans": "YES",
+     "quote": "only two have collapsed during the past 1400 years",
+     "how": "\"Only two\" và \"collapsed\" lặp lại nguyên."
+    },
+    {
+     "q": 2,
+     "ans": "NO",
+     "quote": "it left the magnificent five-storey pagoda at the Toji temple in nearby Kyoto unscathed",
+     "how": "\"destroyed\" trái với \"unscathed\" (không hề hấn gì)."
+    },
+    {
+     "q": 3,
+     "ans": "NOT GIVEN",
+     "quote": "it levelled a number of buildings in the neighbourhood",
+     "how": "Bài nói các nhà xung quanh bị san phẳng, không nói chúng được xây khi nào."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Tòa nhà chọc trời đầu tiên của Nhật xây năm 1968, có bộ giảm chấn.",
+   "answers": [],
+   "note": "Không chốt câu nào. Mốc \"thirty years ago\" ở đây nói về nhà cao tầng, là bẫy cho Q3."
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Năm 826 thợ mộc đã biết để tháp lắc lư thay vì chống lại thiên nhiên.",
+   "answers": [
+    {
+     "q": 4,
+     "ans": "YES",
+     "quote": "knew a few tricks about allowing a building to sway and settle itself rather than fight nature's forces",
+     "how": "\"absorb some of the power\" ↔ \"sway and settle itself\"; \"severe weather conditions\" ↔ \"nature's forces\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Tháp đến từ Trung Quốc cùng đạo Phật; người Nhật bỏ cầu thang, làm mái chìa rộng.",
+   "answers": [
+    {
+     "q": 9,
+     "ans": "A",
+     "quote": "As in China, they were first introduced with Buddhism and were attached to important temples",
+     "how": "\"both\" ↔ \"As in China\"; \"religious purpose\" ↔ \"with Buddhism\"."
+    },
+    {
+     "q": 5,
+     "ans": "B",
+     "quote": "The Chinese built their pagodas in brick or stone, with inner staircases",
+     "how": "\"easy interior access\" ↔ \"inner staircases\"; ở Nhật thì \"the staircase was dispensed with\"."
+    },
+    {
+     "q": 7,
+     "ans": "B",
+     "quote": "used them in later centuries mainly as watchtowers",
+     "how": "\"observation post\" ↔ \"watchtowers\"; tháp Nhật \"did not have any practical use\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Mái chìa ra bằng nửa bề rộng tháp và lợp ngói nặng.",
+   "answers": [
+    {
+     "q": 8,
+     "ans": "C",
+     "quote": "can be made to overhang the sides of the structure by fifty per cent or more of the building's overall width",
+     "how": "\"half the width\" ↔ \"fifty per cent\"; chủ ngữ là \"a Japanese temple building\"."
+    },
+    {
+     "q": 6,
+     "ans": "A",
+     "quote": "not with the porcelain tiles of many Chinese pagodas but with much heavier earthenware tiles",
+     "how": "Loại ngói khác nhau, nhưng tháp ở cả hai nước đều có ngói trên mái chìa."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Cột giữa (shinbashira) không chịu lực, có tháp cột còn treo lơ lửng.",
+   "answers": [],
+   "note": "Đoạn này loại hai phương án của Q11: \"carries no load at all\" loại A, \"the answer is not so simple\" loại B."
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Ishida làm mô hình; cột giữa giữ cho các tầng không trượt quá xa.",
+   "answers": [
+    {
+     "q": 12,
+     "ans": "C",
+     "quote": "because of his passion to understand the pagoda, has built a series of models and tested them on a 'shake- table'",
+     "how": "\"learn about\" ↔ \"understand\"; \"dynamics\" ứng với việc thử mô hình trên bàn rung."
+    },
+    {
+     "q": 11,
+     "ans": "D",
+     "quote": "constrained individual storeys from moving too far",
+     "how": "\"stops\" ↔ \"constrained … from\"; \"the floors\" ↔ \"individual storeys\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Các tầng không nối với nhau, chỉ xếp chồng như chồng mũ.",
+   "answers": [
+    {
+     "q": 13,
+     "ans": "C",
+     "quote": "They are simply stacked one on top of another like a pile of hats",
+     "how": "\"fitted loosely\" ứng với \"not actually connected to each other\"."
+    },
+    {
+     "q": 10,
+     "ans": "C",
+     "quote": "the individual storeys of a Japanese pagoda, unlike their counterparts elsewhere, are not actually connected to each other",
+     "how": "\"only Japanese\" ↔ \"unlike their counterparts elsewhere\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 9",
+   "idea": "Mái chìa rộng giúp thăng bằng như cây sào của người đi trên dây.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  }
+ ],
+ "tips": [
+  "Q6: đề hỏi có ngói trên mái chìa hay không, không hỏi loại ngói. Thấy \"porcelain\" và \"earthenware\" khác nhau mà chọn C là sai.",
+  "Q8: đoạn 4 đã nói tháp Trung Quốc và Hàn Quốc \"have nothing like the overhang\" của Nhật, nên chắc chắn là C.",
+  "Q11: phương án B là điều nhiều người từng tin. Chữ \"But\" ngay sau câu đó bác bỏ nó.",
+  "Q12: phương án A bẫy vì bài so tháp với nhà chọc trời, nhưng Ishida nghiên cứu để hiểu tháp."
+ ]
+}

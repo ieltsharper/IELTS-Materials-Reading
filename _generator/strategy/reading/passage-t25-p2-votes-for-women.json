@@ -1,0 +1,223 @@
+{
+ "step1": "Tiêu đề: \"Votes for Women\". Đoán được bài nói về phong trào đòi quyền bầu cử cho phụ nữ. Đoạn đầu cho biết thêm: bài giới thiệu một cuộc triển lãm ở Museum of London.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "14–15",
+   "Multiple Choice",
+   "Được",
+   "exhibition … is devoted; more successful than other groups"
+  ],
+  [
+   "16",
+   "Multiple Choice (chọn 2 năm)",
+   "Được, dò năm và từ chỉ luật",
+   "laws passed; 1918; 1928"
+  ],
+  [
+   "17–19",
+   "Note Completion (tối đa ba từ)",
+   "Được, theo thứ tự bài",
+   "newspapers; merchandising; additional fund-raising"
+  ],
+  [
+   "20–26",
+   "YES / NO / NOT GIVEN",
+   "Được, theo cụm riêng",
+   "Australia; newspapers; London and the south; society news; 1909; goods; films"
+  ],
+  [
+   "27",
+   "Multiple Choice (thái độ người viết)",
+   "Không, làm cuối cùng",
+   "misleading; exceptional; disappointing; informative"
+  ]
+ ],
+ "typesNote": "Bài có 15 đoạn không đánh chữ. Em tự đánh số đoạn trước khi đọc.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Triển lãm muốn cho thấy một góc nhìn mới về phong trào.",
+   "answers": [],
+   "note": "Chưa chốt câu nào. \"Pankhurst family\" và \"violence\" ở đây là hình ảnh quen thuộc, còn triển lãm đi theo hướng khác. Đây là hai phương án sai A và B của Q14."
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Bộ màu tạo hình ảnh thống nhất; triển lãm nói về chiến lược tiếp thị này.",
+   "answers": [
+    {
+     "q": 14,
+     "ans": "C",
+     "quote": "it is this advanced marketing strategy, along with the other organisational and commercial achievements of the WSPU, to which the exhibition is devoted",
+     "how": "\"corporate image\" ↔ \"corporate identity\"; \"success\" ↔ \"achievements\"; \"is devoted\" lặp lại."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "WSPU ra đời năm 1903; vài nước đã cho phụ nữ bầu cử.",
+   "answers": [
+    {
+     "q": 20,
+     "ans": "NO",
+     "quote": "New Zealand, Australia and parts of the United States had already enfranchised women",
+     "how": "\"still not allowed to vote\" ngược với \"had already enfranchised women\". \"Enfranchise\" là trao quyền bầu cử."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Khẩu hiệu và bộ màu giúp phong trào có trọng tâm.",
+   "answers": [
+    {
+     "q": 15,
+     "ans": "D",
+     "quote": "the WSPU soon brought the movement the cohesion and focus it had previously lacked",
+     "how": "\"a clear purpose and direction\" ↔ \"cohesion and focus\"; đoạn 5 nói thêm phụ nữ bỏ các nhóm \"less directed\" để sang WSPU."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Hội viên tăng nhanh, có chi nhánh đến tận Scotland.",
+   "answers": [
+    {
+     "q": 22,
+     "ans": "NO",
+     "quote": "with members and branch officers stretching to as far away as Scotland",
+     "how": "\"confined to London and the south\" ngược với \"spread around the country\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Hai tờ báo của WSPU là kênh thông tin chính.",
+   "answers": [
+    {
+     "q": 21,
+     "ans": "YES",
+     "quote": "played a vital role in this communication",
+     "how": "\"main organs of communication\" ↔ \"vital role in this communication\"; hai tờ là \"Votes for Women\" và \"The Suffragette\"."
+    },
+    {
+     "q": 23,
+     "ans": "NO",
+     "quote": "an invaluable way of informing members of meetings, marches, fund-raising events and the latest news and views on the movement",
+     "how": "Nội dung báo là tin về phong trào, không phải \"society news and gossip\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Báo có lãi nhờ các cửa hàng lớn mua quảng cáo.",
+   "answers": [
+    {
+     "q": 17,
+     "ans": "advertising space",
+     "quote": "because advertising space was bought in the paper by large department stores",
+     "how": "\"raised money\" ↔ \"returned a profit\"; \"selling\" ứng với \"was bought\", chỉ đổi phía nhìn."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Bán hàng hóa mang ba màu của phong trào.",
+   "answers": [
+    {
+     "q": 18,
+     "ans": "colour scheme",
+     "quote": "The creation of the colour scheme provided another money-making opportunity",
+     "how": "\"a large variety of goods\" ↔ \"countless other goods\"; \"produced in their\" cần một cụm chỉ màu sắc."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 9",
+   "idea": "Các hoạt động gây quỹ khác, nổi bật là Woman's Exhibition năm 1909.",
+   "answers": [
+    {
+     "q": 19,
+     "ans": "(the) Woman’s Exhibition",
+     "quote": "The most notable of these was the Woman's Exhibition",
+     "how": "\"additional fund-raising activities\" ↔ \"numerous other fund-raising activities\"; \"for example\" ứng với \"The most notable of these\"."
+    },
+    {
+     "q": 24,
+     "ans": "NOT GIVEN",
+     "quote": "which took place in 1909 in a Knightsbridge ice-skating rink",
+     "how": "Bài chỉ cho biết nơi tổ chức và số tiền thu được, không nói Quốc hội phản ứng thế nào."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 10",
+   "idea": "Các hiện vật trong triển lãm của bảo tàng.",
+   "answers": [
+    {
+     "q": 25,
+     "ans": "YES",
+     "quote": "a number of purple, white and green trinkets",
+     "how": "\"goods sold by the movement\" ↔ \"trinkets\" ba màu, chính là loại hàng đã tả ở đoạn 8."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 11",
+   "idea": "Ảnh chụp đời sống của các suffragette.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn 12",
+   "idea": "Bưu thiếp và thiệp do các nữ họa sĩ thiết kế.",
+   "answers": [],
+   "note": "Đoạn này củng cố thêm Q25: \"postcards and greeting cards\" cũng là hàng WSPU từng bán."
+  },
+  {
+   "para": "Đoạn 13",
+   "idea": "Phim ngắn, trong đó có phim của phe chống đối.",
+   "answers": [
+    {
+     "q": 26,
+     "ans": "YES",
+     "quote": "a short film devised by the 'antis' - those opposed to women having the vote",
+     "how": "\"opponents of the suffragettes\" ↔ \"the 'antis'\"; \"made\" ↔ \"devised\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 14",
+   "idea": "Đoạn phim gốc về Emily Wilding Davison.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn 15",
+   "idea": "Luật năm 1918 và 1928; những điều triển lãm cho người xem thấy.",
+   "answers": [
+    {
+     "q": 16,
+     "ans": "D and E",
+     "quote": "the bills of enfranchisement of 1918 and 1928, which gave the adult female populace of Britain the vote",
+     "how": "\"laws passed\" ↔ \"bills of enfranchisement\"; \"allowing British women to vote\" ↔ \"gave the adult female populace of Britain the vote\"."
+    },
+    {
+     "q": 27,
+     "ans": "D",
+     "quote": "It demonstrates how advanced the suffragettes were in their thinking",
+     "how": "Người viết dùng liền bốn động từ \"show\", \"demonstrates\", \"conveys\", \"illustrates\". Triển lãm giúp người xem hiểu thêm nhiều điều, tức là \"informative\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q16: năm 1906 và 1914 nằm ngay trong câu đó nhưng chỉ là khoảng thời gian triển lãm bao quát.",
+  "Q24: thấy \"1909\" là đúng chỗ rồi. Không có chữ nào về Parliament thì chọn NOT GIVEN, đừng suy từ việc chính quyền thời đó chống phong trào.",
+  "Q27: người viết khen triển lãm, nhưng không có câu nào nói nó hiếm có hay vượt trội, nên không chọn \"exceptional\"."
+ ]
+}

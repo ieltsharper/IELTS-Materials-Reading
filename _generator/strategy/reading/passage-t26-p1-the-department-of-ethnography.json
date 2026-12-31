@@ -1,0 +1,139 @@
+{
+ "step1": "Tiêu đề: Ban Dân tộc học (của British Museum). Đoán được bài nói về việc bảo tàng sưu tầm những gì và để làm gì.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "1–6",
+   "TRUE / FALSE / NOT GIVEN",
+   "Được, hầu hết theo thứ tự bài",
+   "twentieth-century collections; focuses; single unrelated objects; textile collection; inventive; survived and adapted"
+  ],
+  [
+   "7–12",
+   "Matching (hiện vật với loại bộ sưu tập)",
+   "Được, dò tên hiện vật, đều ở đoạn 3",
+   "Bolivia; India; airport art; Arctic; Arabian farmer; tents"
+  ]
+ ],
+ "typesNote": "Bài có 6 đoạn không đánh chữ, em tự đánh số. Q7–12 nằm trọn trong đoạn 3, làm cùng một lượt.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Lịch sử của Ban và trọng tâm là các xã hội quy mô nhỏ.",
+   "answers": [
+    {
+     "q": 1,
+     "ans": "FALSE",
+     "quote": "the primary focus of attention in the twentieth century has been on small-scale societies",
+     "how": "\"mainstream societies such as the US and Europe\" ngược với \"small-scale societies\". Đoạn 2 nói thêm Ban cung cấp thông tin về \"non-Western cultures\"."
+    },
+    {
+     "q": 2,
+     "ans": "FALSE",
+     "quote": "the primary focus of attention in the twentieth century has been on small-scale societies",
+     "how": "\"focuses mainly on\" ↔ \"primary focus of attention\"; đối tượng là xã hội nhỏ, truyền thống, không phải \"modern societies\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Khoảng 300.000 hiện vật; ưu tiên sưu tầm theo nhóm.",
+   "answers": [
+    {
+     "q": 3,
+     "ans": "FALSE",
+     "quote": "the collecting emphasis has often been less on individual objects than on groups of material",
+     "how": "\"single\" ↔ \"individual\"; cấu trúc \"less on … than on\" cho thấy ưu tiên nhóm hiện vật, ngược với đề."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Các loại bộ sưu tập, mỗi loại có ví dụ.",
+   "answers": [
+    {
+     "q": 7,
+     "ans": "TS",
+     "quote": "great technical series - for instance, of textiles from Bolivia",
+     "how": "\"Bolivian textiles\" ↔ \"textiles from Bolivia\"."
+    },
+    {
+     "q": 4,
+     "ans": "NOT GIVEN",
+     "quote": "textiles from Bolivia, Guatemala, Indonesia and areas of West Africa",
+     "how": "Bài có nhắc vải dệt nhưng không so sánh quy mô với bảo tàng nào khác."
+    },
+    {
+     "q": 8,
+     "ans": "AT",
+     "quote": "artefact types such as boats. The latter include working examples of coracles from India",
+     "how": "\"Indian coracles\" ↔ \"coracles from India\"; \"The latter\" chỉ \"artefact types such as boats\"."
+    },
+    {
+     "q": 10,
+     "ans": "AT",
+     "quote": "kayaks from the Arctic",
+     "how": "Vẫn trong danh sách thuyền nên cùng loại \"artefact types\"."
+    },
+    {
+     "q": 11,
+     "ans": "FA",
+     "quote": "the necessities of life of an African herdsman or an Arabian farmer",
+     "how": "\"This\" ở đầu câu chỉ \"The field assemblages\" của câu trước."
+    },
+    {
+     "q": 9,
+     "ans": "FA",
+     "quote": "or even on occasion airport art",
+     "how": "Cùng câu với Q11, cùng thuộc \"field assemblages\"."
+    },
+    {
+     "q": 12,
+     "ans": "SE",
+     "quote": "tents and camel trappings from various Middle Eastern countries",
+     "how": "Đầu câu là \"documenting social experience\", nên thuộc Social Experiences."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Giá trị của hiện vật; kỹ năng khéo léo của các xã hội truyền thống.",
+   "answers": [
+    {
+     "q": 5,
+     "ans": "TRUE",
+     "quote": "traditional practices draw on a continuing wealth of technological ingenuity",
+     "how": "\"highly inventive\" ↔ \"wealth of technological ingenuity\"; \"in terms of technology\" ↔ \"technological\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Nhiều xã hội nhỏ được dự đoán sẽ biến mất nhưng vẫn tồn tại.",
+   "answers": [
+    {
+     "q": 6,
+     "ans": "TRUE",
+     "quote": "marginal communities can survive and adapt in spite of partial integration into a notoriously fickle world economy",
+     "how": "\"predictions to the contrary\" ứng với \"it was assumed that\" chúng sẽ biến mất ở đầu đoạn; \"survived and adapted\" ↔ \"survive and adapt\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Bộ sưu tập phục vụ giáo dục và nghệ thuật.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  }
+ ],
+ "tips": [
+  "Q5: câu trước đó nói người ta thường nghĩ về các nền văn hóa này là \"absence of advanced technology\". Đó là quan niệm chung, tác giả bác lại bằng \"In fact\".",
+  "Q7–12: đừng ghép theo cảm giác. Tên loại bộ sưu tập nằm ở đầu câu, ví dụ nằm phía sau, nên luôn lùi lại đọc đầu câu.",
+  "Q4: thấy \"great technical series\" đừng hiểu \"great\" là lớn nhất thế giới."
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "step1": "Tiêu đề: làm cho từng giọt nước có ích. Đoán được bài nói về nước, thiếu nước và cách dùng tiết kiệm.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "14–20",
+   "Matching Headings",
+   "Không, đọc hết từng đoạn mới chốt",
+   "ý chính đoạn A và C–H"
+  ],
+  [
+   "21–26",
+   "YES / NO / NOT GIVEN",
+   "Được, theo cụm riêng",
+   "Ancient Rome; irrigation; imitate; Industrial growth; domestic; ownership"
+  ]
+ ],
+ "typesNote": "Đoạn B đã được làm mẫu nên không có trong Q14–20, nhưng vẫn phải đọc vì Q22 nằm ở đó.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Lịch sử dẫn nước, ví dụ La Mã cổ đại.",
+   "answers": [
+    {
+     "q": 14,
+     "ans": "xi",
+     "quote": "nine major systems, with an innovative layout of pipes and well-built sewers, supplied the occupants of Rome",
+     "how": "\"ancient\" ↔ \"At the height of the Roman Empire\"; \"A description\" ứng với phần tả ống dẫn và cống."
+    },
+    {
+     "q": 21,
+     "ans": "NO",
+     "quote": "as much water per person as is provided in many parts of the industrial world today",
+     "how": "\"higher\" trái với \"as much … as\": lượng nước mỗi người ngang nhau."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Các công trình lớn thế kỷ 19, 20 đem lại nhiều lợi ích.",
+   "answers": [
+    {
+     "q": 22,
+     "ans": "YES",
+     "quote": "Food production has kept pace with soaring populations mainly because of the expansion of artificial irrigation systems",
+     "how": "\"due primarily to\" ↔ \"mainly because of\"; \"increasing populations\" ↔ \"soaring populations\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Mặt tối: hàng tỉ người thiếu nước sạch, trẻ em chết vì bệnh do nước.",
+   "answers": [
+    {
+     "q": 15,
+     "ans": "vii",
+     "quote": "Preventable water-related diseases kill an estimated 10,000 to 20,000 children every day",
+     "how": "\"health\" ứng với \"diseases\", \"clean drinking water\" và \"sanitation\"."
+    },
+    {
+     "q": 23,
+     "ans": "NOT GIVEN",
+     "quote": "with water services inferior to those available to the ancient Greeks and Romans",
+     "how": "Bài so chất lượng dịch vụ. Hệ thống hiện đại có bắt chước người xưa hay không thì không nói."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Hậu quả khác: dân phải dời đi, cá nước ngọt bị đe dọa, đất kém, nước ngầm cạn.",
+   "answers": [
+    {
+     "q": 16,
+     "ans": "v",
+     "quote": "dams and water withdrawals have destroyed the free-flowing river ecosystems",
+     "how": "\"Environmental effects\" ứng với hệ sinh thái sông, \"soil quality\" và \"Groundwater aquifers\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Cách nghĩ đang đổi: ưu tiên nhu cầu cơ bản, dùng tốt công trình có sẵn.",
+   "answers": [
+    {
+     "q": 17,
+     "ans": "i",
+     "quote": "Some water experts are now demanding that existing infrastructure be used in smarter ways",
+     "how": "\"Scientists\" ↔ \"water experts\"; \"call for\" ↔ \"demanding\"; \"revision of policy\" ↔ \"This shift in philosophy\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Nhu cầu nước không tăng nhanh như dự báo, có nơi còn giảm.",
+   "answers": [
+    {
+     "q": 18,
+     "ans": "ix",
+     "quote": "Fortunately - and unexpectedly - the demand for water is not rising as rapidly as some predicted",
+     "how": "\"surprising\" ↔ \"unexpectedly\"; \"downward trend\" ↔ \"demand has actually fallen\"."
+    },
+    {
+     "q": 24,
+     "ans": "NO",
+     "quote": "Although population, industrial output and economic productivity have continued to soar in developed nations, the rate at which people withdraw water from aquifers, rivers and lakes has slowed",
+     "how": "Công nghiệp vẫn tăng nhưng việc lấy nước lại chậm đi, trái với \"increasing the overall demand\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn G",
+   "idea": "Vì sao giảm: công nghệ tiết kiệm nước và cách nghĩ mới của cộng đồng.",
+   "answers": [
+    {
+     "q": 19,
+     "ans": "ii",
+     "quote": "people have figured out how to use water more efficiently, and communities are rethinking their priorities for water use",
+     "how": "\"An explanation\" ↔ \"What explains this remarkable turn of events?\"; \"reduced water use\" ứng với lượng nước mỗi người dùng giảm."
+    },
+    {
+     "q": 25,
+     "ans": "YES",
+     "quote": "thanks to a range of new technologies that help to conserve water in homes and industry",
+     "how": "\"domestic\" ↔ \"in homes\"; \"Modern technologies\" ↔ \"new technologies\"; \"reduction\" ↔ \"has actually decreased\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn H",
+   "idea": "Vẫn phải xây thêm công trình, nhưng theo tiêu chuẩn cao hơn.",
+   "answers": [
+    {
+     "q": 20,
+     "ans": "x",
+     "quote": "such projects must be built to higher specifications and with more accountability to local people",
+     "how": "\"raise standards\" ↔ \"higher specifications\"; \"need to\" ↔ \"must\"."
+    },
+    {
+     "q": 26,
+     "ans": "NOT GIVEN",
+     "quote": "with more accountability to local people and their environment than in the past",
+     "how": "Bài nói công trình phải có trách nhiệm với dân địa phương, không nói ai nên sở hữu."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q18 và Q19: đoạn F nêu hiện tượng, đoạn G giải thích. Câu hỏi \"What explains\" ở đầu đoạn G là dấu hiệu phân biệt.",
+  "Q16: đoạn D mở đầu bằng \"human health\", nhưng câu đó nói hậu quả đi xa hơn chuyện sức khỏe. Tiêu đề vii thuộc đoạn C.",
+  "Q21: đọc kỹ \"as much … as\". Đây là so sánh bằng, không phải ít hơn hay nhiều hơn.",
+  "Q20: tiêu đề vi nhắc chi phí. Đoạn H có \"smaller budget\" nhưng không nói về giá của công nghệ mới."
+ ]
+}
